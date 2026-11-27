@@ -1,0 +1,309 @@
+{
+  "status": "passed",
+  "case_count": 18,
+  "source_sha256": "329bb341b6d0663e3c6122f6cac74962a663912165c33b3a9dbc4d1f96833abb",
+  "verifier_sha256": "345df09186e2fb7ef48d4afcf3d459ba298693e49e840b841a8bf80096aa2c65",
+  "imported_selector_verifier_sha256": "812f73cd9bf5d9355b5d3f0bdc79dd3d02d59281f394a26c6e09904c515cf514",
+  "patch_address": "0x4101d5",
+  "original": "ff5050",
+  "replacement": "909090",
+  "runtime_validated": false,
+  "old_failure_reproduced": false,
+  "scope": "Original selector; startup call sequence with modeled services; original video wait machine code with modeled video/input/render/sleep. Does not establish the observed console hang location or full startup correctness.",
+  "cases": [
+    {
+      "kind": "original_selector",
+      "slide": "0x0",
+      "args": [],
+      "result": {
+        "registers": [
+          37855216,
+          1311768467139281664,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          305419896,
+          305419896,
+          1610625024,
+          1610618176,
+          582
+        ],
+        "skip": false,
+        "logo_target": "0x41014b",
+        "init_argument": 0,
+        "finish_target": "0x410486"
+      }
+    },
+    {
+      "kind": "original_selector",
+      "slide": "0x0",
+      "args": [
+        "unrelated"
+      ],
+      "result": {
+        "registers": [
+          15,
+          0,
+          52,
+          117,
+          0,
+          1610612736,
+          1,
+          0,
+          26638612,
+          1,
+          305419896,
+          305419896,
+          1610625024,
+          1610618176,
+          582
+        ],
+        "skip": false,
+        "logo_target": "0x41014b",
+        "init_argument": 0,
+        "finish_target": "0x410486"
+      }
+    },
+    {
+      "kind": "original_selector",
+      "slide": "0x0",
+      "args": [
+        "fromDiscLaunch"
+      ],
+      "result": {
+        "registers": [
+          37855216,
+          1,
+          0,
+          0,
+          14,
+          1610612736,
+          1,
+          0,
+          26638612,
+          1,
+          305419896,
+          305419896,
+          1610625024,
+          1610618176,
+          582
+        ],
+        "skip": true,
+        "logo_target": "0x4101d8",
+        "init_argument": 1,
+        "finish_target": "0x410474"
+      }
+    },
+    {
+      "slide": "0x0",
+      "patched": false,
+      "calls": [
+        "0x410158",
+        "0x41018a",
+        "0x41019e",
+        "0x4101aa",
+        "0x4101b0",
+        "0x4101d5"
+      ],
+      "boot_init_argument": 0,
+      "completion": "original_wait_function"
+    },
+    {
+      "slide": "0x0",
+      "patched": true,
+      "calls": [
+        "0x410158",
+        "0x41018a",
+        "0x41019e",
+        "0x4101aa",
+        "0x4101b0"
+      ],
+      "boot_init_argument": 0,
+      "completion": "original_wait_function"
+    },
+    {
+      "slide": "0x0",
+      "scenario": "no_video",
+      "call_count": 1,
+      "movie_state_queries": 0,
+      "returned": true,
+      "callee_saved_preserved": true
+    },
+    {
+      "slide": "0x0",
+      "scenario": "already_finished",
+      "call_count": 103,
+      "movie_state_queries": 1,
+      "returned": true,
+      "callee_saved_preserved": true
+    },
+    {
+      "slide": "0x0",
+      "scenario": "finishes_after_poll",
+      "call_count": 106,
+      "movie_state_queries": 2,
+      "returned": true,
+      "callee_saved_preserved": true
+    },
+    {
+      "slide": "0x0",
+      "scenario": "boot_cancel",
+      "call_count": 103,
+      "movie_state_queries": 1,
+      "returned": true,
+      "callee_saved_preserved": true
+    },
+    {
+      "kind": "original_selector",
+      "slide": "0x7fff00000000",
+      "args": [],
+      "result": {
+        "registers": [
+          140733231243248,
+          1311768467139281664,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          305419896,
+          305419896,
+          140734804013056,
+          140734804006208,
+          582
+        ],
+        "skip": false,
+        "logo_target": "0x41014b",
+        "init_argument": 0,
+        "finish_target": "0x410486"
+      }
+    },
+    {
+      "kind": "original_selector",
+      "slide": "0x7fff00000000",
+      "args": [
+        "unrelated"
+      ],
+      "result": {
+        "registers": [
+          15,
+          0,
+          52,
+          117,
+          0,
+          140734804000768,
+          1,
+          0,
+          140733220026644,
+          1,
+          305419896,
+          305419896,
+          140734804013056,
+          140734804006208,
+          582
+        ],
+        "skip": false,
+        "logo_target": "0x41014b",
+        "init_argument": 0,
+        "finish_target": "0x410486"
+      }
+    },
+    {
+      "kind": "original_selector",
+      "slide": "0x7fff00000000",
+      "args": [
+        "fromDiscLaunch"
+      ],
+      "result": {
+        "registers": [
+          140733231243248,
+          1,
+          0,
+          0,
+          14,
+          140734804000768,
+          1,
+          0,
+          140733220026644,
+          1,
+          305419896,
+          305419896,
+          140734804013056,
+          140734804006208,
+          582
+        ],
+        "skip": true,
+        "logo_target": "0x4101d8",
+        "init_argument": 1,
+        "finish_target": "0x410474"
+      }
+    },
+    {
+      "slide": "0x7fff00000000",
+      "patched": false,
+      "calls": [
+        "0x410158",
+        "0x41018a",
+        "0x41019e",
+        "0x4101aa",
+        "0x4101b0",
+        "0x4101d5"
+      ],
+      "boot_init_argument": 0,
+      "completion": "original_wait_function"
+    },
+    {
+      "slide": "0x7fff00000000",
+      "patched": true,
+      "calls": [
+        "0x410158",
+        "0x41018a",
+        "0x41019e",
+        "0x4101aa",
+        "0x4101b0"
+      ],
+      "boot_init_argument": 0,
+      "completion": "original_wait_function"
+    },
+    {
+      "slide": "0x7fff00000000",
+      "scenario": "no_video",
+      "call_count": 1,
+      "movie_state_queries": 0,
+      "returned": true,
+      "callee_saved_preserved": true
+    },
+    {
+      "slide": "0x7fff00000000",
+      "scenario": "already_finished",
+      "call_count": 103,
+      "movie_state_queries": 1,
+      "returned": true,
+      "callee_saved_preserved": true
+    },
+    {
+      "slide": "0x7fff00000000",
+      "scenario": "finishes_after_poll",
+      "call_count": 106,
+      "movie_state_queries": 2,
+      "returned": true,
+      "callee_saved_preserved": true
+    },
+    {
+      "slide": "0x7fff00000000",
+      "scenario": "boot_cancel",
+      "call_count": 103,
+      "movie_state_queries": 1,
+      "returned": true,
+      "callee_saved_preserved": true
+    }
+  ]
+}

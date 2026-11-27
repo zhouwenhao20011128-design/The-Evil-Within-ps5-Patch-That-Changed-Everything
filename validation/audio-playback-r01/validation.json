@@ -1,0 +1,21 @@
+{
+  "status": "passed",
+  "release": "tew-cusa00203-0106-audio-playback-r01",
+  "option": "Audio Playback - Test",
+  "new_option_hash": "1b409998",
+  "xml_sha256": "84cb2fd5958e669881866a3032ceb52eced74ee0762f37ec430773b1b4a4adbd",
+  "source_sha256": "329bb341b6d0663e3c6122f6cac74962a663912165c33b3a9dbc4d1f96833abb",
+  "baseline_sha256": "05b0948a44b9fb90eb0018fa7e6d22ff7de03be6b12dc0c73b1dbb6e952fc0d0",
+  "spec_sha256": "084d1c73751261683121a882811f19f388771e57441f12f2709474cca39f4ec8",
+  "machine_cases": 418,
+  "translated_instructions": 451,
+  "legal_combinations": 1024,
+  "retained_visual_options": 11,
+  "native_Neo_parser_and_merge": "passed",
+  "audio_fixed": false,
+  "runtime_validated": false,
+  "default_off": true,
+  "resident_read_changes": false,
+  "paired_first_block": true,
+  "frozen_releases_unchanged": 175
+}

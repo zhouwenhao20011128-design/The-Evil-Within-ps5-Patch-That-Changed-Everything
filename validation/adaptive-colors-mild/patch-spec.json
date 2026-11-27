@@ -1,0 +1,97 @@
+{
+  "release": "sdr-color-r08",
+  "package": "tew-cusa00203-0106-adaptive-color-r02",
+  "target": "CUSA00203 01.06",
+  "runtime_validated": false,
+  "source_sha256": "329bb341b6d0663e3c6122f6cac74962a663912165c33b3a9dbc4d1f96833abb",
+  "baseline_sha256": "d9861849537c6ae4cb58e4f8f4e4d2f96826038942aa6621918e6cfa837d1c65",
+  "assembly_sha256": "6915e4a2e5b8b2e86aaee638f958407aad2e466d96e1b7d33d671e84556bf382",
+  "labels": {
+    "color_passthrough": "0x1e5fbc1",
+    "color_start": "0x1e5fb64",
+    "color_restore": "0x1e5fbb1",
+    "color_match": "0x1e5fb93",
+    "color_head_end": "0x1e5fbc9",
+    "color_scan": "0x1e5fd18",
+    "color_begin": "0x1e5fdb9",
+    "color_pixel": "0x1e5fdc8",
+    "color_next_mip": "0x1e5fe44",
+    "color_core_end": "0x1e5fe5d",
+    "color_next_pixel": "0x1e5ffc0",
+    "color_channel": "0x1e5ff97",
+    "color_extra_end": "0x1e5ffd2"
+  },
+  "entries": [
+    {
+      "name": "Adaptive Colors - Mild",
+      "note": "Milder all-hue adaptive colors. Extra chroma coefficient reduced from 205/256 to 179/256; colored-shadow lift unchanged. Replaces Adaptive Colors (Test). Fully restart after changing. No native HDR or PC color-match claim.",
+      "writes": [
+        {
+          "address": "0x57d3a4",
+          "original": "4883c33041ffcc",
+          "replacement": "e8bb278e019090"
+        },
+        {
+          "address": "0x1e5fb64",
+          "replacement": "83f80475584183fe0475524183fc01754c4881fb80010000754350515256574150415141524153415453e985010000488d3d6ea672078b0d60a672074c3b170f84100200004883c708ffc975ef5b415c415b415a415941585f5e5a59584883c33041ffccc3",
+          "kind": "rx_page_padding",
+          "code_length": 101,
+          "section": ".head"
+        },
+        {
+          "address": "0x1e5fd18",
+          "replacement": "4c89ee31db41b80001000041b91000000049ba25232284e49cf2cb49bbb30100000001000048391e0f856bfeffff443946080f8561feffff44394e0c0f8557feffff4489c1410fafc9c1e102394e100f8544feffff394e200f853bfeffff394e240f8232feffff488b7e184885ff0f8425feffff0fb6074931c24d0fafd348ffc7ffc975ef4883c63041d1e84183f901760341d1e9ffc383fb097589e9dafdffff4c89ee488b7e18448b661041c1ec02440fb6074589c10fb647014139c0440f42c04139c1440f47c80fb647024139c0440f42c04139c1440f47c84539c80f84c40100004169c1b300000031d241f7f0448d90000100004489c14429c9b8ff0000004429c00fafc00fafc16bc05a31d2b90001fe00f7f1458d0c004589c341c1e308bb02000000e9530100004883c630498d85b00100004839c60f8264ffffffe954fdffff",
+          "kind": "rx_page_padding",
+          "code_length": 325,
+          "section": ".core"
+        },
+        {
+          "address": "0x1e5ff97",
+          "replacement": "0fb6041f4429c0410fafc24401d8410fafc14489d9d1e901c831d241f7f388041fffcb0f89d7ffffff4883c70441ffcc0f85fbfdffffe972feffff",
+          "kind": "rx_page_padding",
+          "code_length": 59,
+          "section": ".extra"
+        },
+        {
+          "address": "0x958a200",
+          "kind": "rw_page_padding",
+          "replacement": "27000000000000004b8488163dba01008d4a7b9335a99b0c09461c88ccb433111595dd7d26ee4614ffd1dec796730918e891630739a65219a616b7938e1c6b20ffa65df054241023342c23941c082f2587f1cb133f2591282fff1d0c4d0c4a354cec7e027506273a7e323d15f0f3543c44ec0f278eb9d43c6130bf161b370c4b9ec1ce6bce80544f0a1e6482425f2253dd5e9e5890da4a54554f402fe663465f3d6f42a30dc3c362d2074c5aa5572371b4fb80710a0d567c380f9f17175ff37c1012ad387f03b587c4e42d95a143e089a4710dc60f6b389193fa1fa0f05b37a86589a3889a5e6daaf13880373b8ca2adcd7bfca7a4e9c9c0681bfa24f02b47d0a95fc2747ddd54ddf68ce810bd3d18deb43d6d21bd0b93e1fe9751d900c6afe35f30e3114b72c8f3f143093e1f17f6f39706d147a1b036f951f9b1b775e29df9"
+        }
+      ]
+    }
+  ],
+  "guard_windows": [
+    {
+      "address": "0x57d393",
+      "original": "498b741d18498b0f4863d04c89ffff51284883c33041ffcc0f857ffeffff"
+    }
+  ],
+  "rx_padding_window": {
+    "start": "0x1e5fb64",
+    "end": "0x1e60000"
+  },
+  "whitelist_full_mip_chain_count": 39,
+  "mip_count": 9,
+  "limits": [
+    "Only supplied main-game LUT fingerprints; unknown or DLC LUTs are unchanged.",
+    "Applies before later conversion LUT, contrast, matrix and vignette; not a final-output color transform.",
+    "8-bit LUT quantization and interpolation remain; no banding, HDR, output-depth or RGB-range fix.",
+    "Neutral output nodes/alpha unchanged; interpolation near neutrals can change. Authored hue is preserved at nodes within rounding, not ungraded PC colorimetry.",
+    "Black stays black. Material/prepass darkness or details already lost cannot be reconstructed.",
+    "RX/RW page-padding mapping inherited from earlier hooks/probe; no console test of this candidate.",
+    "At-load CPU work only, but load-time/frame-time cost not measured on console."
+  ],
+  "change_from_r01": {
+    "extra_chroma_coefficient": [
+      205,
+      179
+    ],
+    "extra_enhancement_reduction_percent": 12.682926829268293,
+    "shadow_lift_coefficient_unchanged": 90,
+    "only_payload_byte_change": {
+      "address": "0x1e5fdff",
+      "old": 205,
+      "new": 179
+    }
+  }
+}

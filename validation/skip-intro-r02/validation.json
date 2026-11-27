@@ -1,0 +1,21 @@
+{
+  "status": "passed",
+  "release": "tew-cusa00203-0106-skip-intro-r02",
+  "option": "Skip Intro Logo",
+  "new_option_hash": "08c70f34",
+  "xml_sha256": "f8747910b8af2b3fbedaa187f61a9a733362ea7a7a70051eb57d3b749eeff46f",
+  "source_sha256": "329bb341b6d0663e3c6122f6cac74962a663912165c33b3a9dbc4d1f96833abb",
+  "baseline_sha256": "84cb2fd5958e669881866a3032ceb52eced74ee0762f37ec430773b1b4a4adbd",
+  "machine_cases": 18,
+  "legal_combinations": 2048,
+  "original_options_preserved": 12,
+  "audio_option_preserved": true,
+  "audio_hash": "1b409998",
+  "changed_code_bytes": 3,
+  "removed_option_hash": "bb7b81b3",
+  "default_off": true,
+  "native_Neo_parser_and_merge": "passed",
+  "runtime_validated": false,
+  "old_failure_reproduced": false,
+  "frozen_releases_unchanged": 182
+}

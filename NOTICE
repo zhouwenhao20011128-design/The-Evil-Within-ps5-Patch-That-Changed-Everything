@@ -1,0 +1,9 @@
+The Evil Within PS5 Patch — That Changed Everything
+
+Base resolution/frame-rate patches and NeoEnabler integration: gasb07 and the NeoEnabler contributors.
+Upstream: https://github.com/gasb07/NeoEnabler
+Reviewed upstream snapshot: 4714b587107dccfee071145446fe3b749c7ef92c
+
+Project development and console testing: the repository maintainer, with AI-assisted reverse-engineering and tooling. Existing author credits are preserved in the XML.
+The accompanying LICENSE is the GPL v3 text retained from the upstream distribution. Upstream-derived material retains its applicable license and attribution.
+The game and its assets remain the property of their respective owners. This repository contains patch data, supporting assembly and validation documents, not a game distribution.

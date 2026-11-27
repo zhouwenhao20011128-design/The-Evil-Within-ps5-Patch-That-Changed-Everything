@@ -1,0 +1,91 @@
+{
+  "status": "passed",
+  "release": "tew-cusa00203-0106-adaptive-color-r02",
+  "xml_sha256": "05b0948a44b9fb90eb0018fa7e6d22ff7de03be6b12dc0c73b1dbb6e952fc0d0",
+  "baseline_sha256": "d9861849537c6ae4cb58e4f8f4e4d2f96826038942aa6621918e6cfa837d1c65",
+  "source_sha256": "329bb341b6d0663e3c6122f6cac74962a663912165c33b3a9dbc4d1f96833abb",
+  "spec_sha256": "1c54ae1d68e0938005bffe2d9c0f24bc907ac9f4f02da61f6d1401c5b9eb39b4",
+  "new_option": "Adaptive Colors - Mild",
+  "change_from_r01": {
+    "extra_chroma_coefficient": [
+      205,
+      179
+    ],
+    "extra_enhancement_reduction_percent": 12.682926829268293,
+    "shadow_lift_coefficient_unchanged": 90,
+    "only_payload_byte_change": {
+      "address": "0x1e5fdff",
+      "old": 205,
+      "new": 179
+    }
+  },
+  "new_option_hash": "44d1cfaf",
+  "new_option_default_off": true,
+  "retained_visual_options_exact": 10,
+  "40fps_preserved": true,
+  "legal_selection_cases": 512,
+  "native_Neo_parser_and_merge": "passed",
+  "entries": [
+    [
+      "6fa8d639",
+      "1440p + UI Fix"
+    ],
+    [
+      "726f9449",
+      "1800p + UI Fix"
+    ],
+    [
+      "9d1c97b5",
+      "4K + UI Fix"
+    ],
+    [
+      "97f87018",
+      "40 FPS (60/120 FPS Off)"
+    ],
+    [
+      "f860727b",
+      "60 FPS Unlock"
+    ],
+    [
+      "3843181c",
+      "120 FPS Unlock"
+    ],
+    [
+      "db0590ae",
+      "Motion Blur Off"
+    ],
+    [
+      "0e34dca9",
+      "Distance Blur Off"
+    ],
+    [
+      "0cc09fc7",
+      "SMAA Anti-Aliasing"
+    ],
+    [
+      "93b6d0e3",
+      "Blood Flicker Fix"
+    ],
+    [
+      "44d1cfaf",
+      "Adaptive Colors - Mild"
+    ]
+  ],
+  "machine_executions": 780,
+  "color_numeric_cases": 390406,
+  "prior_evaluator_hook_removed": true,
+  "gray_LUT_unchanged": true,
+  "all_nine_mips_processed": true,
+  "color_chains": 39,
+  "game_and_prior_packages_unchanged": true,
+  "runtime_validated": false,
+  "limits": [
+    "Only supplied main-game LUT fingerprints; unknown or DLC LUTs are unchanged.",
+    "Applies before later conversion LUT, contrast, matrix and vignette; not a final-output color transform.",
+    "8-bit LUT quantization and interpolation remain; no banding, HDR, output-depth or RGB-range fix.",
+    "Neutral output nodes/alpha unchanged; interpolation near neutrals can change. Authored hue is preserved at nodes within rounding, not ungraded PC colorimetry.",
+    "Black stays black. Material/prepass darkness or details already lost cannot be reconstructed.",
+    "RX/RW page-padding mapping inherited from earlier hooks/probe; no console test of this candidate.",
+    "At-load CPU work only, but load-time/frame-time cost not measured on console."
+  ]
+}

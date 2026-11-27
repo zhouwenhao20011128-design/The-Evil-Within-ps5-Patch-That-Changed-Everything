@@ -1,0 +1,3141 @@
+{
+  "status": "passed",
+  "name": "Audio Playback - Test",
+  "case_count": 418,
+  "cases": [
+    {
+      "kind": "progress",
+      "slide": "0x0",
+      "full_state_flags": 0,
+      "decoded_samples": 0,
+      "decoded_bytes": 0,
+      "state_result": 0,
+      "guarded_active": false,
+      "still_armed": false
+    },
+    {
+      "kind": "progress",
+      "slide": "0x0",
+      "full_state_flags": 0,
+      "decoded_samples": 0,
+      "decoded_bytes": 0,
+      "state_result": -1,
+      "guarded_active": false,
+      "still_armed": false
+    },
+    {
+      "kind": "progress",
+      "slide": "0x0",
+      "full_state_flags": 0,
+      "decoded_samples": 1,
+      "decoded_bytes": 0,
+      "state_result": 0,
+      "guarded_active": false,
+      "still_armed": false
+    },
+    {
+      "kind": "progress",
+      "slide": "0x0",
+      "full_state_flags": 0,
+      "decoded_samples": 1,
+      "decoded_bytes": 0,
+      "state_result": -1,
+      "guarded_active": false,
+      "still_armed": false
+    },
+    {
+      "kind": "progress",
+      "slide": "0x0",
+      "full_state_flags": 0,
+      "decoded_samples": 0,
+      "decoded_bytes": 1,
+      "state_result": 0,
+      "guarded_active": false,
+      "still_armed": false
+    },
+    {
+      "kind": "progress",
+      "slide": "0x0",
+      "full_state_flags": 0,
+      "decoded_samples": 0,
+      "decoded_bytes": 1,
+      "state_result": -1,
+      "guarded_active": false,
+      "still_armed": false
+    },
+    {
+      "kind": "progress",
+      "slide": "0x0",
+      "full_state_flags": 0,
+      "decoded_samples": 512,
+      "decoded_bytes": 256,
+      "state_result": 0,
+      "guarded_active": false,
+      "still_armed": false
+    },
+    {
+      "kind": "progress",
+      "slide": "0x0",
+      "full_state_flags": 0,
+      "decoded_samples": 512,
+      "decoded_bytes": 256,
+      "state_result": -1,
+      "guarded_active": false,
+      "still_armed": false
+    },
+    {
+      "kind": "progress",
+      "slide": "0x0",
+      "full_state_flags": 1,
+      "decoded_samples": 0,
+      "decoded_bytes": 0,
+      "state_result": 0,
+      "guarded_active": true,
+      "still_armed": true
+    },
+    {
+      "kind": "progress",
+      "slide": "0x0",
+      "full_state_flags": 1,
+      "decoded_samples": 0,
+      "decoded_bytes": 0,
+      "state_result": -1,
+      "guarded_active": false,
+      "still_armed": false
+    },
+    {
+      "kind": "progress",
+      "slide": "0x0",
+      "full_state_flags": 1,
+      "decoded_samples": 1,
+      "decoded_bytes": 0,
+      "state_result": 0,
+      "guarded_active": false,
+      "still_armed": false
+    },
+    {
+      "kind": "progress",
+      "slide": "0x0",
+      "full_state_flags": 1,
+      "decoded_samples": 1,
+      "decoded_bytes": 0,
+      "state_result": -1,
+      "guarded_active": false,
+      "still_armed": false
+    },
+    {
+      "kind": "progress",
+      "slide": "0x0",
+      "full_state_flags": 1,
+      "decoded_samples": 0,
+      "decoded_bytes": 1,
+      "state_result": 0,
+      "guarded_active": false,
+      "still_armed": false
+    },
+    {
+      "kind": "progress",
+      "slide": "0x0",
+      "full_state_flags": 1,
+      "decoded_samples": 0,
+      "decoded_bytes": 1,
+      "state_result": -1,
+      "guarded_active": false,
+      "still_armed": false
+    },
+    {
+      "kind": "progress",
+      "slide": "0x0",
+      "full_state_flags": 1,
+      "decoded_samples": 512,
+      "decoded_bytes": 256,
+      "state_result": 0,
+      "guarded_active": false,
+      "still_armed": false
+    },
+    {
+      "kind": "progress",
+      "slide": "0x0",
+      "full_state_flags": 1,
+      "decoded_samples": 512,
+      "decoded_bytes": 256,
+      "state_result": -1,
+      "guarded_active": false,
+      "still_armed": false
+    },
+    {
+      "kind": "progress",
+      "slide": "0x0",
+      "full_state_flags": 3,
+      "decoded_samples": 0,
+      "decoded_bytes": 0,
+      "state_result": 0,
+      "guarded_active": true,
+      "still_armed": false
+    },
+    {
+      "kind": "progress",
+      "slide": "0x0",
+      "full_state_flags": 3,
+      "decoded_samples": 0,
+      "decoded_bytes": 0,
+      "state_result": -1,
+      "guarded_active": false,
+      "still_armed": false
+    },
+    {
+      "kind": "progress",
+      "slide": "0x0",
+      "full_state_flags": 3,
+      "decoded_samples": 1,
+      "decoded_bytes": 0,
+      "state_result": 0,
+      "guarded_active": true,
+      "still_armed": false
+    },
+    {
+      "kind": "progress",
+      "slide": "0x0",
+      "full_state_flags": 3,
+      "decoded_samples": 1,
+      "decoded_bytes": 0,
+      "state_result": -1,
+      "guarded_active": false,
+      "still_armed": false
+    },
+    {
+      "kind": "progress",
+      "slide": "0x0",
+      "full_state_flags": 3,
+      "decoded_samples": 0,
+      "decoded_bytes": 1,
+      "state_result": 0,
+      "guarded_active": true,
+      "still_armed": false
+    },
+    {
+      "kind": "progress",
+      "slide": "0x0",
+      "full_state_flags": 3,
+      "decoded_samples": 0,
+      "decoded_bytes": 1,
+      "state_result": -1,
+      "guarded_active": false,
+      "still_armed": false
+    },
+    {
+      "kind": "progress",
+      "slide": "0x0",
+      "full_state_flags": 3,
+      "decoded_samples": 512,
+      "decoded_bytes": 256,
+      "state_result": 0,
+      "guarded_active": true,
+      "still_armed": false
+    },
+    {
+      "kind": "progress",
+      "slide": "0x0",
+      "full_state_flags": 3,
+      "decoded_samples": 512,
+      "decoded_bytes": 256,
+      "state_result": -1,
+      "guarded_active": false,
+      "still_armed": false
+    },
+    {
+      "kind": "progress",
+      "slide": "0x0",
+      "full_state_flags": 5,
+      "decoded_samples": 0,
+      "decoded_bytes": 0,
+      "state_result": 0,
+      "guarded_active": false,
+      "still_armed": false
+    },
+    {
+      "kind": "progress",
+      "slide": "0x0",
+      "full_state_flags": 5,
+      "decoded_samples": 0,
+      "decoded_bytes": 0,
+      "state_result": -1,
+      "guarded_active": false,
+      "still_armed": false
+    },
+    {
+      "kind": "progress",
+      "slide": "0x0",
+      "full_state_flags": 5,
+      "decoded_samples": 1,
+      "decoded_bytes": 0,
+      "state_result": 0,
+      "guarded_active": false,
+      "still_armed": false
+    },
+    {
+      "kind": "progress",
+      "slide": "0x0",
+      "full_state_flags": 5,
+      "decoded_samples": 1,
+      "decoded_bytes": 0,
+      "state_result": -1,
+      "guarded_active": false,
+      "still_armed": false
+    },
+    {
+      "kind": "progress",
+      "slide": "0x0",
+      "full_state_flags": 5,
+      "decoded_samples": 0,
+      "decoded_bytes": 1,
+      "state_result": 0,
+      "guarded_active": false,
+      "still_armed": false
+    },
+    {
+      "kind": "progress",
+      "slide": "0x0",
+      "full_state_flags": 5,
+      "decoded_samples": 0,
+      "decoded_bytes": 1,
+      "state_result": -1,
+      "guarded_active": false,
+      "still_armed": false
+    },
+    {
+      "kind": "progress",
+      "slide": "0x0",
+      "full_state_flags": 5,
+      "decoded_samples": 512,
+      "decoded_bytes": 256,
+      "state_result": 0,
+      "guarded_active": false,
+      "still_armed": false
+    },
+    {
+      "kind": "progress",
+      "slide": "0x0",
+      "full_state_flags": 5,
+      "decoded_samples": 512,
+      "decoded_bytes": 256,
+      "state_result": -1,
+      "guarded_active": false,
+      "still_armed": false
+    },
+    {
+      "kind": "progress",
+      "slide": "0x0",
+      "full_state_flags": 7,
+      "decoded_samples": 0,
+      "decoded_bytes": 0,
+      "state_result": 0,
+      "guarded_active": false,
+      "still_armed": false
+    },
+    {
+      "kind": "progress",
+      "slide": "0x0",
+      "full_state_flags": 7,
+      "decoded_samples": 0,
+      "decoded_bytes": 0,
+      "state_result": -1,
+      "guarded_active": false,
+      "still_armed": false
+    },
+    {
+      "kind": "progress",
+      "slide": "0x0",
+      "full_state_flags": 7,
+      "decoded_samples": 1,
+      "decoded_bytes": 0,
+      "state_result": 0,
+      "guarded_active": false,
+      "still_armed": false
+    },
+    {
+      "kind": "progress",
+      "slide": "0x0",
+      "full_state_flags": 7,
+      "decoded_samples": 1,
+      "decoded_bytes": 0,
+      "state_result": -1,
+      "guarded_active": false,
+      "still_armed": false
+    },
+    {
+      "kind": "progress",
+      "slide": "0x0",
+      "full_state_flags": 7,
+      "decoded_samples": 0,
+      "decoded_bytes": 1,
+      "state_result": 0,
+      "guarded_active": false,
+      "still_armed": false
+    },
+    {
+      "kind": "progress",
+      "slide": "0x0",
+      "full_state_flags": 7,
+      "decoded_samples": 0,
+      "decoded_bytes": 1,
+      "state_result": -1,
+      "guarded_active": false,
+      "still_armed": false
+    },
+    {
+      "kind": "progress",
+      "slide": "0x0",
+      "full_state_flags": 7,
+      "decoded_samples": 512,
+      "decoded_bytes": 256,
+      "state_result": 0,
+      "guarded_active": false,
+      "still_armed": false
+    },
+    {
+      "kind": "progress",
+      "slide": "0x0",
+      "full_state_flags": 7,
+      "decoded_samples": 512,
+      "decoded_bytes": 256,
+      "state_result": -1,
+      "guarded_active": false,
+      "still_armed": false
+    },
+    {
+      "kind": "progress",
+      "slide": "0x0",
+      "full_state_flags": 33,
+      "decoded_samples": 0,
+      "decoded_bytes": 0,
+      "state_result": 0,
+      "guarded_active": false,
+      "still_armed": false
+    },
+    {
+      "kind": "progress",
+      "slide": "0x0",
+      "full_state_flags": 33,
+      "decoded_samples": 0,
+      "decoded_bytes": 0,
+      "state_result": -1,
+      "guarded_active": false,
+      "still_armed": false
+    },
+    {
+      "kind": "progress",
+      "slide": "0x0",
+      "full_state_flags": 33,
+      "decoded_samples": 1,
+      "decoded_bytes": 0,
+      "state_result": 0,
+      "guarded_active": false,
+      "still_armed": false
+    },
+    {
+      "kind": "progress",
+      "slide": "0x0",
+      "full_state_flags": 33,
+      "decoded_samples": 1,
+      "decoded_bytes": 0,
+      "state_result": -1,
+      "guarded_active": false,
+      "still_armed": false
+    },
+    {
+      "kind": "progress",
+      "slide": "0x0",
+      "full_state_flags": 33,
+      "decoded_samples": 0,
+      "decoded_bytes": 1,
+      "state_result": 0,
+      "guarded_active": false,
+      "still_armed": false
+    },
+    {
+      "kind": "progress",
+      "slide": "0x0",
+      "full_state_flags": 33,
+      "decoded_samples": 0,
+      "decoded_bytes": 1,
+      "state_result": -1,
+      "guarded_active": false,
+      "still_armed": false
+    },
+    {
+      "kind": "progress",
+      "slide": "0x0",
+      "full_state_flags": 33,
+      "decoded_samples": 512,
+      "decoded_bytes": 256,
+      "state_result": 0,
+      "guarded_active": false,
+      "still_armed": false
+    },
+    {
+      "kind": "progress",
+      "slide": "0x0",
+      "full_state_flags": 33,
+      "decoded_samples": 512,
+      "decoded_bytes": 256,
+      "state_result": -1,
+      "guarded_active": false,
+      "still_armed": false
+    },
+    {
+      "kind": "excluded",
+      "slide": "0x0",
+      "excluded": "expired",
+      "extra_state_queries": 0
+    },
+    {
+      "kind": "excluded",
+      "slide": "0x0",
+      "excluded": "native_active",
+      "extra_state_queries": 0
+    },
+    {
+      "kind": "excluded",
+      "slide": "0x0",
+      "excluded": "native_zero",
+      "extra_state_queries": 0
+    },
+    {
+      "kind": "excluded",
+      "slide": "0x0",
+      "excluded": "native_pause",
+      "extra_state_queries": 0
+    },
+    {
+      "kind": "excluded",
+      "slide": "0x0",
+      "excluded": "native_error",
+      "extra_state_queries": 0
+    },
+    {
+      "kind": "excluded",
+      "slide": "0x0",
+      "excluded": "pool",
+      "extra_state_queries": 0
+    },
+    {
+      "kind": "excluded",
+      "slide": "0x0",
+      "excluded": "configure",
+      "extra_state_queries": 0
+    },
+    {
+      "kind": "excluded",
+      "slide": "0x0",
+      "excluded": "loop",
+      "extra_state_queries": 0
+    },
+    {
+      "kind": "excluded",
+      "slide": "0x0",
+      "excluded": "resume",
+      "extra_state_queries": 0
+    },
+    {
+      "kind": "excluded",
+      "slide": "0x0",
+      "excluded": "key_mismatch",
+      "extra_state_queries": 0
+    },
+    {
+      "kind": "excluded",
+      "slide": "0x0",
+      "excluded": "locked",
+      "extra_state_queries": 0
+    },
+    {
+      "kind": "excluded",
+      "slide": "0x0",
+      "excluded": "stopped",
+      "extra_state_queries": 0
+    },
+    {
+      "kind": "excluded",
+      "slide": "0x0",
+      "excluded": "reset",
+      "extra_state_queries": 0
+    },
+    {
+      "kind": "interleave",
+      "slide": "0x0",
+      "modeled_interleave": "stop",
+      "protection_denied": true
+    },
+    {
+      "kind": "interleave",
+      "slide": "0x0",
+      "modeled_interleave": "reset",
+      "protection_denied": true
+    },
+    {
+      "kind": "interleave",
+      "slide": "0x0",
+      "modeled_interleave": "aba_restart",
+      "protection_denied": true
+    },
+    {
+      "kind": "interleave",
+      "slide": "0x0",
+      "modeled_interleave": "other_voice_play",
+      "protection_denied": true
+    },
+    {
+      "kind": "interleave",
+      "slide": "0x0",
+      "modeled_interleave": "lock_contention",
+      "protection_denied": true
+    },
+    {
+      "kind": "interleave",
+      "slide": "0x0",
+      "modeled_interleave": "time_expired",
+      "protection_denied": true
+    },
+    {
+      "kind": "interleave",
+      "slide": "0x0",
+      "modeled_interleave": "slot_replaced",
+      "protection_denied": true
+    },
+    {
+      "kind": "lifecycle",
+      "slide": "0x0",
+      "delay_ms": 0,
+      "counter_wrap": false,
+      "modeled_decoding_progress": false,
+      "ended": false
+    },
+    {
+      "kind": "lifecycle",
+      "slide": "0x0",
+      "delay_ms": 0,
+      "counter_wrap": false,
+      "modeled_decoding_progress": true,
+      "ended": true
+    },
+    {
+      "kind": "lifecycle",
+      "slide": "0x0",
+      "delay_ms": 50,
+      "counter_wrap": false,
+      "modeled_decoding_progress": false,
+      "ended": false
+    },
+    {
+      "kind": "lifecycle",
+      "slide": "0x0",
+      "delay_ms": 50,
+      "counter_wrap": false,
+      "modeled_decoding_progress": true,
+      "ended": true
+    },
+    {
+      "kind": "lifecycle",
+      "slide": "0x0",
+      "delay_ms": 250,
+      "counter_wrap": false,
+      "modeled_decoding_progress": false,
+      "ended": false
+    },
+    {
+      "kind": "lifecycle",
+      "slide": "0x0",
+      "delay_ms": 250,
+      "counter_wrap": false,
+      "modeled_decoding_progress": true,
+      "ended": true
+    },
+    {
+      "kind": "lifecycle",
+      "slide": "0x0",
+      "delay_ms": 502,
+      "counter_wrap": false,
+      "modeled_decoding_progress": false,
+      "ended": false
+    },
+    {
+      "kind": "lifecycle",
+      "slide": "0x0",
+      "delay_ms": 502,
+      "counter_wrap": false,
+      "modeled_decoding_progress": true,
+      "ended": true
+    },
+    {
+      "kind": "lifecycle",
+      "slide": "0x0",
+      "delay_ms": 821,
+      "counter_wrap": false,
+      "modeled_decoding_progress": false,
+      "ended": false
+    },
+    {
+      "kind": "lifecycle",
+      "slide": "0x0",
+      "delay_ms": 821,
+      "counter_wrap": false,
+      "modeled_decoding_progress": true,
+      "ended": true
+    },
+    {
+      "kind": "lifecycle",
+      "slide": "0x0",
+      "delay_ms": 1094,
+      "counter_wrap": false,
+      "modeled_decoding_progress": false,
+      "ended": false
+    },
+    {
+      "kind": "lifecycle",
+      "slide": "0x0",
+      "delay_ms": 1094,
+      "counter_wrap": false,
+      "modeled_decoding_progress": true,
+      "ended": true
+    },
+    {
+      "kind": "lifecycle",
+      "slide": "0x0",
+      "delay_ms": 502,
+      "counter_wrap": true,
+      "modeled_decoding_progress": false,
+      "ended": false
+    },
+    {
+      "kind": "prefetch",
+      "slide": "0x0",
+      "name": "sound/player/footstep/footstep01_stone01_06.wav",
+      "mode": "eligible",
+      "requests": 1
+    },
+    {
+      "kind": "prefetch",
+      "slide": "0x0",
+      "name": "sound/player/footstep/footstep01_stone01_06.wav",
+      "mode": "already_streaming",
+      "requests": 0
+    },
+    {
+      "kind": "prefetch",
+      "slide": "0x0",
+      "name": "sound/player/footstep/footstep01_stone01_06.wav",
+      "mode": "pending",
+      "requests": 0
+    },
+    {
+      "kind": "prefetch",
+      "slide": "0x0",
+      "name": "sound/player/footstep/footstep01_stone01_06.wav",
+      "mode": "too_large",
+      "requests": 0
+    },
+    {
+      "kind": "prefetch",
+      "slide": "0x0",
+      "name": "sound/player/footstep/footstep01_stone01_06.wav",
+      "mode": "no_file",
+      "requests": 0
+    },
+    {
+      "kind": "prefetch",
+      "slide": "0x0",
+      "name": "sound/player/footstep/footstep01_stone01_06.wav",
+      "mode": "empty_name",
+      "requests": 0
+    },
+    {
+      "kind": "prefetch",
+      "slide": "0x0",
+      "name": "sound/player/footstep/footstep01_stone01_06.wav",
+      "mode": "resident_pointer",
+      "requests": 0
+    },
+    {
+      "kind": "prefetch",
+      "slide": "0x0",
+      "name": "sound/player/cloth_mvmt_player/cloth_mvmt_run_01.wav",
+      "mode": "eligible",
+      "requests": 1
+    },
+    {
+      "kind": "prefetch",
+      "slide": "0x0",
+      "name": "sound/player/cloth_mvmt_player/cloth_mvmt_run_01.wav",
+      "mode": "already_streaming",
+      "requests": 0
+    },
+    {
+      "kind": "prefetch",
+      "slide": "0x0",
+      "name": "sound/player/cloth_mvmt_player/cloth_mvmt_run_01.wav",
+      "mode": "pending",
+      "requests": 0
+    },
+    {
+      "kind": "prefetch",
+      "slide": "0x0",
+      "name": "sound/player/cloth_mvmt_player/cloth_mvmt_run_01.wav",
+      "mode": "too_large",
+      "requests": 0
+    },
+    {
+      "kind": "prefetch",
+      "slide": "0x0",
+      "name": "sound/player/cloth_mvmt_player/cloth_mvmt_run_01.wav",
+      "mode": "no_file",
+      "requests": 0
+    },
+    {
+      "kind": "prefetch",
+      "slide": "0x0",
+      "name": "sound/player/cloth_mvmt_player/cloth_mvmt_run_01.wav",
+      "mode": "empty_name",
+      "requests": 0
+    },
+    {
+      "kind": "prefetch",
+      "slide": "0x0",
+      "name": "sound/player/cloth_mvmt_player/cloth_mvmt_run_01.wav",
+      "mode": "resident_pointer",
+      "requests": 0
+    },
+    {
+      "kind": "prefetch",
+      "slide": "0x0",
+      "name": "sound/player/item/item_get_03.wav",
+      "mode": "eligible",
+      "requests": 1
+    },
+    {
+      "kind": "prefetch",
+      "slide": "0x0",
+      "name": "sound/player/item/item_get_03.wav",
+      "mode": "already_streaming",
+      "requests": 0
+    },
+    {
+      "kind": "prefetch",
+      "slide": "0x0",
+      "name": "sound/player/item/item_get_03.wav",
+      "mode": "pending",
+      "requests": 0
+    },
+    {
+      "kind": "prefetch",
+      "slide": "0x0",
+      "name": "sound/player/item/item_get_03.wav",
+      "mode": "too_large",
+      "requests": 0
+    },
+    {
+      "kind": "prefetch",
+      "slide": "0x0",
+      "name": "sound/player/item/item_get_03.wav",
+      "mode": "no_file",
+      "requests": 0
+    },
+    {
+      "kind": "prefetch",
+      "slide": "0x0",
+      "name": "sound/player/item/item_get_03.wav",
+      "mode": "empty_name",
+      "requests": 0
+    },
+    {
+      "kind": "prefetch",
+      "slide": "0x0",
+      "name": "sound/player/item/item_get_03.wav",
+      "mode": "resident_pointer",
+      "requests": 0
+    },
+    {
+      "kind": "prefetch",
+      "slide": "0x0",
+      "name": "sound/ui/common/ui_get_collection01.wav",
+      "mode": "eligible",
+      "requests": 1
+    },
+    {
+      "kind": "prefetch",
+      "slide": "0x0",
+      "name": "sound/ui/common/ui_get_collection01.wav",
+      "mode": "already_streaming",
+      "requests": 0
+    },
+    {
+      "kind": "prefetch",
+      "slide": "0x0",
+      "name": "sound/ui/common/ui_get_collection01.wav",
+      "mode": "pending",
+      "requests": 0
+    },
+    {
+      "kind": "prefetch",
+      "slide": "0x0",
+      "name": "sound/ui/common/ui_get_collection01.wav",
+      "mode": "too_large",
+      "requests": 0
+    },
+    {
+      "kind": "prefetch",
+      "slide": "0x0",
+      "name": "sound/ui/common/ui_get_collection01.wav",
+      "mode": "no_file",
+      "requests": 0
+    },
+    {
+      "kind": "prefetch",
+      "slide": "0x0",
+      "name": "sound/ui/common/ui_get_collection01.wav",
+      "mode": "empty_name",
+      "requests": 0
+    },
+    {
+      "kind": "prefetch",
+      "slide": "0x0",
+      "name": "sound/ui/common/ui_get_collection01.wav",
+      "mode": "resident_pointer",
+      "requests": 0
+    },
+    {
+      "kind": "prefetch",
+      "slide": "0x0",
+      "name": "sound/ambient/test.wav",
+      "mode": "eligible",
+      "requests": 0
+    },
+    {
+      "kind": "prefetch",
+      "slide": "0x0",
+      "name": "sound/ambient/test.wav",
+      "mode": "already_streaming",
+      "requests": 0
+    },
+    {
+      "kind": "prefetch",
+      "slide": "0x0",
+      "name": "sound/ambient/test.wav",
+      "mode": "pending",
+      "requests": 0
+    },
+    {
+      "kind": "prefetch",
+      "slide": "0x0",
+      "name": "sound/ambient/test.wav",
+      "mode": "too_large",
+      "requests": 0
+    },
+    {
+      "kind": "prefetch",
+      "slide": "0x0",
+      "name": "sound/ambient/test.wav",
+      "mode": "no_file",
+      "requests": 0
+    },
+    {
+      "kind": "prefetch",
+      "slide": "0x0",
+      "name": "sound/ambient/test.wav",
+      "mode": "empty_name",
+      "requests": 0
+    },
+    {
+      "kind": "prefetch",
+      "slide": "0x0",
+      "name": "sound/ambient/test.wav",
+      "mode": "resident_pointer",
+      "requests": 0
+    },
+    {
+      "kind": "prefetch",
+      "slide": "0x0",
+      "name": "s",
+      "mode": "eligible",
+      "requests": 0
+    },
+    {
+      "kind": "prefetch",
+      "slide": "0x0",
+      "name": "s",
+      "mode": "already_streaming",
+      "requests": 0
+    },
+    {
+      "kind": "prefetch",
+      "slide": "0x0",
+      "name": "s",
+      "mode": "pending",
+      "requests": 0
+    },
+    {
+      "kind": "prefetch",
+      "slide": "0x0",
+      "name": "s",
+      "mode": "too_large",
+      "requests": 0
+    },
+    {
+      "kind": "prefetch",
+      "slide": "0x0",
+      "name": "s",
+      "mode": "no_file",
+      "requests": 0
+    },
+    {
+      "kind": "prefetch",
+      "slide": "0x0",
+      "name": "s",
+      "mode": "empty_name",
+      "requests": 0
+    },
+    {
+      "kind": "prefetch",
+      "slide": "0x0",
+      "name": "s",
+      "mode": "resident_pointer",
+      "requests": 0
+    },
+    {
+      "kind": "prefetch",
+      "slide": "0x0",
+      "name": "sound/voice_talk/english/cut/cut_7005_04.wav",
+      "mode": "eligible",
+      "requests": 0
+    },
+    {
+      "kind": "prefetch",
+      "slide": "0x0",
+      "name": "sound/voice_talk/english/cut/cut_7005_04.wav",
+      "mode": "already_streaming",
+      "requests": 0
+    },
+    {
+      "kind": "prefetch",
+      "slide": "0x0",
+      "name": "sound/voice_talk/english/cut/cut_7005_04.wav",
+      "mode": "pending",
+      "requests": 0
+    },
+    {
+      "kind": "prefetch",
+      "slide": "0x0",
+      "name": "sound/voice_talk/english/cut/cut_7005_04.wav",
+      "mode": "too_large",
+      "requests": 0
+    },
+    {
+      "kind": "prefetch",
+      "slide": "0x0",
+      "name": "sound/voice_talk/english/cut/cut_7005_04.wav",
+      "mode": "no_file",
+      "requests": 0
+    },
+    {
+      "kind": "prefetch",
+      "slide": "0x0",
+      "name": "sound/voice_talk/english/cut/cut_7005_04.wav",
+      "mode": "empty_name",
+      "requests": 0
+    },
+    {
+      "kind": "prefetch",
+      "slide": "0x0",
+      "name": "sound/voice_talk/english/cut/cut_7005_04.wav",
+      "mode": "resident_pointer",
+      "requests": 0
+    },
+    {
+      "kind": "delayed_native_flow",
+      "slide": "0x0",
+      "delay": 50,
+      "cancel": null,
+      "submits": 1,
+      "visuals_unchanged": true,
+      "fragments_executed": 285
+    },
+    {
+      "kind": "delayed_native_flow",
+      "slide": "0x0",
+      "delay": 50,
+      "cancel": "stop",
+      "submits": 1,
+      "visuals_unchanged": true,
+      "fragments_executed": 176
+    },
+    {
+      "kind": "delayed_native_flow",
+      "slide": "0x0",
+      "delay": 50,
+      "cancel": "reset",
+      "submits": 1,
+      "visuals_unchanged": true,
+      "fragments_executed": 176
+    },
+    {
+      "kind": "delayed_native_flow",
+      "slide": "0x0",
+      "delay": 250,
+      "cancel": null,
+      "submits": 1,
+      "visuals_unchanged": true,
+      "fragments_executed": 285
+    },
+    {
+      "kind": "delayed_native_flow",
+      "slide": "0x0",
+      "delay": 250,
+      "cancel": "stop",
+      "submits": 1,
+      "visuals_unchanged": true,
+      "fragments_executed": 176
+    },
+    {
+      "kind": "delayed_native_flow",
+      "slide": "0x0",
+      "delay": 250,
+      "cancel": "reset",
+      "submits": 1,
+      "visuals_unchanged": true,
+      "fragments_executed": 176
+    },
+    {
+      "kind": "delayed_native_flow",
+      "slide": "0x0",
+      "delay": 1094,
+      "cancel": null,
+      "submits": 1,
+      "visuals_unchanged": true,
+      "fragments_executed": 285
+    },
+    {
+      "kind": "delayed_native_flow",
+      "slide": "0x0",
+      "delay": 1094,
+      "cancel": "stop",
+      "submits": 1,
+      "visuals_unchanged": true,
+      "fragments_executed": 176
+    },
+    {
+      "kind": "delayed_native_flow",
+      "slide": "0x0",
+      "delay": 1094,
+      "cancel": "reset",
+      "submits": 1,
+      "visuals_unchanged": true,
+      "fragments_executed": 176
+    },
+    {
+      "kind": "delayed_native_flow",
+      "slide": "0x0",
+      "delay": 5000,
+      "cancel": null,
+      "submits": 1,
+      "visuals_unchanged": true,
+      "fragments_executed": 285
+    },
+    {
+      "kind": "delayed_native_flow",
+      "slide": "0x0",
+      "delay": 5000,
+      "cancel": "stop",
+      "submits": 1,
+      "visuals_unchanged": true,
+      "fragments_executed": 176
+    },
+    {
+      "kind": "delayed_native_flow",
+      "slide": "0x0",
+      "delay": 5000,
+      "cancel": "reset",
+      "submits": 1,
+      "visuals_unchanged": true,
+      "fragments_executed": 176
+    },
+    {
+      "kind": "cutscene",
+      "name": "sound/voice_talk/english/cut/cut_7005_01.wav",
+      "slide": "0x0",
+      "bounded": true
+    },
+    {
+      "kind": "cutscene",
+      "name": "sound/voice_talk/english/cut/cut_1003_03.wav",
+      "slide": "0x0",
+      "bounded": true
+    },
+    {
+      "kind": "progress",
+      "slide": "0x100000000",
+      "full_state_flags": 0,
+      "decoded_samples": 0,
+      "decoded_bytes": 0,
+      "state_result": 0,
+      "guarded_active": false,
+      "still_armed": false
+    },
+    {
+      "kind": "progress",
+      "slide": "0x100000000",
+      "full_state_flags": 0,
+      "decoded_samples": 0,
+      "decoded_bytes": 0,
+      "state_result": -1,
+      "guarded_active": false,
+      "still_armed": false
+    },
+    {
+      "kind": "progress",
+      "slide": "0x100000000",
+      "full_state_flags": 0,
+      "decoded_samples": 1,
+      "decoded_bytes": 0,
+      "state_result": 0,
+      "guarded_active": false,
+      "still_armed": false
+    },
+    {
+      "kind": "progress",
+      "slide": "0x100000000",
+      "full_state_flags": 0,
+      "decoded_samples": 1,
+      "decoded_bytes": 0,
+      "state_result": -1,
+      "guarded_active": false,
+      "still_armed": false
+    },
+    {
+      "kind": "progress",
+      "slide": "0x100000000",
+      "full_state_flags": 0,
+      "decoded_samples": 0,
+      "decoded_bytes": 1,
+      "state_result": 0,
+      "guarded_active": false,
+      "still_armed": false
+    },
+    {
+      "kind": "progress",
+      "slide": "0x100000000",
+      "full_state_flags": 0,
+      "decoded_samples": 0,
+      "decoded_bytes": 1,
+      "state_result": -1,
+      "guarded_active": false,
+      "still_armed": false
+    },
+    {
+      "kind": "progress",
+      "slide": "0x100000000",
+      "full_state_flags": 0,
+      "decoded_samples": 512,
+      "decoded_bytes": 256,
+      "state_result": 0,
+      "guarded_active": false,
+      "still_armed": false
+    },
+    {
+      "kind": "progress",
+      "slide": "0x100000000",
+      "full_state_flags": 0,
+      "decoded_samples": 512,
+      "decoded_bytes": 256,
+      "state_result": -1,
+      "guarded_active": false,
+      "still_armed": false
+    },
+    {
+      "kind": "progress",
+      "slide": "0x100000000",
+      "full_state_flags": 1,
+      "decoded_samples": 0,
+      "decoded_bytes": 0,
+      "state_result": 0,
+      "guarded_active": true,
+      "still_armed": true
+    },
+    {
+      "kind": "progress",
+      "slide": "0x100000000",
+      "full_state_flags": 1,
+      "decoded_samples": 0,
+      "decoded_bytes": 0,
+      "state_result": -1,
+      "guarded_active": false,
+      "still_armed": false
+    },
+    {
+      "kind": "progress",
+      "slide": "0x100000000",
+      "full_state_flags": 1,
+      "decoded_samples": 1,
+      "decoded_bytes": 0,
+      "state_result": 0,
+      "guarded_active": false,
+      "still_armed": false
+    },
+    {
+      "kind": "progress",
+      "slide": "0x100000000",
+      "full_state_flags": 1,
+      "decoded_samples": 1,
+      "decoded_bytes": 0,
+      "state_result": -1,
+      "guarded_active": false,
+      "still_armed": false
+    },
+    {
+      "kind": "progress",
+      "slide": "0x100000000",
+      "full_state_flags": 1,
+      "decoded_samples": 0,
+      "decoded_bytes": 1,
+      "state_result": 0,
+      "guarded_active": false,
+      "still_armed": false
+    },
+    {
+      "kind": "progress",
+      "slide": "0x100000000",
+      "full_state_flags": 1,
+      "decoded_samples": 0,
+      "decoded_bytes": 1,
+      "state_result": -1,
+      "guarded_active": false,
+      "still_armed": false
+    },
+    {
+      "kind": "progress",
+      "slide": "0x100000000",
+      "full_state_flags": 1,
+      "decoded_samples": 512,
+      "decoded_bytes": 256,
+      "state_result": 0,
+      "guarded_active": false,
+      "still_armed": false
+    },
+    {
+      "kind": "progress",
+      "slide": "0x100000000",
+      "full_state_flags": 1,
+      "decoded_samples": 512,
+      "decoded_bytes": 256,
+      "state_result": -1,
+      "guarded_active": false,
+      "still_armed": false
+    },
+    {
+      "kind": "progress",
+      "slide": "0x100000000",
+      "full_state_flags": 3,
+      "decoded_samples": 0,
+      "decoded_bytes": 0,
+      "state_result": 0,
+      "guarded_active": true,
+      "still_armed": false
+    },
+    {
+      "kind": "progress",
+      "slide": "0x100000000",
+      "full_state_flags": 3,
+      "decoded_samples": 0,
+      "decoded_bytes": 0,
+      "state_result": -1,
+      "guarded_active": false,
+      "still_armed": false
+    },
+    {
+      "kind": "progress",
+      "slide": "0x100000000",
+      "full_state_flags": 3,
+      "decoded_samples": 1,
+      "decoded_bytes": 0,
+      "state_result": 0,
+      "guarded_active": true,
+      "still_armed": false
+    },
+    {
+      "kind": "progress",
+      "slide": "0x100000000",
+      "full_state_flags": 3,
+      "decoded_samples": 1,
+      "decoded_bytes": 0,
+      "state_result": -1,
+      "guarded_active": false,
+      "still_armed": false
+    },
+    {
+      "kind": "progress",
+      "slide": "0x100000000",
+      "full_state_flags": 3,
+      "decoded_samples": 0,
+      "decoded_bytes": 1,
+      "state_result": 0,
+      "guarded_active": true,
+      "still_armed": false
+    },
+    {
+      "kind": "progress",
+      "slide": "0x100000000",
+      "full_state_flags": 3,
+      "decoded_samples": 0,
+      "decoded_bytes": 1,
+      "state_result": -1,
+      "guarded_active": false,
+      "still_armed": false
+    },
+    {
+      "kind": "progress",
+      "slide": "0x100000000",
+      "full_state_flags": 3,
+      "decoded_samples": 512,
+      "decoded_bytes": 256,
+      "state_result": 0,
+      "guarded_active": true,
+      "still_armed": false
+    },
+    {
+      "kind": "progress",
+      "slide": "0x100000000",
+      "full_state_flags": 3,
+      "decoded_samples": 512,
+      "decoded_bytes": 256,
+      "state_result": -1,
+      "guarded_active": false,
+      "still_armed": false
+    },
+    {
+      "kind": "progress",
+      "slide": "0x100000000",
+      "full_state_flags": 5,
+      "decoded_samples": 0,
+      "decoded_bytes": 0,
+      "state_result": 0,
+      "guarded_active": false,
+      "still_armed": false
+    },
+    {
+      "kind": "progress",
+      "slide": "0x100000000",
+      "full_state_flags": 5,
+      "decoded_samples": 0,
+      "decoded_bytes": 0,
+      "state_result": -1,
+      "guarded_active": false,
+      "still_armed": false
+    },
+    {
+      "kind": "progress",
+      "slide": "0x100000000",
+      "full_state_flags": 5,
+      "decoded_samples": 1,
+      "decoded_bytes": 0,
+      "state_result": 0,
+      "guarded_active": false,
+      "still_armed": false
+    },
+    {
+      "kind": "progress",
+      "slide": "0x100000000",
+      "full_state_flags": 5,
+      "decoded_samples": 1,
+      "decoded_bytes": 0,
+      "state_result": -1,
+      "guarded_active": false,
+      "still_armed": false
+    },
+    {
+      "kind": "progress",
+      "slide": "0x100000000",
+      "full_state_flags": 5,
+      "decoded_samples": 0,
+      "decoded_bytes": 1,
+      "state_result": 0,
+      "guarded_active": false,
+      "still_armed": false
+    },
+    {
+      "kind": "progress",
+      "slide": "0x100000000",
+      "full_state_flags": 5,
+      "decoded_samples": 0,
+      "decoded_bytes": 1,
+      "state_result": -1,
+      "guarded_active": false,
+      "still_armed": false
+    },
+    {
+      "kind": "progress",
+      "slide": "0x100000000",
+      "full_state_flags": 5,
+      "decoded_samples": 512,
+      "decoded_bytes": 256,
+      "state_result": 0,
+      "guarded_active": false,
+      "still_armed": false
+    },
+    {
+      "kind": "progress",
+      "slide": "0x100000000",
+      "full_state_flags": 5,
+      "decoded_samples": 512,
+      "decoded_bytes": 256,
+      "state_result": -1,
+      "guarded_active": false,
+      "still_armed": false
+    },
+    {
+      "kind": "progress",
+      "slide": "0x100000000",
+      "full_state_flags": 7,
+      "decoded_samples": 0,
+      "decoded_bytes": 0,
+      "state_result": 0,
+      "guarded_active": false,
+      "still_armed": false
+    },
+    {
+      "kind": "progress",
+      "slide": "0x100000000",
+      "full_state_flags": 7,
+      "decoded_samples": 0,
+      "decoded_bytes": 0,
+      "state_result": -1,
+      "guarded_active": false,
+      "still_armed": false
+    },
+    {
+      "kind": "progress",
+      "slide": "0x100000000",
+      "full_state_flags": 7,
+      "decoded_samples": 1,
+      "decoded_bytes": 0,
+      "state_result": 0,
+      "guarded_active": false,
+      "still_armed": false
+    },
+    {
+      "kind": "progress",
+      "slide": "0x100000000",
+      "full_state_flags": 7,
+      "decoded_samples": 1,
+      "decoded_bytes": 0,
+      "state_result": -1,
+      "guarded_active": false,
+      "still_armed": false
+    },
+    {
+      "kind": "progress",
+      "slide": "0x100000000",
+      "full_state_flags": 7,
+      "decoded_samples": 0,
+      "decoded_bytes": 1,
+      "state_result": 0,
+      "guarded_active": false,
+      "still_armed": false
+    },
+    {
+      "kind": "progress",
+      "slide": "0x100000000",
+      "full_state_flags": 7,
+      "decoded_samples": 0,
+      "decoded_bytes": 1,
+      "state_result": -1,
+      "guarded_active": false,
+      "still_armed": false
+    },
+    {
+      "kind": "progress",
+      "slide": "0x100000000",
+      "full_state_flags": 7,
+      "decoded_samples": 512,
+      "decoded_bytes": 256,
+      "state_result": 0,
+      "guarded_active": false,
+      "still_armed": false
+    },
+    {
+      "kind": "progress",
+      "slide": "0x100000000",
+      "full_state_flags": 7,
+      "decoded_samples": 512,
+      "decoded_bytes": 256,
+      "state_result": -1,
+      "guarded_active": false,
+      "still_armed": false
+    },
+    {
+      "kind": "progress",
+      "slide": "0x100000000",
+      "full_state_flags": 33,
+      "decoded_samples": 0,
+      "decoded_bytes": 0,
+      "state_result": 0,
+      "guarded_active": false,
+      "still_armed": false
+    },
+    {
+      "kind": "progress",
+      "slide": "0x100000000",
+      "full_state_flags": 33,
+      "decoded_samples": 0,
+      "decoded_bytes": 0,
+      "state_result": -1,
+      "guarded_active": false,
+      "still_armed": false
+    },
+    {
+      "kind": "progress",
+      "slide": "0x100000000",
+      "full_state_flags": 33,
+      "decoded_samples": 1,
+      "decoded_bytes": 0,
+      "state_result": 0,
+      "guarded_active": false,
+      "still_armed": false
+    },
+    {
+      "kind": "progress",
+      "slide": "0x100000000",
+      "full_state_flags": 33,
+      "decoded_samples": 1,
+      "decoded_bytes": 0,
+      "state_result": -1,
+      "guarded_active": false,
+      "still_armed": false
+    },
+    {
+      "kind": "progress",
+      "slide": "0x100000000",
+      "full_state_flags": 33,
+      "decoded_samples": 0,
+      "decoded_bytes": 1,
+      "state_result": 0,
+      "guarded_active": false,
+      "still_armed": false
+    },
+    {
+      "kind": "progress",
+      "slide": "0x100000000",
+      "full_state_flags": 33,
+      "decoded_samples": 0,
+      "decoded_bytes": 1,
+      "state_result": -1,
+      "guarded_active": false,
+      "still_armed": false
+    },
+    {
+      "kind": "progress",
+      "slide": "0x100000000",
+      "full_state_flags": 33,
+      "decoded_samples": 512,
+      "decoded_bytes": 256,
+      "state_result": 0,
+      "guarded_active": false,
+      "still_armed": false
+    },
+    {
+      "kind": "progress",
+      "slide": "0x100000000",
+      "full_state_flags": 33,
+      "decoded_samples": 512,
+      "decoded_bytes": 256,
+      "state_result": -1,
+      "guarded_active": false,
+      "still_armed": false
+    },
+    {
+      "kind": "excluded",
+      "slide": "0x100000000",
+      "excluded": "expired",
+      "extra_state_queries": 0
+    },
+    {
+      "kind": "excluded",
+      "slide": "0x100000000",
+      "excluded": "native_active",
+      "extra_state_queries": 0
+    },
+    {
+      "kind": "excluded",
+      "slide": "0x100000000",
+      "excluded": "native_zero",
+      "extra_state_queries": 0
+    },
+    {
+      "kind": "excluded",
+      "slide": "0x100000000",
+      "excluded": "native_pause",
+      "extra_state_queries": 0
+    },
+    {
+      "kind": "excluded",
+      "slide": "0x100000000",
+      "excluded": "native_error",
+      "extra_state_queries": 0
+    },
+    {
+      "kind": "excluded",
+      "slide": "0x100000000",
+      "excluded": "pool",
+      "extra_state_queries": 0
+    },
+    {
+      "kind": "excluded",
+      "slide": "0x100000000",
+      "excluded": "configure",
+      "extra_state_queries": 0
+    },
+    {
+      "kind": "excluded",
+      "slide": "0x100000000",
+      "excluded": "loop",
+      "extra_state_queries": 0
+    },
+    {
+      "kind": "excluded",
+      "slide": "0x100000000",
+      "excluded": "resume",
+      "extra_state_queries": 0
+    },
+    {
+      "kind": "excluded",
+      "slide": "0x100000000",
+      "excluded": "key_mismatch",
+      "extra_state_queries": 0
+    },
+    {
+      "kind": "excluded",
+      "slide": "0x100000000",
+      "excluded": "locked",
+      "extra_state_queries": 0
+    },
+    {
+      "kind": "excluded",
+      "slide": "0x100000000",
+      "excluded": "stopped",
+      "extra_state_queries": 0
+    },
+    {
+      "kind": "excluded",
+      "slide": "0x100000000",
+      "excluded": "reset",
+      "extra_state_queries": 0
+    },
+    {
+      "kind": "interleave",
+      "slide": "0x100000000",
+      "modeled_interleave": "stop",
+      "protection_denied": true
+    },
+    {
+      "kind": "interleave",
+      "slide": "0x100000000",
+      "modeled_interleave": "reset",
+      "protection_denied": true
+    },
+    {
+      "kind": "interleave",
+      "slide": "0x100000000",
+      "modeled_interleave": "aba_restart",
+      "protection_denied": true
+    },
+    {
+      "kind": "interleave",
+      "slide": "0x100000000",
+      "modeled_interleave": "other_voice_play",
+      "protection_denied": true
+    },
+    {
+      "kind": "interleave",
+      "slide": "0x100000000",
+      "modeled_interleave": "lock_contention",
+      "protection_denied": true
+    },
+    {
+      "kind": "interleave",
+      "slide": "0x100000000",
+      "modeled_interleave": "time_expired",
+      "protection_denied": true
+    },
+    {
+      "kind": "interleave",
+      "slide": "0x100000000",
+      "modeled_interleave": "slot_replaced",
+      "protection_denied": true
+    },
+    {
+      "kind": "lifecycle",
+      "slide": "0x100000000",
+      "delay_ms": 0,
+      "counter_wrap": false,
+      "modeled_decoding_progress": false,
+      "ended": false
+    },
+    {
+      "kind": "lifecycle",
+      "slide": "0x100000000",
+      "delay_ms": 0,
+      "counter_wrap": false,
+      "modeled_decoding_progress": true,
+      "ended": true
+    },
+    {
+      "kind": "lifecycle",
+      "slide": "0x100000000",
+      "delay_ms": 50,
+      "counter_wrap": false,
+      "modeled_decoding_progress": false,
+      "ended": false
+    },
+    {
+      "kind": "lifecycle",
+      "slide": "0x100000000",
+      "delay_ms": 50,
+      "counter_wrap": false,
+      "modeled_decoding_progress": true,
+      "ended": true
+    },
+    {
+      "kind": "lifecycle",
+      "slide": "0x100000000",
+      "delay_ms": 250,
+      "counter_wrap": false,
+      "modeled_decoding_progress": false,
+      "ended": false
+    },
+    {
+      "kind": "lifecycle",
+      "slide": "0x100000000",
+      "delay_ms": 250,
+      "counter_wrap": false,
+      "modeled_decoding_progress": true,
+      "ended": true
+    },
+    {
+      "kind": "lifecycle",
+      "slide": "0x100000000",
+      "delay_ms": 502,
+      "counter_wrap": false,
+      "modeled_decoding_progress": false,
+      "ended": false
+    },
+    {
+      "kind": "lifecycle",
+      "slide": "0x100000000",
+      "delay_ms": 502,
+      "counter_wrap": false,
+      "modeled_decoding_progress": true,
+      "ended": true
+    },
+    {
+      "kind": "lifecycle",
+      "slide": "0x100000000",
+      "delay_ms": 821,
+      "counter_wrap": false,
+      "modeled_decoding_progress": false,
+      "ended": false
+    },
+    {
+      "kind": "lifecycle",
+      "slide": "0x100000000",
+      "delay_ms": 821,
+      "counter_wrap": false,
+      "modeled_decoding_progress": true,
+      "ended": true
+    },
+    {
+      "kind": "lifecycle",
+      "slide": "0x100000000",
+      "delay_ms": 1094,
+      "counter_wrap": false,
+      "modeled_decoding_progress": false,
+      "ended": false
+    },
+    {
+      "kind": "lifecycle",
+      "slide": "0x100000000",
+      "delay_ms": 1094,
+      "counter_wrap": false,
+      "modeled_decoding_progress": true,
+      "ended": true
+    },
+    {
+      "kind": "lifecycle",
+      "slide": "0x100000000",
+      "delay_ms": 502,
+      "counter_wrap": true,
+      "modeled_decoding_progress": false,
+      "ended": false
+    },
+    {
+      "kind": "prefetch",
+      "slide": "0x100000000",
+      "name": "sound/player/footstep/footstep01_stone01_06.wav",
+      "mode": "eligible",
+      "requests": 1
+    },
+    {
+      "kind": "prefetch",
+      "slide": "0x100000000",
+      "name": "sound/player/footstep/footstep01_stone01_06.wav",
+      "mode": "already_streaming",
+      "requests": 0
+    },
+    {
+      "kind": "prefetch",
+      "slide": "0x100000000",
+      "name": "sound/player/footstep/footstep01_stone01_06.wav",
+      "mode": "pending",
+      "requests": 0
+    },
+    {
+      "kind": "prefetch",
+      "slide": "0x100000000",
+      "name": "sound/player/footstep/footstep01_stone01_06.wav",
+      "mode": "too_large",
+      "requests": 0
+    },
+    {
+      "kind": "prefetch",
+      "slide": "0x100000000",
+      "name": "sound/player/footstep/footstep01_stone01_06.wav",
+      "mode": "no_file",
+      "requests": 0
+    },
+    {
+      "kind": "prefetch",
+      "slide": "0x100000000",
+      "name": "sound/player/footstep/footstep01_stone01_06.wav",
+      "mode": "empty_name",
+      "requests": 0
+    },
+    {
+      "kind": "prefetch",
+      "slide": "0x100000000",
+      "name": "sound/player/footstep/footstep01_stone01_06.wav",
+      "mode": "resident_pointer",
+      "requests": 0
+    },
+    {
+      "kind": "prefetch",
+      "slide": "0x100000000",
+      "name": "sound/player/cloth_mvmt_player/cloth_mvmt_run_01.wav",
+      "mode": "eligible",
+      "requests": 1
+    },
+    {
+      "kind": "prefetch",
+      "slide": "0x100000000",
+      "name": "sound/player/cloth_mvmt_player/cloth_mvmt_run_01.wav",
+      "mode": "already_streaming",
+      "requests": 0
+    },
+    {
+      "kind": "prefetch",
+      "slide": "0x100000000",
+      "name": "sound/player/cloth_mvmt_player/cloth_mvmt_run_01.wav",
+      "mode": "pending",
+      "requests": 0
+    },
+    {
+      "kind": "prefetch",
+      "slide": "0x100000000",
+      "name": "sound/player/cloth_mvmt_player/cloth_mvmt_run_01.wav",
+      "mode": "too_large",
+      "requests": 0
+    },
+    {
+      "kind": "prefetch",
+      "slide": "0x100000000",
+      "name": "sound/player/cloth_mvmt_player/cloth_mvmt_run_01.wav",
+      "mode": "no_file",
+      "requests": 0
+    },
+    {
+      "kind": "prefetch",
+      "slide": "0x100000000",
+      "name": "sound/player/cloth_mvmt_player/cloth_mvmt_run_01.wav",
+      "mode": "empty_name",
+      "requests": 0
+    },
+    {
+      "kind": "prefetch",
+      "slide": "0x100000000",
+      "name": "sound/player/cloth_mvmt_player/cloth_mvmt_run_01.wav",
+      "mode": "resident_pointer",
+      "requests": 0
+    },
+    {
+      "kind": "prefetch",
+      "slide": "0x100000000",
+      "name": "sound/player/item/item_get_03.wav",
+      "mode": "eligible",
+      "requests": 1
+    },
+    {
+      "kind": "prefetch",
+      "slide": "0x100000000",
+      "name": "sound/player/item/item_get_03.wav",
+      "mode": "already_streaming",
+      "requests": 0
+    },
+    {
+      "kind": "prefetch",
+      "slide": "0x100000000",
+      "name": "sound/player/item/item_get_03.wav",
+      "mode": "pending",
+      "requests": 0
+    },
+    {
+      "kind": "prefetch",
+      "slide": "0x100000000",
+      "name": "sound/player/item/item_get_03.wav",
+      "mode": "too_large",
+      "requests": 0
+    },
+    {
+      "kind": "prefetch",
+      "slide": "0x100000000",
+      "name": "sound/player/item/item_get_03.wav",
+      "mode": "no_file",
+      "requests": 0
+    },
+    {
+      "kind": "prefetch",
+      "slide": "0x100000000",
+      "name": "sound/player/item/item_get_03.wav",
+      "mode": "empty_name",
+      "requests": 0
+    },
+    {
+      "kind": "prefetch",
+      "slide": "0x100000000",
+      "name": "sound/player/item/item_get_03.wav",
+      "mode": "resident_pointer",
+      "requests": 0
+    },
+    {
+      "kind": "prefetch",
+      "slide": "0x100000000",
+      "name": "sound/ui/common/ui_get_collection01.wav",
+      "mode": "eligible",
+      "requests": 1
+    },
+    {
+      "kind": "prefetch",
+      "slide": "0x100000000",
+      "name": "sound/ui/common/ui_get_collection01.wav",
+      "mode": "already_streaming",
+      "requests": 0
+    },
+    {
+      "kind": "prefetch",
+      "slide": "0x100000000",
+      "name": "sound/ui/common/ui_get_collection01.wav",
+      "mode": "pending",
+      "requests": 0
+    },
+    {
+      "kind": "prefetch",
+      "slide": "0x100000000",
+      "name": "sound/ui/common/ui_get_collection01.wav",
+      "mode": "too_large",
+      "requests": 0
+    },
+    {
+      "kind": "prefetch",
+      "slide": "0x100000000",
+      "name": "sound/ui/common/ui_get_collection01.wav",
+      "mode": "no_file",
+      "requests": 0
+    },
+    {
+      "kind": "prefetch",
+      "slide": "0x100000000",
+      "name": "sound/ui/common/ui_get_collection01.wav",
+      "mode": "empty_name",
+      "requests": 0
+    },
+    {
+      "kind": "prefetch",
+      "slide": "0x100000000",
+      "name": "sound/ui/common/ui_get_collection01.wav",
+      "mode": "resident_pointer",
+      "requests": 0
+    },
+    {
+      "kind": "prefetch",
+      "slide": "0x100000000",
+      "name": "sound/ambient/test.wav",
+      "mode": "eligible",
+      "requests": 0
+    },
+    {
+      "kind": "prefetch",
+      "slide": "0x100000000",
+      "name": "sound/ambient/test.wav",
+      "mode": "already_streaming",
+      "requests": 0
+    },
+    {
+      "kind": "prefetch",
+      "slide": "0x100000000",
+      "name": "sound/ambient/test.wav",
+      "mode": "pending",
+      "requests": 0
+    },
+    {
+      "kind": "prefetch",
+      "slide": "0x100000000",
+      "name": "sound/ambient/test.wav",
+      "mode": "too_large",
+      "requests": 0
+    },
+    {
+      "kind": "prefetch",
+      "slide": "0x100000000",
+      "name": "sound/ambient/test.wav",
+      "mode": "no_file",
+      "requests": 0
+    },
+    {
+      "kind": "prefetch",
+      "slide": "0x100000000",
+      "name": "sound/ambient/test.wav",
+      "mode": "empty_name",
+      "requests": 0
+    },
+    {
+      "kind": "prefetch",
+      "slide": "0x100000000",
+      "name": "sound/ambient/test.wav",
+      "mode": "resident_pointer",
+      "requests": 0
+    },
+    {
+      "kind": "prefetch",
+      "slide": "0x100000000",
+      "name": "s",
+      "mode": "eligible",
+      "requests": 0
+    },
+    {
+      "kind": "prefetch",
+      "slide": "0x100000000",
+      "name": "s",
+      "mode": "already_streaming",
+      "requests": 0
+    },
+    {
+      "kind": "prefetch",
+      "slide": "0x100000000",
+      "name": "s",
+      "mode": "pending",
+      "requests": 0
+    },
+    {
+      "kind": "prefetch",
+      "slide": "0x100000000",
+      "name": "s",
+      "mode": "too_large",
+      "requests": 0
+    },
+    {
+      "kind": "prefetch",
+      "slide": "0x100000000",
+      "name": "s",
+      "mode": "no_file",
+      "requests": 0
+    },
+    {
+      "kind": "prefetch",
+      "slide": "0x100000000",
+      "name": "s",
+      "mode": "empty_name",
+      "requests": 0
+    },
+    {
+      "kind": "prefetch",
+      "slide": "0x100000000",
+      "name": "s",
+      "mode": "resident_pointer",
+      "requests": 0
+    },
+    {
+      "kind": "prefetch",
+      "slide": "0x100000000",
+      "name": "sound/voice_talk/english/cut/cut_7005_04.wav",
+      "mode": "eligible",
+      "requests": 0
+    },
+    {
+      "kind": "prefetch",
+      "slide": "0x100000000",
+      "name": "sound/voice_talk/english/cut/cut_7005_04.wav",
+      "mode": "already_streaming",
+      "requests": 0
+    },
+    {
+      "kind": "prefetch",
+      "slide": "0x100000000",
+      "name": "sound/voice_talk/english/cut/cut_7005_04.wav",
+      "mode": "pending",
+      "requests": 0
+    },
+    {
+      "kind": "prefetch",
+      "slide": "0x100000000",
+      "name": "sound/voice_talk/english/cut/cut_7005_04.wav",
+      "mode": "too_large",
+      "requests": 0
+    },
+    {
+      "kind": "prefetch",
+      "slide": "0x100000000",
+      "name": "sound/voice_talk/english/cut/cut_7005_04.wav",
+      "mode": "no_file",
+      "requests": 0
+    },
+    {
+      "kind": "prefetch",
+      "slide": "0x100000000",
+      "name": "sound/voice_talk/english/cut/cut_7005_04.wav",
+      "mode": "empty_name",
+      "requests": 0
+    },
+    {
+      "kind": "prefetch",
+      "slide": "0x100000000",
+      "name": "sound/voice_talk/english/cut/cut_7005_04.wav",
+      "mode": "resident_pointer",
+      "requests": 0
+    },
+    {
+      "kind": "delayed_native_flow",
+      "slide": "0x100000000",
+      "delay": 50,
+      "cancel": null,
+      "submits": 1,
+      "visuals_unchanged": true,
+      "fragments_executed": 285
+    },
+    {
+      "kind": "delayed_native_flow",
+      "slide": "0x100000000",
+      "delay": 50,
+      "cancel": "stop",
+      "submits": 1,
+      "visuals_unchanged": true,
+      "fragments_executed": 176
+    },
+    {
+      "kind": "delayed_native_flow",
+      "slide": "0x100000000",
+      "delay": 50,
+      "cancel": "reset",
+      "submits": 1,
+      "visuals_unchanged": true,
+      "fragments_executed": 176
+    },
+    {
+      "kind": "delayed_native_flow",
+      "slide": "0x100000000",
+      "delay": 250,
+      "cancel": null,
+      "submits": 1,
+      "visuals_unchanged": true,
+      "fragments_executed": 285
+    },
+    {
+      "kind": "delayed_native_flow",
+      "slide": "0x100000000",
+      "delay": 250,
+      "cancel": "stop",
+      "submits": 1,
+      "visuals_unchanged": true,
+      "fragments_executed": 176
+    },
+    {
+      "kind": "delayed_native_flow",
+      "slide": "0x100000000",
+      "delay": 250,
+      "cancel": "reset",
+      "submits": 1,
+      "visuals_unchanged": true,
+      "fragments_executed": 176
+    },
+    {
+      "kind": "delayed_native_flow",
+      "slide": "0x100000000",
+      "delay": 1094,
+      "cancel": null,
+      "submits": 1,
+      "visuals_unchanged": true,
+      "fragments_executed": 285
+    },
+    {
+      "kind": "delayed_native_flow",
+      "slide": "0x100000000",
+      "delay": 1094,
+      "cancel": "stop",
+      "submits": 1,
+      "visuals_unchanged": true,
+      "fragments_executed": 176
+    },
+    {
+      "kind": "delayed_native_flow",
+      "slide": "0x100000000",
+      "delay": 1094,
+      "cancel": "reset",
+      "submits": 1,
+      "visuals_unchanged": true,
+      "fragments_executed": 176
+    },
+    {
+      "kind": "delayed_native_flow",
+      "slide": "0x100000000",
+      "delay": 5000,
+      "cancel": null,
+      "submits": 1,
+      "visuals_unchanged": true,
+      "fragments_executed": 285
+    },
+    {
+      "kind": "delayed_native_flow",
+      "slide": "0x100000000",
+      "delay": 5000,
+      "cancel": "stop",
+      "submits": 1,
+      "visuals_unchanged": true,
+      "fragments_executed": 176
+    },
+    {
+      "kind": "delayed_native_flow",
+      "slide": "0x100000000",
+      "delay": 5000,
+      "cancel": "reset",
+      "submits": 1,
+      "visuals_unchanged": true,
+      "fragments_executed": 176
+    },
+    {
+      "kind": "cutscene",
+      "name": "sound/voice_talk/english/cut/cut_7005_01.wav",
+      "slide": "0x100000000",
+      "bounded": true
+    },
+    {
+      "kind": "cutscene",
+      "name": "sound/voice_talk/english/cut/cut_1003_03.wav",
+      "slide": "0x100000000",
+      "bounded": true
+    },
+    {
+      "kind": "paired_native_start",
+      "name": "sound/player/footstep/footstep01_stone01_06.wav",
+      "slide": "0x0",
+      "delay": 0
+    },
+    {
+      "kind": "paired_native_start",
+      "name": "sound/player/footstep/footstep01_stone01_06.wav",
+      "slide": "0x0",
+      "delay": 51
+    },
+    {
+      "kind": "paired_native_start",
+      "name": "sound/player/footstep/footstep01_stone01_06.wav",
+      "slide": "0x0",
+      "delay": 1094
+    },
+    {
+      "kind": "paired_native_start",
+      "name": "sound/player/cloth_mvmt_player/cloth_mvmt_run_01.wav",
+      "slide": "0x0",
+      "delay": 0
+    },
+    {
+      "kind": "paired_native_start",
+      "name": "sound/player/cloth_mvmt_player/cloth_mvmt_run_01.wav",
+      "slide": "0x0",
+      "delay": 51
+    },
+    {
+      "kind": "paired_native_start",
+      "name": "sound/player/cloth_mvmt_player/cloth_mvmt_run_01.wav",
+      "slide": "0x0",
+      "delay": 1094
+    },
+    {
+      "kind": "paired_native_start",
+      "name": "sound/player/item/item_get_03.wav",
+      "slide": "0x0",
+      "delay": 0
+    },
+    {
+      "kind": "paired_native_start",
+      "name": "sound/player/item/item_get_03.wav",
+      "slide": "0x0",
+      "delay": 51
+    },
+    {
+      "kind": "paired_native_start",
+      "name": "sound/player/item/item_get_03.wav",
+      "slide": "0x0",
+      "delay": 1094
+    },
+    {
+      "kind": "paired_native_start",
+      "name": "sound/ui/common/ui_get_collection01.wav",
+      "slide": "0x0",
+      "delay": 0
+    },
+    {
+      "kind": "paired_native_start",
+      "name": "sound/ui/common/ui_get_collection01.wav",
+      "slide": "0x0",
+      "delay": 51
+    },
+    {
+      "kind": "paired_native_start",
+      "name": "sound/ui/common/ui_get_collection01.wav",
+      "slide": "0x0",
+      "delay": 1094
+    },
+    {
+      "kind": "paired_native_start",
+      "name": "sound/voice_talk/english/cut/cut_7005_01.wav",
+      "slide": "0x0",
+      "delay": 0
+    },
+    {
+      "kind": "paired_native_start",
+      "name": "sound/voice_talk/english/cut/cut_7005_01.wav",
+      "slide": "0x0",
+      "delay": 51
+    },
+    {
+      "kind": "paired_native_start",
+      "name": "sound/voice_talk/english/cut/cut_7005_01.wav",
+      "slide": "0x0",
+      "delay": 1094
+    },
+    {
+      "kind": "paired_native_start",
+      "name": "sound/voice_talk/english/cut/cut_1003_02.wav",
+      "slide": "0x0",
+      "delay": 0
+    },
+    {
+      "kind": "paired_native_start",
+      "name": "sound/voice_talk/english/cut/cut_1003_02.wav",
+      "slide": "0x0",
+      "delay": 51
+    },
+    {
+      "kind": "paired_native_start",
+      "name": "sound/voice_talk/english/cut/cut_1003_02.wav",
+      "slide": "0x0",
+      "delay": 1094
+    },
+    {
+      "kind": "paired_native_start",
+      "name": "sound/voice_talk/japanese/cut/cut_6001_01.wav",
+      "slide": "0x0",
+      "delay": 0
+    },
+    {
+      "kind": "paired_native_start",
+      "name": "sound/voice_talk/japanese/cut/cut_6001_01.wav",
+      "slide": "0x0",
+      "delay": 51
+    },
+    {
+      "kind": "paired_native_start",
+      "name": "sound/voice_talk/japanese/cut/cut_6001_01.wav",
+      "slide": "0x0",
+      "delay": 1094
+    },
+    {
+      "kind": "paired_native_start",
+      "name": "sound/enemy/attack.wav",
+      "slide": "0x0",
+      "delay": 0
+    },
+    {
+      "kind": "paired_native_start",
+      "name": "sound/enemy/attack.wav",
+      "slide": "0x0",
+      "delay": 51
+    },
+    {
+      "kind": "paired_native_start",
+      "name": "sound/enemy/attack.wav",
+      "slide": "0x0",
+      "delay": 1094
+    },
+    {
+      "kind": "paired_native_start",
+      "name": "sound/ui/common/menu.wav",
+      "slide": "0x0",
+      "delay": 0
+    },
+    {
+      "kind": "paired_native_start",
+      "name": "sound/ui/common/menu.wav",
+      "slide": "0x0",
+      "delay": 51
+    },
+    {
+      "kind": "paired_native_start",
+      "name": "sound/ui/common/menu.wav",
+      "slide": "0x0",
+      "delay": 1094
+    },
+    {
+      "kind": "paired_native_start",
+      "name": "sound/ambient/oneshot.wav",
+      "slide": "0x0",
+      "delay": 0
+    },
+    {
+      "kind": "paired_native_start",
+      "name": "sound/ambient/oneshot.wav",
+      "slide": "0x0",
+      "delay": 51
+    },
+    {
+      "kind": "paired_native_start",
+      "name": "sound/ambient/oneshot.wav",
+      "slide": "0x0",
+      "delay": 1094
+    },
+    {
+      "kind": "pair_gate",
+      "slide": "0x0",
+      "mode": "eligible",
+      "paired": true
+    },
+    {
+      "kind": "pair_gate",
+      "slide": "0x0",
+      "mode": "second_block",
+      "paired": false
+    },
+    {
+      "kind": "pair_gate",
+      "slide": "0x0",
+      "mode": "first_flag_clear",
+      "paired": false
+    },
+    {
+      "kind": "pair_gate",
+      "slide": "0x0",
+      "mode": "not_submitted",
+      "paired": false
+    },
+    {
+      "kind": "pair_gate",
+      "slide": "0x0",
+      "mode": "resident_only",
+      "paired": false
+    },
+    {
+      "kind": "pair_gate",
+      "slide": "0x0",
+      "mode": "loop",
+      "paired": false
+    },
+    {
+      "kind": "pair_gate",
+      "slide": "0x0",
+      "mode": "resume",
+      "paired": false
+    },
+    {
+      "kind": "pair_gate",
+      "slide": "0x0",
+      "mode": "different_voice",
+      "paired": false
+    },
+    {
+      "kind": "pair_gate",
+      "slide": "0x0",
+      "mode": "different_sample",
+      "paired": false
+    },
+    {
+      "kind": "pair_gate",
+      "slide": "0x0",
+      "mode": "different_handle",
+      "paired": false
+    },
+    {
+      "kind": "pair_gate",
+      "slide": "0x0",
+      "mode": "stopped",
+      "paired": false
+    },
+    {
+      "kind": "pair_gate",
+      "slide": "0x0",
+      "mode": "reset",
+      "paired": false
+    },
+    {
+      "kind": "pair_gate",
+      "slide": "0x0",
+      "mode": "paused",
+      "paired": false
+    },
+    {
+      "kind": "pair_gate",
+      "slide": "0x0",
+      "mode": "resumed",
+      "paired": false
+    },
+    {
+      "kind": "pair_gate",
+      "slide": "0x0",
+      "mode": "configured",
+      "paired": false
+    },
+    {
+      "kind": "pair_gate",
+      "slide": "0x0",
+      "mode": "released",
+      "paired": false
+    },
+    {
+      "kind": "pair_gate",
+      "slide": "0x0",
+      "mode": "play_failed",
+      "paired": false
+    },
+    {
+      "kind": "pair_gate",
+      "slide": "0x0",
+      "mode": "already_consumed",
+      "paired": false
+    },
+    {
+      "kind": "pair_gate",
+      "slide": "0x0",
+      "mode": "unarmed",
+      "paired": false
+    },
+    {
+      "kind": "pair_gate",
+      "slide": "0x0",
+      "mode": "metadata_busy",
+      "paired": false
+    },
+    {
+      "kind": "pair_gate",
+      "slide": "0x0",
+      "mode": "missed_stop",
+      "paired": false
+    },
+    {
+      "kind": "pair_gate",
+      "slide": "0x0",
+      "mode": "missed_reset",
+      "paired": false
+    },
+    {
+      "kind": "pair_gate",
+      "slide": "0x0",
+      "mode": "epoch_changed",
+      "paired": false
+    },
+    {
+      "kind": "pair_gate",
+      "slide": "0x0",
+      "mode": "size",
+      "paired": false
+    },
+    {
+      "kind": "pair_gate",
+      "slide": "0x0",
+      "mode": "next",
+      "paired": false
+    },
+    {
+      "kind": "pair_gate",
+      "slide": "0x0",
+      "mode": "command",
+      "paired": false
+    },
+    {
+      "kind": "pair_gate",
+      "slide": "0x0",
+      "mode": "no_data",
+      "paired": false
+    },
+    {
+      "kind": "pair_gate",
+      "slide": "0x0",
+      "mode": "flags",
+      "paired": false
+    },
+    {
+      "kind": "pair_gate",
+      "slide": "0x0",
+      "mode": "count",
+      "paired": false
+    },
+    {
+      "kind": "pair_gate",
+      "slide": "0x0",
+      "mode": "no_block",
+      "paired": false
+    },
+    {
+      "kind": "pair_gate",
+      "slide": "0x0",
+      "mode": "empty_block",
+      "paired": false
+    },
+    {
+      "kind": "pair_gate",
+      "slide": "0x0",
+      "mode": "block_loop",
+      "paired": false
+    },
+    {
+      "kind": "pair_gate",
+      "slide": "0x0",
+      "mode": "submit_error",
+      "paired": true
+    },
+    {
+      "kind": "stop_then_reuse",
+      "slide": "0x0",
+      "passed": true
+    },
+    {
+      "kind": "multi_buffer",
+      "slide": "0x0",
+      "submissions": 3,
+      "paired": 1
+    },
+    {
+      "kind": "paired_native_start",
+      "name": "sound/player/footstep/footstep01_stone01_06.wav",
+      "slide": "0x100000000",
+      "delay": 0
+    },
+    {
+      "kind": "paired_native_start",
+      "name": "sound/player/footstep/footstep01_stone01_06.wav",
+      "slide": "0x100000000",
+      "delay": 51
+    },
+    {
+      "kind": "paired_native_start",
+      "name": "sound/player/footstep/footstep01_stone01_06.wav",
+      "slide": "0x100000000",
+      "delay": 1094
+    },
+    {
+      "kind": "paired_native_start",
+      "name": "sound/player/cloth_mvmt_player/cloth_mvmt_run_01.wav",
+      "slide": "0x100000000",
+      "delay": 0
+    },
+    {
+      "kind": "paired_native_start",
+      "name": "sound/player/cloth_mvmt_player/cloth_mvmt_run_01.wav",
+      "slide": "0x100000000",
+      "delay": 51
+    },
+    {
+      "kind": "paired_native_start",
+      "name": "sound/player/cloth_mvmt_player/cloth_mvmt_run_01.wav",
+      "slide": "0x100000000",
+      "delay": 1094
+    },
+    {
+      "kind": "paired_native_start",
+      "name": "sound/player/item/item_get_03.wav",
+      "slide": "0x100000000",
+      "delay": 0
+    },
+    {
+      "kind": "paired_native_start",
+      "name": "sound/player/item/item_get_03.wav",
+      "slide": "0x100000000",
+      "delay": 51
+    },
+    {
+      "kind": "paired_native_start",
+      "name": "sound/player/item/item_get_03.wav",
+      "slide": "0x100000000",
+      "delay": 1094
+    },
+    {
+      "kind": "paired_native_start",
+      "name": "sound/ui/common/ui_get_collection01.wav",
+      "slide": "0x100000000",
+      "delay": 0
+    },
+    {
+      "kind": "paired_native_start",
+      "name": "sound/ui/common/ui_get_collection01.wav",
+      "slide": "0x100000000",
+      "delay": 51
+    },
+    {
+      "kind": "paired_native_start",
+      "name": "sound/ui/common/ui_get_collection01.wav",
+      "slide": "0x100000000",
+      "delay": 1094
+    },
+    {
+      "kind": "paired_native_start",
+      "name": "sound/voice_talk/english/cut/cut_7005_01.wav",
+      "slide": "0x100000000",
+      "delay": 0
+    },
+    {
+      "kind": "paired_native_start",
+      "name": "sound/voice_talk/english/cut/cut_7005_01.wav",
+      "slide": "0x100000000",
+      "delay": 51
+    },
+    {
+      "kind": "paired_native_start",
+      "name": "sound/voice_talk/english/cut/cut_7005_01.wav",
+      "slide": "0x100000000",
+      "delay": 1094
+    },
+    {
+      "kind": "paired_native_start",
+      "name": "sound/voice_talk/english/cut/cut_1003_02.wav",
+      "slide": "0x100000000",
+      "delay": 0
+    },
+    {
+      "kind": "paired_native_start",
+      "name": "sound/voice_talk/english/cut/cut_1003_02.wav",
+      "slide": "0x100000000",
+      "delay": 51
+    },
+    {
+      "kind": "paired_native_start",
+      "name": "sound/voice_talk/english/cut/cut_1003_02.wav",
+      "slide": "0x100000000",
+      "delay": 1094
+    },
+    {
+      "kind": "paired_native_start",
+      "name": "sound/voice_talk/japanese/cut/cut_6001_01.wav",
+      "slide": "0x100000000",
+      "delay": 0
+    },
+    {
+      "kind": "paired_native_start",
+      "name": "sound/voice_talk/japanese/cut/cut_6001_01.wav",
+      "slide": "0x100000000",
+      "delay": 51
+    },
+    {
+      "kind": "paired_native_start",
+      "name": "sound/voice_talk/japanese/cut/cut_6001_01.wav",
+      "slide": "0x100000000",
+      "delay": 1094
+    },
+    {
+      "kind": "paired_native_start",
+      "name": "sound/enemy/attack.wav",
+      "slide": "0x100000000",
+      "delay": 0
+    },
+    {
+      "kind": "paired_native_start",
+      "name": "sound/enemy/attack.wav",
+      "slide": "0x100000000",
+      "delay": 51
+    },
+    {
+      "kind": "paired_native_start",
+      "name": "sound/enemy/attack.wav",
+      "slide": "0x100000000",
+      "delay": 1094
+    },
+    {
+      "kind": "paired_native_start",
+      "name": "sound/ui/common/menu.wav",
+      "slide": "0x100000000",
+      "delay": 0
+    },
+    {
+      "kind": "paired_native_start",
+      "name": "sound/ui/common/menu.wav",
+      "slide": "0x100000000",
+      "delay": 51
+    },
+    {
+      "kind": "paired_native_start",
+      "name": "sound/ui/common/menu.wav",
+      "slide": "0x100000000",
+      "delay": 1094
+    },
+    {
+      "kind": "paired_native_start",
+      "name": "sound/ambient/oneshot.wav",
+      "slide": "0x100000000",
+      "delay": 0
+    },
+    {
+      "kind": "paired_native_start",
+      "name": "sound/ambient/oneshot.wav",
+      "slide": "0x100000000",
+      "delay": 51
+    },
+    {
+      "kind": "paired_native_start",
+      "name": "sound/ambient/oneshot.wav",
+      "slide": "0x100000000",
+      "delay": 1094
+    },
+    {
+      "kind": "pair_gate",
+      "slide": "0x100000000",
+      "mode": "eligible",
+      "paired": true
+    },
+    {
+      "kind": "pair_gate",
+      "slide": "0x100000000",
+      "mode": "second_block",
+      "paired": false
+    },
+    {
+      "kind": "pair_gate",
+      "slide": "0x100000000",
+      "mode": "first_flag_clear",
+      "paired": false
+    },
+    {
+      "kind": "pair_gate",
+      "slide": "0x100000000",
+      "mode": "not_submitted",
+      "paired": false
+    },
+    {
+      "kind": "pair_gate",
+      "slide": "0x100000000",
+      "mode": "resident_only",
+      "paired": false
+    },
+    {
+      "kind": "pair_gate",
+      "slide": "0x100000000",
+      "mode": "loop",
+      "paired": false
+    },
+    {
+      "kind": "pair_gate",
+      "slide": "0x100000000",
+      "mode": "resume",
+      "paired": false
+    },
+    {
+      "kind": "pair_gate",
+      "slide": "0x100000000",
+      "mode": "different_voice",
+      "paired": false
+    },
+    {
+      "kind": "pair_gate",
+      "slide": "0x100000000",
+      "mode": "different_sample",
+      "paired": false
+    },
+    {
+      "kind": "pair_gate",
+      "slide": "0x100000000",
+      "mode": "different_handle",
+      "paired": false
+    },
+    {
+      "kind": "pair_gate",
+      "slide": "0x100000000",
+      "mode": "stopped",
+      "paired": false
+    },
+    {
+      "kind": "pair_gate",
+      "slide": "0x100000000",
+      "mode": "reset",
+      "paired": false
+    },
+    {
+      "kind": "pair_gate",
+      "slide": "0x100000000",
+      "mode": "paused",
+      "paired": false
+    },
+    {
+      "kind": "pair_gate",
+      "slide": "0x100000000",
+      "mode": "resumed",
+      "paired": false
+    },
+    {
+      "kind": "pair_gate",
+      "slide": "0x100000000",
+      "mode": "configured",
+      "paired": false
+    },
+    {
+      "kind": "pair_gate",
+      "slide": "0x100000000",
+      "mode": "released",
+      "paired": false
+    },
+    {
+      "kind": "pair_gate",
+      "slide": "0x100000000",
+      "mode": "play_failed",
+      "paired": false
+    },
+    {
+      "kind": "pair_gate",
+      "slide": "0x100000000",
+      "mode": "already_consumed",
+      "paired": false
+    },
+    {
+      "kind": "pair_gate",
+      "slide": "0x100000000",
+      "mode": "unarmed",
+      "paired": false
+    },
+    {
+      "kind": "pair_gate",
+      "slide": "0x100000000",
+      "mode": "metadata_busy",
+      "paired": false
+    },
+    {
+      "kind": "pair_gate",
+      "slide": "0x100000000",
+      "mode": "missed_stop",
+      "paired": false
+    },
+    {
+      "kind": "pair_gate",
+      "slide": "0x100000000",
+      "mode": "missed_reset",
+      "paired": false
+    },
+    {
+      "kind": "pair_gate",
+      "slide": "0x100000000",
+      "mode": "epoch_changed",
+      "paired": false
+    },
+    {
+      "kind": "pair_gate",
+      "slide": "0x100000000",
+      "mode": "size",
+      "paired": false
+    },
+    {
+      "kind": "pair_gate",
+      "slide": "0x100000000",
+      "mode": "next",
+      "paired": false
+    },
+    {
+      "kind": "pair_gate",
+      "slide": "0x100000000",
+      "mode": "command",
+      "paired": false
+    },
+    {
+      "kind": "pair_gate",
+      "slide": "0x100000000",
+      "mode": "no_data",
+      "paired": false
+    },
+    {
+      "kind": "pair_gate",
+      "slide": "0x100000000",
+      "mode": "flags",
+      "paired": false
+    },
+    {
+      "kind": "pair_gate",
+      "slide": "0x100000000",
+      "mode": "count",
+      "paired": false
+    },
+    {
+      "kind": "pair_gate",
+      "slide": "0x100000000",
+      "mode": "no_block",
+      "paired": false
+    },
+    {
+      "kind": "pair_gate",
+      "slide": "0x100000000",
+      "mode": "empty_block",
+      "paired": false
+    },
+    {
+      "kind": "pair_gate",
+      "slide": "0x100000000",
+      "mode": "block_loop",
+      "paired": false
+    },
+    {
+      "kind": "pair_gate",
+      "slide": "0x100000000",
+      "mode": "submit_error",
+      "paired": true
+    },
+    {
+      "kind": "stop_then_reuse",
+      "slide": "0x100000000",
+      "passed": true
+    },
+    {
+      "kind": "multi_buffer",
+      "slide": "0x100000000",
+      "submissions": 3,
+      "paired": 1
+    }
+  ],
+  "spec_sha256": "084d1c73751261683121a882811f19f388771e57441f12f2709474cca39f4ec8",
+  "source_sha256": "329bb341b6d0663e3c6122f6cac74962a663912165c33b3a9dbc4d1f96833abb",
+  "verifier_sha256": "31407857782689ae2cc3da8db6454b0d0176a9f780b5b6228fa546a22fb823fd",
+  "synthetic_executable_page_unmapped": true,
+  "slides": [
+    "0x0",
+    "0x100000000"
+  ],
+  "no_resident_read_changes": true,
+  "ngs_parameter_chain_modeled": true,
+  "paired_first_block": true,
+  "runtime_validated": false,
+  "audio_fixed": false,
+  "limitations": [
+    "Native NGS responses are modeled locally; no real output or complete fix is established.",
+    "Existing xref indexing cannot rule out every computed runtime reference.",
+    "Patch fragments have no additional exception unwind records; exception propagation is unverified.",
+    "Pairing covers eligible first non-looping stream submissions across resources/languages; resident-only and Bink paths are unchanged.",
+    "One API parameter chain is emitted; native NGS atomicity, error rollback, and actual audible recovery are not proven.",
+    "The older grace/prefetch policy remains limited to chapter-2 English tracks and four short-effect prefixes.",
+    "Pair lifecycle contention invalidates tokens conservatively; full same-voice concurrent stop/submit ordering is not established."
+  ]
+}

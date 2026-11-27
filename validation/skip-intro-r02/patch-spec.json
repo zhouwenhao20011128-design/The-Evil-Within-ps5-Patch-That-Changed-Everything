@@ -1,0 +1,21 @@
+{
+  "option": "Skip Intro Logo",
+  "source_sha256": "329bb341b6d0663e3c6122f6cac74962a663912165c33b3a9dbc4d1f96833abb",
+  "baseline_sha256": "84cb2fd5958e669881866a3032ceb52eced74ee0762f37ec430773b1b4a4adbd",
+  "builder_sha256": "02aa066d6673bb690f0be60314926751c22ac924baae3b60561923e6b7647c28",
+  "writes": [
+    {
+      "address": "0x4101d5",
+      "original": "ff5050",
+      "replacement": "909090",
+      "meaning": "Remove only the startup Tango video play call; no changed selector or cleanup branch."
+    }
+  ],
+  "preserved_native_selector": "0x40fe37: 0f95c3",
+  "preserved_wait_function": "0x45c900",
+  "preserved_boot_init_method": "0x45c5b0",
+  "video_asset": "bink/tango_logo.bk2",
+  "previous_release_status": "withdrawn_after_user_reported_startup_cover_stall",
+  "failure_root_cause_confirmed": false,
+  "runtime_validated": false
+}
