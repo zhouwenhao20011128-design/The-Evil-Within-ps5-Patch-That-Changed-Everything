@@ -2,7 +2,6 @@
 <Patch>
   <TitleID>
     <ID>CUSA00203</ID>
-    <ID>CUSA01190</ID>
   </TitleID>
   <Metadata Title="The Evil Within" Name="1440p + UI Fix" NeoRequires="pro" Note="2560x1440 rendering. Includes the complete weapon wheel, HUD and crossbow UI fixes. Choose one resolution. Requires PS4 Pro mode. Fully restart after changes." Author="gasb07; TEW local research" PatchVer="1.0" AppVer="01.06" AppElf="eboot.bin">
     <PatchList>

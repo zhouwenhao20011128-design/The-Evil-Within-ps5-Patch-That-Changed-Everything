@@ -1,19 +1,18 @@
 # The Evil Within PS5 Patch — That Changed Everything
 
-One patch collection for **The Evil Within, PS4 edition, CUSA00203 and CUSA01190 (Hong Kong), update 01.06**. Developed primarily on PS5 Pro with NeoEnabler.
+Separate regional patch packages for **The Evil Within, PS4 edition, CUSA00203 and CUSA01190 (Hong Kong), update 01.06**. Developed primarily on PS5 Pro with NeoEnabler.
 
-一份通用补丁内容，支持 **《恶灵附身》PS4 版 CUSA00203 与港版 CUSA01190，更新版本均为 01.06**。主要在 PS5 Pro / NeoEnabler 环境中开发与测试。
+两个独立区域补丁包，支持 **《恶灵附身》PS4 版 CUSA00203 与港版 CUSA01190，更新版本均为 01.06**。主要在 PS5 Pro / NeoEnabler 环境中开发与测试。
 
-**Current release / 当前版本：`tew-0106-unified-r01`**
+**Current releases / 当前版本：`tew-cusa00203-0106-regional-r01` · `tew-cusa01190-0106-regional-r01`**
 
-- **[Universal XML / 通用 XML](TheEvilWithin_01.06.xml)**
 - **Ready to install / 按编号直接安装：[CUSA00203.xml](CUSA00203.xml) · [CUSA01190.xml](CUSA01190.xml)**
-- **[Complete ZIP / 完整压缩包](https://github.com/zhouwenhao20011128-design/The-Evil-Within-ps5-Patch-That-Changed-Everything/raw/refs/heads/main/downloads/tew-0106-unified-r01.zip)**
+- **ZIP：[CUSA00203](downloads/tew-cusa00203-0106-regional-r01.zip) · [CUSA01190 港版](downloads/tew-cusa01190-0106-regional-r01.zip)**
 - [English guide](#english-guide) · [中文使用说明](#中文使用说明)
 
-The three root XML files are **byte-for-byte identical**, with both title IDs declared and one set of 13 options. They are alternative filenames for the same content. **The revised `Skip Intro Logo` is now confirmed working by the user on console.** This feedback does not certify a separate CUSA01190 playthrough; the Hong Kong port has passed offline compatibility checks.
+Each regional XML declares **only its own title ID** and contains the same 13 options and patch writes. Download the file matching your installed game; keep its existing filename. **The revised `Skip Intro Logo` is now confirmed working by the user on console.** This feedback does not certify a separate CUSA01190 playthrough; the Hong Kong port has passed offline compatibility checks.
 
-根目录三份 XML **内容完全相同**：声明两个游戏编号，共用一套 13 个选项。它们只是同一内容的不同文件名。**用户现已确认修订版 `Skip Intro Logo` 实机可用。** 此反馈不等于港版全流程验证；港版目前已完成本地兼容性核对。
+两个 XML **各自只声明对应游戏编号**，均保留相同的 13 个选项及补丁指令。按实际游戏编号下载对应文件，保持原文件名安装。**用户现已确认修订版 `Skip Intro Logo` 实机可用。** 此反馈不等于港版全流程验证；港版目前已完成本地兼容性核对。
 
 ## English guide
 
@@ -33,20 +32,20 @@ The Hong Kong executable has the same eight SELF segment payloads, program heade
 
 Use a working [NeoEnabler](https://github.com/gasb07/NeoEnabler) and compatible PS4 XML patch environment. This package does not install that environment. Pro, 8 GiB and 120 Hz requirements remain encoded in XML. The setup above is a record of testing, not a claim that every other setup is incompatible.
 
-### Install the unified content
+### Install the matching regional package
 
-**NeoEnabler reads patches from the installed game's title-ID filename. A universal XML placed under an arbitrary filename will not automatically appear for both games.**
+**NeoEnabler reads patches from the installed game's title-ID filename. Use the matching regional XML without renaming or merging it.**
 
 1. Confirm the installed title ID and version: CUSA00203 or CUSA01190, **01.06**.
 2. Fully close the game and back up the existing regional XML, if present.
-3. Download the ZIP and use the matching ready-named XML, or download the universal XML and rename it:
+3. Download the matching regional ZIP or XML and keep its filename:
 
    | Installed game | Required console destination |
    | --- | --- |
    | CUSA00203 | `/data/user/patches/xml_orbis/CUSA00203.xml` |
    | CUSA01190 | `/data/user/patches/xml_orbis/CUSA01190.xml` |
 
-   If both games are installed, place an identical copy at each destination. When downloading from GitHub, use **Raw / Download raw file**, not a saved HTML page.
+   If both games are installed, place each regional XML at its corresponding destination. When downloading from GitHub, use **Raw / Download raw file**, not a saved HTML page.
 4. Refresh the game's patch list in NeoEnabler. Choose at most **one resolution** and **one FPS option**, plus the independent features you want.
 5. `Skip Intro Logo` may now be enabled normally. It remains optional; this update does not automatically change your selected options.
 6. Apply settings, keep NeoEnabler running for launch requirements, and launch from a fully closed state. Repeat this after changing XML or options.
@@ -101,11 +100,11 @@ Install only one variant per regional destination, then fully restart. Do not me
 
 ### Validation and files
 
-The preceding release/port checks covered **2,048 legal full-package selections**, write conflicts, native parser requirements, target executable and resource compatibility. This consolidation changes the title-ID list and intro status note only; all patch writes remain identical. New native parser checks confirm both title IDs, 13 options per installed filename, retained setting hashes and 01.06 gating. Fallbacks are checked as well.
+The preceding release/port checks covered **2,048 legal full-package selections**, write conflicts, native parser requirements, target executable and resource compatibility. This packaging update restores one title ID per XML and retains the confirmed intro status note; all patch writes remain identical. Native parser checks confirm each single regional title ID, 13 options, retained setting hashes and 01.06 gating. Fallbacks are checked as well.
 
 The original audio candidate has 418 local instruction cases; the revised intro has 18 modeled local scenarios. These are not full-console emulation or a full playthrough. Frozen reports retain their original status; later console feedback is recorded in [public-status.json](validation/public-status.json).
 
-`TheEvilWithin_01.06.xml` is the canonical combined content. The two regional XML files are identical installation copies. `validation/` contains retained research checks and the regional/unified packaging reports; `source/` contains selected assembly for review, not a standalone end-to-end rebuild system. No game PKG, complete executable, extracted game assets or raw console recordings are distributed.
+`CUSA00203.xml` and `CUSA01190.xml` are separate regional installation files. Each ZIP includes only its own regional XML and fallbacks. `validation/` contains retained research checks and the regional packaging reports; `source/` contains selected assembly for review, not a standalone end-to-end rebuild system. No game PKG, complete executable, extracted game assets or raw console recordings are distributed.
 
 Run `shasum -a 256 -c SHA256SUMS.txt` from the extracted package or repository to verify its files.
 
@@ -121,20 +120,20 @@ Run `shasum -a 256 -c SHA256SUMS.txt` from the extracted package or repository t
 
 ### 安装方法
 
-**通用 XML 可以声明两个编号，但主机仍按游戏编号寻找文件；把通用名称直接放进去，不会自动给两个游戏加载。**
+**主机按游戏编号寻找 XML。请使用对应区域文件，保持文件名，不要合并。**
 
 1. 确认游戏编号为 CUSA00203 或 CUSA01190，并已安装对应区域的 **01.06 更新**。
 2. 完全关闭游戏，备份主机已有 XML。
-3. 下载完整 ZIP，选择里面已命名的文件；或下载通用 XML 后改名，复制到：
+3. 下载对应区域的 ZIP 或 XML，保持文件名并复制到：
 
    | 游戏编号 | 主机目标路径 |
    | --- | --- |
    | CUSA00203 | `/data/user/patches/xml_orbis/CUSA00203.xml` |
    | CUSA01190 | `/data/user/patches/xml_orbis/CUSA01190.xml` |
 
-   两个游戏都安装时，在两个路径各放一份完全相同的内容即可。GitHub 下载请用 **Raw / Download raw file**，不要保存成 HTML 网页。
+   两个游戏都安装时，将各自区域的 XML 放到对应路径即可。GitHub 下载请用 **Raw / Download raw file**，不要保存成 HTML 网页。
 4. 刷新 NeoEnabler 中对应游戏的列表。**分辨率最多选一个，帧率最多选一个**，其余独立功能按喜好勾选。
-5. **`Skip Intro Logo` 已获实机成功反馈，可以正常勾选。** 它仍为可选功能，此次合并不会擅自改变勾选状态。
+5. **`Skip Intro Logo` 已获实机成功反馈，可以正常勾选。** 它仍为可选功能，本次整理不会改变勾选状态。
 6. 应用设置，保持 NeoEnabler 运行，再从完全关闭状态启动游戏。更换 XML 或选项后也需完全退出重启。
 
 沿用相同区域文件名升级时，13 个选项的名称及设置标识都不变，原有勾选可保留；从 00203 转到 01190 时，由于文件名参与标识计算，需要重新选择。
@@ -177,11 +176,11 @@ Run `shasum -a 256 -c SHA256SUMS.txt` from the extracted package or repository t
 
 ### 验证与文件
 
-此前整合/港版检查已覆盖 **2,048 种合法完整选项组合**、写入冲突、原生解析、程序与资源兼容。本次仅修改游戏编号列表和片头状态说明，所有补丁指令不变；新的原生解析检查确认两个编号、每个区域 13 个选项、设置标识保留及 01.06 版本限制，回退文件也已检查。
+此前整合/港版检查已覆盖 **2,048 种合法完整选项组合**、写入冲突、原生解析、程序与资源兼容。本次恢复每份 XML 只声明一个区域，保留片头已确认可用的说明，所有补丁指令不变；原生解析检查确认各自单一区域编号、13 个选项、设置标识保留及 01.06 版本限制，回退文件也已检查。
 
 声音补丁保留 418 个本地指令用例记录，片头修订保留 18 个模型用例记录。这些不是完整主机模拟或通关测试。冻结报告继续保留生成时的状态，后续实机反馈见 [public-status.json](validation/public-status.json)。
 
-`TheEvilWithin_01.06.xml` 为通用主文件，两个编号 XML 为内容完全相同的安装副本；`validation/` 保存研究与适配/整合报告，`source/` 为部分审阅用汇编源码，并非完整一键构建系统。不发布游戏 PKG、完整程序、提取的游戏素材或原始录像。
+`CUSA00203.xml` 与 `CUSA01190.xml` 为独立区域安装文件，每个 ZIP 只含对应区域的 XML 和回退文件；`validation/` 保存研究与区域适配报告，`source/` 为部分审阅用汇编源码，并非完整一键构建系统。不发布游戏 PKG、完整程序、提取的游戏素材或原始录像。
 
 可在解压目录或仓库目录运行 `shasum -a 256 -c SHA256SUMS.txt` 校验文件。
 

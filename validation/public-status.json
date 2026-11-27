@@ -1,5 +1,4 @@
 {
-  "release": "tew-0106-unified-r01",
   "game_version": "01.06",
   "reference_setup": {
     "console": "PS5 Pro",
@@ -28,5 +27,10 @@
     "CUSA00203",
     "CUSA01190"
   ],
-  "intro_selection": "Optional; user-confirmed working. Existing regional selections are retained; no forced enabling."
+  "intro_selection": "Optional; user-confirmed working. Existing regional selections are retained; no forced enabling.",
+  "releases": {
+    "CUSA00203": "tew-cusa00203-0106-regional-r01",
+    "CUSA01190": "tew-cusa01190-0106-regional-r01"
+  },
+  "distribution": "Separate regional XML files; each declares only its own title ID."
 }

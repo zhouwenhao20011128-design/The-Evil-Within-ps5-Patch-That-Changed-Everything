@@ -1,35 +1,32 @@
 {
   "status": "passed",
-  "latest_release": "tew-0106-unified-r01",
-  "title_ids": [
-    "CUSA00203",
-    "CUSA01190"
-  ],
-  "option_count": 13,
-  "preserved_prior_option_count": 13,
+  "releases": {
+    "CUSA00203": "tew-cusa00203-0106-regional-r01",
+    "CUSA01190": "tew-cusa01190-0106-regional-r01"
+  },
+  "one_title_id_per_xml": true,
   "patch_payloads_unchanged": true,
-  "universal_and_regional_xml_identical": true,
-  "local_readme_links_valid": true,
-  "archive_roundtrip_valid": true,
-  "withdrawn_intro_option_absent": true,
+  "same_region_settings_preserved": true,
   "intro_user_confirmation": "2026-11-27",
-  "no_game_payloads_or_raw_recordings_added": true,
+  "native_parser_cases": 6,
+  "local_readme_links_valid": true,
+  "archive_roundtrips_valid": true,
   "files": {
-    "TheEvilWithin_01.06.xml": {
-      "sha256": "e54a08b8238f59757fb5dea392142c678b987196a06209dcc71038c925c43302",
-      "bytes": 55957
-    },
     "CUSA00203.xml": {
-      "sha256": "e54a08b8238f59757fb5dea392142c678b987196a06209dcc71038c925c43302",
-      "bytes": 55957
+      "sha256": "b120da59df8701f19ef58c6066c0d3878b2f11899273f963f70ac7bbdc0f6076",
+      "bytes": 55934
     },
     "CUSA01190.xml": {
-      "sha256": "e54a08b8238f59757fb5dea392142c678b987196a06209dcc71038c925c43302",
-      "bytes": 55957
+      "sha256": "3b8cf663dbf4e30ff355355d80e0e714e34555b7b1e018a1ed9ff6917d28fa87",
+      "bytes": 55934
     },
-    "downloads/tew-0106-unified-r01.zip": {
-      "sha256": "82fad90db4a2faed0c1a7d7a9e68b73673ee5dc4f72b711c5ac02822a30aba3b",
-      "bytes": 159681
+    "downloads/tew-cusa00203-0106-regional-r01.zip": {
+      "sha256": "987062b36590d7f54368a8c7967e4209221f5ccc077251ed848f8337b76ba470",
+      "bytes": 115910
+    },
+    "downloads/tew-cusa01190-0106-regional-r01.zip": {
+      "sha256": "4d002338240e190581c1973536c0c92be31a97bd8cec098796205f30f1851203",
+      "bytes": 115904
     }
   }
 }
