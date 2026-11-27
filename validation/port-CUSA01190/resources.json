@@ -1,0 +1,1799 @@
+{
+  "status": "passed",
+  "target": "CUSA01190 01.06",
+  "archives": [
+    {
+      "name": "base/a_planted_seed_will_grow.tangoresource",
+      "source": "base",
+      "entries": 14717,
+      "checked": 6
+    },
+    {
+      "name": "base/an_emergency_call.tangoresource",
+      "source": "update",
+      "entries": 20150,
+      "checked": 2
+    },
+    {
+      "name": "base/an_evil_within.tangoresource",
+      "source": "base",
+      "entries": 27605,
+      "checked": 5
+    },
+    {
+      "name": "base/casualties.tangoresource",
+      "source": "base",
+      "entries": 20881,
+      "checked": 12
+    },
+    {
+      "name": "base/claws_of_the_horde.tangoresource",
+      "source": "base",
+      "entries": 20122,
+      "checked": 4
+    },
+    {
+      "name": "base/common.tangoresource",
+      "source": "update",
+      "entries": 9069,
+      "checked": 4
+    },
+    {
+      "name": "base/init.tangoresource",
+      "source": "update",
+      "entries": 30,
+      "checked": 0
+    },
+    {
+      "name": "base/inner_recesses.tangoresource",
+      "source": "base",
+      "entries": 28990,
+      "checked": 17
+    },
+    {
+      "name": "base/losing_grip_on_ourselves.tangoresource",
+      "source": "base",
+      "entries": 27528,
+      "checked": 6
+    },
+    {
+      "name": "base/modelviewer.tangoresource",
+      "source": "base",
+      "entries": 5387,
+      "checked": 1
+    },
+    {
+      "name": "base/remnants.tangoresource",
+      "source": "update",
+      "entries": 19917,
+      "checked": 6
+    },
+    {
+      "name": "base/reunion.tangoresource",
+      "source": "base",
+      "entries": 24229,
+      "checked": 6
+    },
+    {
+      "name": "base/the_craftsmans_tools.tangoresource",
+      "source": "base",
+      "entries": 22862,
+      "checked": 3
+    },
+    {
+      "name": "base/the_cruelest_intentions.tangoresource",
+      "source": "base",
+      "entries": 23086,
+      "checked": 5
+    },
+    {
+      "name": "base/the_keeper.tangoresource",
+      "source": "base",
+      "entries": 19933,
+      "checked": 10
+    },
+    {
+      "name": "base/the_ride.tangoresource",
+      "source": "base",
+      "entries": 17709,
+      "checked": 3
+    },
+    {
+      "name": "base/title.tangoresource",
+      "source": "update",
+      "entries": 3052,
+      "checked": 3
+    },
+    {
+      "name": "base/ulterior_motives.tangoresource",
+      "source": "base",
+      "entries": 20105,
+      "checked": 3
+    }
+  ],
+  "records": [
+    {
+      "archive": "base/a_planted_seed_will_grow.tangoresource",
+      "name": "generated/textures/textures/clut/default.bimage",
+      "kind": "lut",
+      "bytes": 22110,
+      "sha256": "ae392f709d1ef48f8d43b5fea62529b0547f68971e72bd1c32b4fc9afd706533",
+      "payload_fnv64": "1133b4cc881c4609",
+      "payload_sha256": "0c25dad0ec0d08c68191591850c35da401bf5a547bdaa3c0dbf1d9184d3a2542",
+      "identical_file": false,
+      "identical_reference": true,
+      "identical_mip_layout": true,
+      "container_difference_offsets": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "archive": "base/a_planted_seed_will_grow.tangoresource",
+      "name": "generated/textures/textures/clut/default.bimage",
+      "kind": "lut",
+      "bytes": 22110,
+      "sha256": "ae392f709d1ef48f8d43b5fea62529b0547f68971e72bd1c32b4fc9afd706533",
+      "payload_fnv64": "1133b4cc881c4609",
+      "payload_sha256": "0c25dad0ec0d08c68191591850c35da401bf5a547bdaa3c0dbf1d9184d3a2542",
+      "identical_file": false,
+      "identical_reference": true,
+      "identical_mip_layout": true,
+      "container_difference_offsets": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "archive": "base/a_planted_seed_will_grow.tangoresource",
+      "name": "generated/textures/textures/clut/ch7_hallway.bimage",
+      "kind": "lut",
+      "bytes": 22110,
+      "sha256": "f4a356b4eb88c572818e5479b57637e913500132f726ec9840551c555a7f5b93",
+      "payload_fnv64": "1952a639076391e8",
+      "payload_sha256": "0c758b6e4872075a4369d37c8c7548ad0672264d3a7ad5d83d65e90d881a655f",
+      "identical_file": false,
+      "identical_reference": true,
+      "identical_mip_layout": true,
+      "container_difference_offsets": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "archive": "base/a_planted_seed_will_grow.tangoresource",
+      "name": "generated/textures/textures/clut/save_first_color.bimage",
+      "kind": "lut",
+      "bytes": 22110,
+      "sha256": "f607968a9c83e84f3e752c7e5282bfd55ed2b1b09caff06efb3a17bf0dd5558b",
+      "payload_fnv64": "0001ba3d1688844b",
+      "payload_sha256": "d2969948094e1d2da1d47ba6a6a50ebc8f5246a1c573755a181b61b113ab0eb8",
+      "identical_file": false,
+      "identical_reference": true,
+      "identical_mip_layout": true,
+      "container_difference_offsets": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "archive": "base/a_planted_seed_will_grow.tangoresource",
+      "name": "generated/textures/textures/clut/save_grayscale.bimage",
+      "kind": "lut",
+      "bytes": 22110,
+      "sha256": "74be303ea38561cc2b4aefa2020cdc4a159aaef02a00e72b272fa8c54b678fd1",
+      "payload_fnv64": "b94f43f0494e5b44",
+      "payload_sha256": "ede42775dc2ef92be2aa681cdefb1d0cb48fd79e210bd3a504e2bd2beb84ba4d",
+      "identical_file": false,
+      "identical_reference": true,
+      "identical_mip_layout": true,
+      "container_difference_offsets": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "archive": "base/a_planted_seed_will_grow.tangoresource",
+      "name": "generated/textures/textures/clut/ch4_asylum.bimage",
+      "kind": "lut",
+      "bytes": 22110,
+      "sha256": "c94cebbf74d81c44e8fd0fa7e7686e49ee2931063a0d41c21924d319848d2982",
+      "payload_fnv64": "f3f6171f3e0943f1",
+      "payload_sha256": "6d66d88b2dd7b24adc466ada83d61fe0071bad1c3ad0a8b08dcab9e98432c8a8",
+      "identical_file": false,
+      "identical_reference": true,
+      "identical_mip_layout": true,
+      "container_difference_offsets": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "archive": "base/an_emergency_call.tangoresource",
+      "name": "generated/textures/textures/clut/default.bimage",
+      "kind": "lut",
+      "bytes": 22110,
+      "sha256": "2983b43e7806c1130a55106ec6c874d8500bbccf5fc0ad9f0c7e2b69a9f14276",
+      "payload_fnv64": "1133b4cc881c4609",
+      "payload_sha256": "0c25dad0ec0d08c68191591850c35da401bf5a547bdaa3c0dbf1d9184d3a2542",
+      "identical_file": false,
+      "identical_reference": true,
+      "identical_mip_layout": true,
+      "container_difference_offsets": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "archive": "base/an_emergency_call.tangoresource",
+      "name": "generated/textures/textures/clut/default.bimage",
+      "kind": "lut",
+      "bytes": 22110,
+      "sha256": "2983b43e7806c1130a55106ec6c874d8500bbccf5fc0ad9f0c7e2b69a9f14276",
+      "payload_fnv64": "1133b4cc881c4609",
+      "payload_sha256": "0c25dad0ec0d08c68191591850c35da401bf5a547bdaa3c0dbf1d9184d3a2542",
+      "identical_file": false,
+      "identical_reference": true,
+      "identical_mip_layout": true,
+      "container_difference_offsets": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "archive": "base/an_evil_within.tangoresource",
+      "name": "generated/textures/textures/clut/default.bimage",
+      "kind": "lut",
+      "bytes": 22110,
+      "sha256": "ae392f709d1ef48f8d43b5fea62529b0547f68971e72bd1c32b4fc9afd706533",
+      "payload_fnv64": "1133b4cc881c4609",
+      "payload_sha256": "0c25dad0ec0d08c68191591850c35da401bf5a547bdaa3c0dbf1d9184d3a2542",
+      "identical_file": false,
+      "identical_reference": true,
+      "identical_mip_layout": true,
+      "container_difference_offsets": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "archive": "base/an_evil_within.tangoresource",
+      "name": "generated/textures/textures/clut/ch14_eyeworld_03.bimage",
+      "kind": "lut",
+      "bytes": 22110,
+      "sha256": "6a3e50c9140b638d79e095a282d2a2a95b47194a9674bef68db90bb5d789714f",
+      "payload_fnv64": "de183dbd10e88cf6",
+      "payload_sha256": "0a9817814d3ede75d3f56dc14aaf6d066f5d490e08b33eefba5916da3b0e1566",
+      "identical_file": false,
+      "identical_reference": true,
+      "identical_mip_layout": true,
+      "container_difference_offsets": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "archive": "base/an_evil_within.tangoresource",
+      "name": "generated/textures/textures/clut/default.bimage",
+      "kind": "lut",
+      "bytes": 22110,
+      "sha256": "ae392f709d1ef48f8d43b5fea62529b0547f68971e72bd1c32b4fc9afd706533",
+      "payload_fnv64": "1133b4cc881c4609",
+      "payload_sha256": "0c25dad0ec0d08c68191591850c35da401bf5a547bdaa3c0dbf1d9184d3a2542",
+      "identical_file": false,
+      "identical_reference": true,
+      "identical_mip_layout": true,
+      "container_difference_offsets": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "archive": "base/an_evil_within.tangoresource",
+      "name": "generated/textures/textures/clut/save_first_color.bimage",
+      "kind": "lut",
+      "bytes": 22110,
+      "sha256": "f607968a9c83e84f3e752c7e5282bfd55ed2b1b09caff06efb3a17bf0dd5558b",
+      "payload_fnv64": "0001ba3d1688844b",
+      "payload_sha256": "d2969948094e1d2da1d47ba6a6a50ebc8f5246a1c573755a181b61b113ab0eb8",
+      "identical_file": false,
+      "identical_reference": true,
+      "identical_mip_layout": true,
+      "container_difference_offsets": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "archive": "base/an_evil_within.tangoresource",
+      "name": "generated/textures/textures/clut/save_grayscale.bimage",
+      "kind": "lut",
+      "bytes": 22110,
+      "sha256": "74be303ea38561cc2b4aefa2020cdc4a159aaef02a00e72b272fa8c54b678fd1",
+      "payload_fnv64": "b94f43f0494e5b44",
+      "payload_sha256": "ede42775dc2ef92be2aa681cdefb1d0cb48fd79e210bd3a504e2bd2beb84ba4d",
+      "identical_file": false,
+      "identical_reference": true,
+      "identical_mip_layout": true,
+      "container_difference_offsets": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "archive": "base/casualties.tangoresource",
+      "name": "generated/textures/textures/clut/default.bimage",
+      "kind": "lut",
+      "bytes": 22110,
+      "sha256": "ae392f709d1ef48f8d43b5fea62529b0547f68971e72bd1c32b4fc9afd706533",
+      "payload_fnv64": "1133b4cc881c4609",
+      "payload_sha256": "0c25dad0ec0d08c68191591850c35da401bf5a547bdaa3c0dbf1d9184d3a2542",
+      "identical_file": false,
+      "identical_reference": true,
+      "identical_mip_layout": true,
+      "container_difference_offsets": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "archive": "base/casualties.tangoresource",
+      "name": "generated/textures/textures/clut/ch12_hotel_inside_01.bimage",
+      "kind": "lut",
+      "bytes": 22110,
+      "sha256": "62920b25a33bc3045a2aae45e447fb21cf9540dfef80444feb0eaefff728dbe7",
+      "payload_fnv64": "e1930bbd216d3db4",
+      "payload_sha256": "1d05c495488b02fc42b77a6ca70dd2426ef4986457632e3dc7179b0d29c2bf8d",
+      "identical_file": false,
+      "identical_reference": true,
+      "identical_mip_layout": true,
+      "container_difference_offsets": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "archive": "base/casualties.tangoresource",
+      "name": "generated/textures/textures/clut/ch12_hotel_inside_02.bimage",
+      "kind": "lut",
+      "bytes": 22110,
+      "sha256": "f05179cac6f5c5ba25551c801625273c129c797a87c701c66393f1f57e561264",
+      "payload_fnv64": "7cf35f17179f0f38",
+      "payload_sha256": "b290548159e405a2d92ec5c560bc4deecfeb584c6291a99ff12b8dcb416e9a6d",
+      "identical_file": false,
+      "identical_reference": true,
+      "identical_mip_layout": true,
+      "container_difference_offsets": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "archive": "base/casualties.tangoresource",
+      "name": "generated/textures/textures/clut/ch12_hotel_outside_01.bimage",
+      "kind": "lut",
+      "bytes": 22110,
+      "sha256": "1774184928dd0ed983277fac0bce3ee77653cfd50410a3d4ced9c557a38f6445",
+      "payload_fnv64": "1446ee267ddd9515",
+      "payload_sha256": "e54890fd8d5d28ec204d53bf727374fac192330a43784e63a598eec24e8f6c0b",
+      "identical_file": false,
+      "identical_reference": true,
+      "identical_mip_layout": true,
+      "container_difference_offsets": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "archive": "base/casualties.tangoresource",
+      "name": "generated/textures/textures/clut/ch12_hotel_outside_ending_01.bimage",
+      "kind": "lut",
+      "bytes": 22110,
+      "sha256": "74d56509f8fdd62a6c344c1b54d0b1f472c900f4a434d9a0a1700e55615cc9e2",
+      "payload_fnv64": "d0472bf024fa1b68",
+      "payload_sha256": "e0e37a3d75fe331f3b07e3adaf128a7469db10930c7c2bbfedf2abf073027522",
+      "identical_file": false,
+      "identical_reference": true,
+      "identical_mip_layout": true,
+      "container_difference_offsets": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "archive": "base/casualties.tangoresource",
+      "name": "generated/textures/textures/clut/ch12_hotel_inside_nopll_01.bimage",
+      "kind": "lut",
+      "bytes": 22110,
+      "sha256": "5d1c96b396f74bc41d43f1e3ef590de123e92ba46d1c012620bd43abcc219b9d",
+      "payload_fnv64": "3c54f3f0153d327e",
+      "payload_sha256": "2b461a03b49ed9f5a5aecbf2272bd62990d16a1e6b8803e9a078c27e5477be96",
+      "identical_file": false,
+      "identical_reference": true,
+      "identical_mip_layout": true,
+      "container_difference_offsets": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "archive": "base/casualties.tangoresource",
+      "name": "generated/textures/textures/clut/ch12_hotel_kitchen_hell.bimage",
+      "kind": "lut",
+      "bytes": 22110,
+      "sha256": "c04112cc8da5af9b66d75c03e4fd700a6edaa46e72e6fbb39a017fab23bbe3fa",
+      "payload_fnv64": "252f081c94232c34",
+      "payload_sha256": "09660f8f0f0654be480c0cf6a206bbe77ff8c00aca297c54f4f8a3bf610318c5",
+      "identical_file": false,
+      "identical_reference": true,
+      "identical_mip_layout": true,
+      "container_difference_offsets": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "archive": "base/casualties.tangoresource",
+      "name": "generated/textures/textures/clut/ch12_hotel_kitchen.bimage",
+      "kind": "lut",
+      "bytes": 22110,
+      "sha256": "05a84412c8b2ec86628c79e60d81129aec922a4b5f6ba4923f01c2740bffa025",
+      "payload_fnv64": "4f5480ce6bcec19e",
+      "payload_sha256": "c3e61864ad1faaf92cddabbc6a2cd1f8c76e3c6d5ef1a5cf0ffa646fbdbd3a14",
+      "identical_file": false,
+      "identical_reference": true,
+      "identical_mip_layout": true,
+      "container_difference_offsets": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "archive": "base/casualties.tangoresource",
+      "name": "generated/textures/textures/clut/ch12_hotel_freezer.bimage",
+      "kind": "lut",
+      "bytes": 22110,
+      "sha256": "bac8c6f5ce21262f4e108bf0902167f26ff33811cbd34989a6cc20d4500f1aef",
+      "payload_fnv64": "2891253f13cbf187",
+      "payload_sha256": "835a6e4bb30c0c334a138f66710851958ff74e9ca96adb8a2a0e42ddf1fe861b",
+      "identical_file": false,
+      "identical_reference": true,
+      "identical_mip_layout": true,
+      "container_difference_offsets": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "archive": "base/casualties.tangoresource",
+      "name": "generated/textures/textures/clut/ch12_park_inside_01.bimage",
+      "kind": "lut",
+      "bytes": 22110,
+      "sha256": "e6c954eb36f9183bfa88a0619cb12e8530eccc70851010060a744a6cc1929b03",
+      "payload_fnv64": "53225f4282641e0a",
+      "payload_sha256": "b37be9cfece31c4514d8662cdea74eed33ca8f23827d37f46f5801fbe6ce7f35",
+      "identical_file": false,
+      "identical_reference": true,
+      "identical_mip_layout": true,
+      "container_difference_offsets": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "archive": "base/casualties.tangoresource",
+      "name": "generated/textures/textures/clut/save_first_color.bimage",
+      "kind": "lut",
+      "bytes": 22110,
+      "sha256": "f607968a9c83e84f3e752c7e5282bfd55ed2b1b09caff06efb3a17bf0dd5558b",
+      "payload_fnv64": "0001ba3d1688844b",
+      "payload_sha256": "d2969948094e1d2da1d47ba6a6a50ebc8f5246a1c573755a181b61b113ab0eb8",
+      "identical_file": false,
+      "identical_reference": true,
+      "identical_mip_layout": true,
+      "container_difference_offsets": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "archive": "base/casualties.tangoresource",
+      "name": "generated/textures/textures/clut/save_grayscale.bimage",
+      "kind": "lut",
+      "bytes": 22110,
+      "sha256": "74be303ea38561cc2b4aefa2020cdc4a159aaef02a00e72b272fa8c54b678fd1",
+      "payload_fnv64": "b94f43f0494e5b44",
+      "payload_sha256": "ede42775dc2ef92be2aa681cdefb1d0cb48fd79e210bd3a504e2bd2beb84ba4d",
+      "identical_file": false,
+      "identical_reference": true,
+      "identical_mip_layout": true,
+      "container_difference_offsets": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "archive": "base/claws_of_the_horde.tangoresource",
+      "name": "generated/textures/textures/clut/default.bimage",
+      "kind": "lut",
+      "bytes": 22110,
+      "sha256": "ae392f709d1ef48f8d43b5fea62529b0547f68971e72bd1c32b4fc9afd706533",
+      "payload_fnv64": "1133b4cc881c4609",
+      "payload_sha256": "0c25dad0ec0d08c68191591850c35da401bf5a547bdaa3c0dbf1d9184d3a2542",
+      "identical_file": false,
+      "identical_reference": true,
+      "identical_mip_layout": true,
+      "container_difference_offsets": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "archive": "base/claws_of_the_horde.tangoresource",
+      "name": "generated/textures/textures/clut/save_first_color.bimage",
+      "kind": "lut",
+      "bytes": 22110,
+      "sha256": "f607968a9c83e84f3e752c7e5282bfd55ed2b1b09caff06efb3a17bf0dd5558b",
+      "payload_fnv64": "0001ba3d1688844b",
+      "payload_sha256": "d2969948094e1d2da1d47ba6a6a50ebc8f5246a1c573755a181b61b113ab0eb8",
+      "identical_file": false,
+      "identical_reference": true,
+      "identical_mip_layout": true,
+      "container_difference_offsets": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "archive": "base/claws_of_the_horde.tangoresource",
+      "name": "generated/textures/textures/clut/save_grayscale.bimage",
+      "kind": "lut",
+      "bytes": 22110,
+      "sha256": "74be303ea38561cc2b4aefa2020cdc4a159aaef02a00e72b272fa8c54b678fd1",
+      "payload_fnv64": "b94f43f0494e5b44",
+      "payload_sha256": "ede42775dc2ef92be2aa681cdefb1d0cb48fd79e210bd3a504e2bd2beb84ba4d",
+      "identical_file": false,
+      "identical_reference": true,
+      "identical_mip_layout": true,
+      "container_difference_offsets": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "archive": "base/claws_of_the_horde.tangoresource",
+      "name": "generated/textures/textures/clut/ch3_villageoutside.bimage",
+      "kind": "lut",
+      "bytes": 22110,
+      "sha256": "0101847e80cf09e0052295e490a35e2ac377d2b3318e77dd2fb4d6c63abb1045",
+      "payload_fnv64": "87b5037f38ad1210",
+      "payload_sha256": "bea8a95d6b029de3bf58442a9d04138b18b572fd589b0c7b66bb90fd7b4b7192",
+      "identical_file": false,
+      "identical_reference": true,
+      "identical_mip_layout": true,
+      "container_difference_offsets": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "archive": "base/common.tangoresource",
+      "name": "generated/textures/textures/clut/default.bimage",
+      "kind": "lut",
+      "bytes": 22110,
+      "sha256": "8b76cd7aa4eef6134d7f46d813289eb84e6bdabd39eb127d911adaa3fbc434f0",
+      "payload_fnv64": "1133b4cc881c4609",
+      "payload_sha256": "0c25dad0ec0d08c68191591850c35da401bf5a547bdaa3c0dbf1d9184d3a2542",
+      "identical_file": true,
+      "identical_reference": true,
+      "identical_mip_layout": true,
+      "container_difference_offsets": []
+    },
+    {
+      "archive": "base/common.tangoresource",
+      "name": "generated/shader_retail/pssl/occluderblendzbias_p.sb",
+      "kind": "blood_shader",
+      "bytes": 2216,
+      "sha256": "46199e5d0e8cfee6e26256ba6a298435b177983d2ac0c91034a215f4e9d08da5",
+      "runtime_bytes": 2208,
+      "runtime_sha256": "de706fe7ed08f621b28681ee2691d2d52aeb9b6c9733689af4b147bf76dbcfd6",
+      "runtime_fnv64": "41cf5c4de4e224ce",
+      "identical_reference": true
+    },
+    {
+      "archive": "base/common.tangoresource",
+      "name": "generated/shader_retail/pssl/occluderblendzbias_powermapfullres_p.sb",
+      "kind": "blood_shader",
+      "bytes": 1884,
+      "sha256": "f50b86d25378979f2edb0c74d18b4cdbd60b58455b27c26369135dc192d168a4",
+      "runtime_bytes": 1876,
+      "runtime_sha256": "81ccf5fbc2c1b3e6243f2290eed2ea2c578e528de697c623dd033d4374b74797",
+      "runtime_fnv64": "38cdfdfc1e009d6d",
+      "identical_reference": true
+    },
+    {
+      "archive": "base/common.tangoresource",
+      "name": "generated/shader_retail/pssl/lppalbedowithspecblendzbias_p.sb",
+      "kind": "blood_shader",
+      "bytes": 4112,
+      "sha256": "cb21d428f23cb0046aaa383cfa00b272f54f7747a21f5cd15bc3559c3c445d4f",
+      "runtime_bytes": 4104,
+      "runtime_sha256": "e7be85b1833a92efe55a8ada1461ac80b0edf6c4bad7d13b79db53ddf493c686",
+      "runtime_fnv64": "8c4499388254e373",
+      "identical_reference": true
+    },
+    {
+      "archive": "base/inner_recesses.tangoresource",
+      "name": "maps/root/chapter/inner_recesses.sbsp",
+      "kind": "puzzle_map",
+      "bytes": 839936,
+      "sha256": "1e9a5a82c341be521d94f68dd422a068c9d472cd98b0688fb669498109fe4dd8",
+      "reference_sha256": "1e9a5a82c341be521d94f68dd422a068c9d472cd98b0688fb669498109fe4dd8",
+      "identical_reference": true
+    },
+    {
+      "archive": "base/inner_recesses.tangoresource",
+      "name": "generated/textures/textures/clut/default.bimage",
+      "kind": "lut",
+      "bytes": 22110,
+      "sha256": "ae392f709d1ef48f8d43b5fea62529b0547f68971e72bd1c32b4fc9afd706533",
+      "payload_fnv64": "1133b4cc881c4609",
+      "payload_sha256": "0c25dad0ec0d08c68191591850c35da401bf5a547bdaa3c0dbf1d9184d3a2542",
+      "identical_file": false,
+      "identical_reference": true,
+      "identical_mip_layout": true,
+      "container_difference_offsets": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "archive": "base/inner_recesses.tangoresource",
+      "name": "generated/textures/textures/clut/save_first_color.bimage",
+      "kind": "lut",
+      "bytes": 22110,
+      "sha256": "f607968a9c83e84f3e752c7e5282bfd55ed2b1b09caff06efb3a17bf0dd5558b",
+      "payload_fnv64": "0001ba3d1688844b",
+      "payload_sha256": "d2969948094e1d2da1d47ba6a6a50ebc8f5246a1c573755a181b61b113ab0eb8",
+      "identical_file": false,
+      "identical_reference": true,
+      "identical_mip_layout": true,
+      "container_difference_offsets": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "archive": "base/inner_recesses.tangoresource",
+      "name": "generated/textures/textures/clut/save_grayscale.bimage",
+      "kind": "lut",
+      "bytes": 22110,
+      "sha256": "74be303ea38561cc2b4aefa2020cdc4a159aaef02a00e72b272fa8c54b678fd1",
+      "payload_fnv64": "b94f43f0494e5b44",
+      "payload_sha256": "ede42775dc2ef92be2aa681cdefb1d0cb48fd79e210bd3a504e2bd2beb84ba4d",
+      "identical_file": false,
+      "identical_reference": true,
+      "identical_mip_layout": true,
+      "container_difference_offsets": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "archive": "base/inner_recesses.tangoresource",
+      "name": "generated/textures/textures/clut/ch4_traphallway.bimage",
+      "kind": "lut",
+      "bytes": 22110,
+      "sha256": "bf9135e6fa54bcaec2985d6a32cd469fe92e3c1075b6c8c950973517454281d1",
+      "payload_fnv64": "f3c8724b11e3305f",
+      "payload_sha256": "16cf5e116f81a19b599e1fb2e9e6f3bd204c64ee6b07fb4b04e8c02d7f09a9f8",
+      "identical_file": false,
+      "identical_reference": true,
+      "identical_mip_layout": true,
+      "container_difference_offsets": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "archive": "base/inner_recesses.tangoresource",
+      "name": "generated/textures/textures/clut/ch4_villageoutside.bimage",
+      "kind": "lut",
+      "bytes": 22110,
+      "sha256": "91ddc7a65c93baaa1630933546c19dcee28181a21b001653315efff973cbe9ef",
+      "payload_fnv64": "f99de275b7b1f951",
+      "payload_sha256": "7d5e381c58a26e8423fafa03d649c720550b6f6e3844ccd223bf47b3891bf971",
+      "identical_file": false,
+      "identical_reference": true,
+      "identical_mip_layout": true,
+      "container_difference_offsets": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "archive": "base/inner_recesses.tangoresource",
+      "name": "generated/textures/textures/clut/default.bimage",
+      "kind": "lut",
+      "bytes": 22110,
+      "sha256": "ae392f709d1ef48f8d43b5fea62529b0547f68971e72bd1c32b4fc9afd706533",
+      "payload_fnv64": "1133b4cc881c4609",
+      "payload_sha256": "0c25dad0ec0d08c68191591850c35da401bf5a547bdaa3c0dbf1d9184d3a2542",
+      "identical_file": false,
+      "identical_reference": true,
+      "identical_mip_layout": true,
+      "container_difference_offsets": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "archive": "base/inner_recesses.tangoresource",
+      "name": "generated/textures/textures/clut/ch4_photo.bimage",
+      "kind": "lut",
+      "bytes": 22110,
+      "sha256": "cdc4731710ef395ba41e68a5a1185d564e5c2abef4bf18f38e68ea3b01f6c0d2",
+      "payload_fnv64": "354a0c4d0c1dff2f",
+      "payload_sha256": "a7d2eafd6f06e0bc3ab99fdcadc585d28b4ffd040121fc1ce54e2b69af72d0bf",
+      "identical_file": false,
+      "identical_reference": true,
+      "identical_mip_layout": true,
+      "container_difference_offsets": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "archive": "base/inner_recesses.tangoresource",
+      "name": "generated/textures/textures/clut/ch3_villageoutside.bimage",
+      "kind": "lut",
+      "bytes": 22110,
+      "sha256": "0101847e80cf09e0052295e490a35e2ac377d2b3318e77dd2fb4d6c63abb1045",
+      "payload_fnv64": "87b5037f38ad1210",
+      "payload_sha256": "bea8a95d6b029de3bf58442a9d04138b18b572fd589b0c7b66bb90fd7b4b7192",
+      "identical_file": false,
+      "identical_reference": true,
+      "identical_mip_layout": true,
+      "container_difference_offsets": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "archive": "base/inner_recesses.tangoresource",
+      "name": "generated/textures/textures/clut/ch4_asylum3.bimage",
+      "kind": "lut",
+      "bytes": 22110,
+      "sha256": "3b91871bce97ba8c2c588be5586f6a24cb5d5d02f1923d701a5bb45e42c91fad",
+      "payload_fnv64": "206b1c8e93b716a6",
+      "payload_sha256": "12a1daaf6fa91f93f11398257c198bc240face2d310b8e014600a9eb7fed22ca",
+      "identical_file": false,
+      "identical_reference": true,
+      "identical_mip_layout": true,
+      "container_difference_offsets": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "archive": "base/inner_recesses.tangoresource",
+      "name": "generated/textures/textures/clut/ch4_hallway.bimage",
+      "kind": "lut",
+      "bytes": 22110,
+      "sha256": "1fb57f3a652095e4f3329a227cb9abe8f75d39e28ecb32d8ed0f0c92936da11d",
+      "payload_fnv64": "544ada90589e5edd",
+      "payload_sha256": "2c2056eff040ee1a45ed66bfd17d6fc25502e06ab95678bdd79d2a8104550f79",
+      "identical_file": false,
+      "identical_reference": true,
+      "identical_mip_layout": true,
+      "container_difference_offsets": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "archive": "base/inner_recesses.tangoresource",
+      "name": "generated/textures/textures/clut/ch4_bloodpool.bimage",
+      "kind": "lut",
+      "bytes": 22110,
+      "sha256": "0d3939367fe031ee18bdf359de47436192d70dfdcc1b67f90c0bd65db9b811ea",
+      "payload_fnv64": "89e043a1952de4c4",
+      "payload_sha256": "a0d1954f957a4ad20a4d66c5b7cb9704542af1b1756ad4b292bdd6eb16d303fd",
+      "identical_file": false,
+      "identical_reference": true,
+      "identical_mip_layout": true,
+      "container_difference_offsets": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "archive": "base/inner_recesses.tangoresource",
+      "name": "generated/textures/textures/clut/ch4_asylum.bimage",
+      "kind": "lut",
+      "bytes": 22110,
+      "sha256": "c94cebbf74d81c44e8fd0fa7e7686e49ee2931063a0d41c21924d319848d2982",
+      "payload_fnv64": "f3f6171f3e0943f1",
+      "payload_sha256": "6d66d88b2dd7b24adc466ada83d61fe0071bad1c3ad0a8b08dcab9e98432c8a8",
+      "identical_file": false,
+      "identical_reference": true,
+      "identical_mip_layout": true,
+      "container_difference_offsets": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "archive": "base/inner_recesses.tangoresource",
+      "name": "generated/textures/textures/clut/ch4_kidroom.bimage",
+      "kind": "lut",
+      "bytes": 22110,
+      "sha256": "a3c3633afc70061687b423f0224d25bd2e87d6635301e021299eb8050f2442a9",
+      "payload_fnv64": "5f4663e62f404f55",
+      "payload_sha256": "ff4e0743317fff37d42d1c4e446d1689ed71a44de48df61553d8ee924cabe778",
+      "identical_file": false,
+      "identical_reference": true,
+      "identical_mip_layout": true,
+      "container_difference_offsets": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "archive": "base/inner_recesses.tangoresource",
+      "name": "generated/textures/textures/clut/ch4_bossbattle_00.bimage",
+      "kind": "lut",
+      "bytes": 22110,
+      "sha256": "3e4f4f68d11a7b4afd16425e95f42c1c3260221be8bf04745ae51ac6cc199497",
+      "payload_fnv64": "23102454f05da6ff",
+      "payload_sha256": "46c74399891e6e736e03b48c714b1ce27d1567969feeca80dec323f74d9f6319",
+      "identical_file": false,
+      "identical_reference": true,
+      "identical_mip_layout": true,
+      "container_difference_offsets": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "archive": "base/inner_recesses.tangoresource",
+      "name": "generated/textures/textures/clut/cs1026_5.bimage",
+      "kind": "lut",
+      "bytes": 22110,
+      "sha256": "a178f0c04f262da004bd032fdbbd36690bef4c8f9e5988ff5b52f6bedcb4539c",
+      "payload_fnv64": "0c9ba935937b4a8d",
+      "payload_sha256": "0cd186a51078a2b1d950b3292d4526b2831955502b8f07830c7d127675b71b21",
+      "identical_file": false,
+      "identical_reference": true,
+      "identical_mip_layout": true,
+      "container_difference_offsets": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "archive": "base/inner_recesses.tangoresource",
+      "name": "generated/textures/textures/clut/cs1026_2.bimage",
+      "kind": "lut",
+      "bytes": 22110,
+      "sha256": "2aba9e0d4d2964abbe0978ae4eb5c1cd57f99d2df839395d2e7b1524694cc1aa",
+      "payload_fnv64": "ada28c3b378038f1",
+      "payload_sha256": "f9929fabc50f3d7bf0ffffeca48f12337425d451dd5724e2275eeff65f3aaaa9",
+      "identical_file": false,
+      "identical_reference": true,
+      "identical_mip_layout": true,
+      "container_difference_offsets": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "archive": "base/losing_grip_on_ourselves.tangoresource",
+      "name": "generated/textures/textures/clut/default.bimage",
+      "kind": "lut",
+      "bytes": 22110,
+      "sha256": "ae392f709d1ef48f8d43b5fea62529b0547f68971e72bd1c32b4fc9afd706533",
+      "payload_fnv64": "1133b4cc881c4609",
+      "payload_sha256": "0c25dad0ec0d08c68191591850c35da401bf5a547bdaa3c0dbf1d9184d3a2542",
+      "identical_file": false,
+      "identical_reference": true,
+      "identical_mip_layout": true,
+      "container_difference_offsets": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "archive": "base/losing_grip_on_ourselves.tangoresource",
+      "name": "generated/textures/textures/clut/ch5_market.bimage",
+      "kind": "lut",
+      "bytes": 22110,
+      "sha256": "4324abfad328f7626f42b91e2af8f5fe04fc48d89a57b070b967bfdac4363bdf",
+      "payload_fnv64": "3a270675027eec4c",
+      "payload_sha256": "7bc55c9b1fcd0ada41233d9052e69228fc4a15af12c66f523f8ad2d6ab3de50f",
+      "identical_file": false,
+      "identical_reference": true,
+      "identical_mip_layout": true,
+      "container_difference_offsets": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "archive": "base/losing_grip_on_ourselves.tangoresource",
+      "name": "generated/textures/textures/clut/save_grayscale.bimage",
+      "kind": "lut",
+      "bytes": 22110,
+      "sha256": "74be303ea38561cc2b4aefa2020cdc4a159aaef02a00e72b272fa8c54b678fd1",
+      "payload_fnv64": "b94f43f0494e5b44",
+      "payload_sha256": "ede42775dc2ef92be2aa681cdefb1d0cb48fd79e210bd3a504e2bd2beb84ba4d",
+      "identical_file": false,
+      "identical_reference": true,
+      "identical_mip_layout": true,
+      "container_difference_offsets": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "archive": "base/losing_grip_on_ourselves.tangoresource",
+      "name": "generated/textures/textures/clut/save_first_color.bimage",
+      "kind": "lut",
+      "bytes": 22110,
+      "sha256": "f607968a9c83e84f3e752c7e5282bfd55ed2b1b09caff06efb3a17bf0dd5558b",
+      "payload_fnv64": "0001ba3d1688844b",
+      "payload_sha256": "d2969948094e1d2da1d47ba6a6a50ebc8f5246a1c573755a181b61b113ab0eb8",
+      "identical_file": false,
+      "identical_reference": true,
+      "identical_mip_layout": true,
+      "container_difference_offsets": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "archive": "base/losing_grip_on_ourselves.tangoresource",
+      "name": "generated/textures/textures/clut/ch5_marketunderground.bimage",
+      "kind": "lut",
+      "bytes": 22110,
+      "sha256": "3569e04c8247f5558e78c78c0b12576a8d37752b4274e47f35277a9eb3ea42e5",
+      "payload_fnv64": "3cd4b98e270fec44",
+      "payload_sha256": "202afe69cab41350e3ffbeed5d77e4e7427e63bf18ac8f234f88371e8887bf19",
+      "identical_file": false,
+      "identical_reference": true,
+      "identical_mip_layout": true,
+      "container_difference_offsets": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "archive": "base/losing_grip_on_ourselves.tangoresource",
+      "name": "generated/textures/textures/clut/ch5_marketunderground03.bimage",
+      "kind": "lut",
+      "bytes": 22110,
+      "sha256": "cf66dc44aa41250a1446933e5bf842d21c231a96c1d6405c21212c1c3cd22671",
+      "payload_fnv64": "dd54dd7d74c25fa9",
+      "payload_sha256": "5d4d13f7a462ca9b46110712c75fc6c0d72bc755e9f501461c047f1f7e86c16c",
+      "identical_file": false,
+      "identical_reference": true,
+      "identical_mip_layout": true,
+      "container_difference_offsets": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "archive": "base/modelviewer.tangoresource",
+      "name": "generated/textures/textures/clut/default.bimage",
+      "kind": "lut",
+      "bytes": 22110,
+      "sha256": "ae392f709d1ef48f8d43b5fea62529b0547f68971e72bd1c32b4fc9afd706533",
+      "payload_fnv64": "1133b4cc881c4609",
+      "payload_sha256": "0c25dad0ec0d08c68191591850c35da401bf5a547bdaa3c0dbf1d9184d3a2542",
+      "identical_file": false,
+      "identical_reference": true,
+      "identical_mip_layout": true,
+      "container_difference_offsets": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "archive": "base/remnants.tangoresource",
+      "name": "generated/textures/textures/clut/default.bimage",
+      "kind": "lut",
+      "bytes": 22110,
+      "sha256": "2983b43e7806c1130a55106ec6c874d8500bbccf5fc0ad9f0c7e2b69a9f14276",
+      "payload_fnv64": "1133b4cc881c4609",
+      "payload_sha256": "0c25dad0ec0d08c68191591850c35da401bf5a547bdaa3c0dbf1d9184d3a2542",
+      "identical_file": false,
+      "identical_reference": true,
+      "identical_mip_layout": true,
+      "container_difference_offsets": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "archive": "base/remnants.tangoresource",
+      "name": "generated/textures/textures/clut/save_first_color.bimage",
+      "kind": "lut",
+      "bytes": 22110,
+      "sha256": "d12904c5d24bb2342bb2becfadeeb8935a08ba9454e7035689dbdbd86ce3fae6",
+      "payload_fnv64": "0001ba3d1688844b",
+      "payload_sha256": "d2969948094e1d2da1d47ba6a6a50ebc8f5246a1c573755a181b61b113ab0eb8",
+      "identical_file": false,
+      "identical_reference": true,
+      "identical_mip_layout": true,
+      "container_difference_offsets": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "archive": "base/remnants.tangoresource",
+      "name": "generated/textures/textures/clut/save_grayscale.bimage",
+      "kind": "lut",
+      "bytes": 22110,
+      "sha256": "c525bafc466f0fb4549fc4588b82708dcc2225b44defeb04bc4570bc2ce329fd",
+      "payload_fnv64": "b94f43f0494e5b44",
+      "payload_sha256": "ede42775dc2ef92be2aa681cdefb1d0cb48fd79e210bd3a504e2bd2beb84ba4d",
+      "identical_file": false,
+      "identical_reference": true,
+      "identical_mip_layout": true,
+      "container_difference_offsets": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "archive": "base/remnants.tangoresource",
+      "name": "generated/textures/textures/clut/ch2_camp.bimage",
+      "kind": "lut",
+      "bytes": 22110,
+      "sha256": "634a4836e42e2f3fca7b2367beeb478c589069fd3dd13cddb990864af828916b",
+      "payload_fnv64": "a8375bf0a01ffa93",
+      "payload_sha256": "4986bebcc5f257cbbdde69af4c654a2412cc887fc9de1680829d148de817e2fc",
+      "identical_file": false,
+      "identical_reference": true,
+      "identical_mip_layout": true,
+      "container_difference_offsets": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "archive": "base/remnants.tangoresource",
+      "name": "generated/textures/textures/clut/ch2_riverside.bimage",
+      "kind": "lut",
+      "bytes": 22110,
+      "sha256": "0c1dc960a98f3783babb126f73756813bd73d1aa5b71a4ae74c85254b0e9890d",
+      "payload_fnv64": "87b5037f38ad1210",
+      "payload_sha256": "bea8a95d6b029de3bf58442a9d04138b18b572fd589b0c7b66bb90fd7b4b7192",
+      "identical_file": false,
+      "identical_reference": true,
+      "identical_mip_layout": true,
+      "container_difference_offsets": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "archive": "base/remnants.tangoresource",
+      "name": "generated/textures/textures/clut/ch3_villageoutside.bimage",
+      "kind": "lut",
+      "bytes": 22110,
+      "sha256": "0c1dc960a98f3783babb126f73756813bd73d1aa5b71a4ae74c85254b0e9890d",
+      "payload_fnv64": "87b5037f38ad1210",
+      "payload_sha256": "bea8a95d6b029de3bf58442a9d04138b18b572fd589b0c7b66bb90fd7b4b7192",
+      "identical_file": false,
+      "identical_reference": true,
+      "identical_mip_layout": true,
+      "container_difference_offsets": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "archive": "base/reunion.tangoresource",
+      "name": "generated/textures/textures/clut/default.bimage",
+      "kind": "lut",
+      "bytes": 22110,
+      "sha256": "ae392f709d1ef48f8d43b5fea62529b0547f68971e72bd1c32b4fc9afd706533",
+      "payload_fnv64": "1133b4cc881c4609",
+      "payload_sha256": "0c25dad0ec0d08c68191591850c35da401bf5a547bdaa3c0dbf1d9184d3a2542",
+      "identical_file": false,
+      "identical_reference": true,
+      "identical_mip_layout": true,
+      "container_difference_offsets": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "archive": "base/reunion.tangoresource",
+      "name": "generated/textures/textures/clut/default.bimage",
+      "kind": "lut",
+      "bytes": 22110,
+      "sha256": "ae392f709d1ef48f8d43b5fea62529b0547f68971e72bd1c32b4fc9afd706533",
+      "payload_fnv64": "1133b4cc881c4609",
+      "payload_sha256": "0c25dad0ec0d08c68191591850c35da401bf5a547bdaa3c0dbf1d9184d3a2542",
+      "identical_file": false,
+      "identical_reference": true,
+      "identical_mip_layout": true,
+      "container_difference_offsets": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "archive": "base/reunion.tangoresource",
+      "name": "generated/textures/textures/clut/ch10_03.bimage",
+      "kind": "lut",
+      "bytes": 22110,
+      "sha256": "d967f0e0e4da8be65ad3bc7a84009ee49fda8546b0aeb8b939b102ec67428c80",
+      "payload_fnv64": "62c3c30da3426f3d",
+      "payload_sha256": "7b0fc8fd641ee17c6f8abbf1dc560e9903bb6a86a028da3aa45fd0dfaabc105d",
+      "identical_file": false,
+      "identical_reference": true,
+      "identical_mip_layout": true,
+      "container_difference_offsets": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "archive": "base/reunion.tangoresource",
+      "name": "generated/textures/textures/clut/ch10_factory_00.bimage",
+      "kind": "lut",
+      "bytes": 22110,
+      "sha256": "0baf57a9a725d997af4b017a9016cfd99705755bb43d565da4d71a812c858bc1",
+      "payload_fnv64": "e3afc600d95197fe",
+      "payload_sha256": "268b18c45d42698dc0638290335ee18f549ae56f5412bba9749705b120800e9c",
+      "identical_file": false,
+      "identical_reference": true,
+      "identical_mip_layout": true,
+      "container_difference_offsets": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "archive": "base/reunion.tangoresource",
+      "name": "generated/textures/textures/clut/save_first_color.bimage",
+      "kind": "lut",
+      "bytes": 22110,
+      "sha256": "f607968a9c83e84f3e752c7e5282bfd55ed2b1b09caff06efb3a17bf0dd5558b",
+      "payload_fnv64": "0001ba3d1688844b",
+      "payload_sha256": "d2969948094e1d2da1d47ba6a6a50ebc8f5246a1c573755a181b61b113ab0eb8",
+      "identical_file": false,
+      "identical_reference": true,
+      "identical_mip_layout": true,
+      "container_difference_offsets": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "archive": "base/reunion.tangoresource",
+      "name": "generated/textures/textures/clut/save_grayscale.bimage",
+      "kind": "lut",
+      "bytes": 22110,
+      "sha256": "74be303ea38561cc2b4aefa2020cdc4a159aaef02a00e72b272fa8c54b678fd1",
+      "payload_fnv64": "b94f43f0494e5b44",
+      "payload_sha256": "ede42775dc2ef92be2aa681cdefb1d0cb48fd79e210bd3a504e2bd2beb84ba4d",
+      "identical_file": false,
+      "identical_reference": true,
+      "identical_mip_layout": true,
+      "container_difference_offsets": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "archive": "base/the_craftsmans_tools.tangoresource",
+      "name": "generated/textures/textures/clut/default.bimage",
+      "kind": "lut",
+      "bytes": 22110,
+      "sha256": "ae392f709d1ef48f8d43b5fea62529b0547f68971e72bd1c32b4fc9afd706533",
+      "payload_fnv64": "1133b4cc881c4609",
+      "payload_sha256": "0c25dad0ec0d08c68191591850c35da401bf5a547bdaa3c0dbf1d9184d3a2542",
+      "identical_file": false,
+      "identical_reference": true,
+      "identical_mip_layout": true,
+      "container_difference_offsets": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "archive": "base/the_craftsmans_tools.tangoresource",
+      "name": "generated/textures/textures/clut/save_first_color.bimage",
+      "kind": "lut",
+      "bytes": 22110,
+      "sha256": "f607968a9c83e84f3e752c7e5282bfd55ed2b1b09caff06efb3a17bf0dd5558b",
+      "payload_fnv64": "0001ba3d1688844b",
+      "payload_sha256": "d2969948094e1d2da1d47ba6a6a50ebc8f5246a1c573755a181b61b113ab0eb8",
+      "identical_file": false,
+      "identical_reference": true,
+      "identical_mip_layout": true,
+      "container_difference_offsets": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "archive": "base/the_craftsmans_tools.tangoresource",
+      "name": "generated/textures/textures/clut/save_grayscale.bimage",
+      "kind": "lut",
+      "bytes": 22110,
+      "sha256": "74be303ea38561cc2b4aefa2020cdc4a159aaef02a00e72b272fa8c54b678fd1",
+      "payload_fnv64": "b94f43f0494e5b44",
+      "payload_sha256": "ede42775dc2ef92be2aa681cdefb1d0cb48fd79e210bd3a504e2bd2beb84ba4d",
+      "identical_file": false,
+      "identical_reference": true,
+      "identical_mip_layout": true,
+      "container_difference_offsets": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "archive": "base/the_cruelest_intentions.tangoresource",
+      "name": "generated/textures/textures/clut/default.bimage",
+      "kind": "lut",
+      "bytes": 22110,
+      "sha256": "ae392f709d1ef48f8d43b5fea62529b0547f68971e72bd1c32b4fc9afd706533",
+      "payload_fnv64": "1133b4cc881c4609",
+      "payload_sha256": "0c25dad0ec0d08c68191591850c35da401bf5a547bdaa3c0dbf1d9184d3a2542",
+      "identical_file": false,
+      "identical_reference": true,
+      "identical_mip_layout": true,
+      "container_difference_offsets": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "archive": "base/the_cruelest_intentions.tangoresource",
+      "name": "generated/textures/textures/clut/ch08_sunflowerfield.bimage",
+      "kind": "lut",
+      "bytes": 22110,
+      "sha256": "b369b95840302aef40311fe279b51ee8ec3d2b42e2d4e9c0c3a211be26cc932d",
+      "payload_fnv64": "18097396c7ded1ff",
+      "payload_sha256": "981067eff74f52125dfd517997787272ceacf76c0f02b1f96b50f14bc364a0c5",
+      "identical_file": false,
+      "identical_reference": true,
+      "identical_mip_layout": true,
+      "container_difference_offsets": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "archive": "base/the_cruelest_intentions.tangoresource",
+      "name": "generated/textures/textures/clut/save_first_color.bimage",
+      "kind": "lut",
+      "bytes": 22110,
+      "sha256": "f607968a9c83e84f3e752c7e5282bfd55ed2b1b09caff06efb3a17bf0dd5558b",
+      "payload_fnv64": "0001ba3d1688844b",
+      "payload_sha256": "d2969948094e1d2da1d47ba6a6a50ebc8f5246a1c573755a181b61b113ab0eb8",
+      "identical_file": false,
+      "identical_reference": true,
+      "identical_mip_layout": true,
+      "container_difference_offsets": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "archive": "base/the_cruelest_intentions.tangoresource",
+      "name": "generated/textures/textures/clut/save_grayscale.bimage",
+      "kind": "lut",
+      "bytes": 22110,
+      "sha256": "74be303ea38561cc2b4aefa2020cdc4a159aaef02a00e72b272fa8c54b678fd1",
+      "payload_fnv64": "b94f43f0494e5b44",
+      "payload_sha256": "ede42775dc2ef92be2aa681cdefb1d0cb48fd79e210bd3a504e2bd2beb84ba4d",
+      "identical_file": false,
+      "identical_reference": true,
+      "identical_mip_layout": true,
+      "container_difference_offsets": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "archive": "base/the_cruelest_intentions.tangoresource",
+      "name": "generated/textures/textures/clut/cs1035_sepia.bimage",
+      "kind": "lut",
+      "bytes": 22110,
+      "sha256": "27b3490b3b29e4adbd05a83f1916d8ace6de7a4a99c76a5b0836360db57b2efb",
+      "payload_fnv64": "4b0c371b16bf3061",
+      "payload_sha256": "38fd8a50cf7ed388ac8dfcfa5c0397769ad1e483969d6dd97bb168e102faa35e",
+      "identical_file": false,
+      "identical_reference": true,
+      "identical_mip_layout": true,
+      "container_difference_offsets": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "archive": "base/the_keeper.tangoresource",
+      "name": "generated/textures/textures/clut/default.bimage",
+      "kind": "lut",
+      "bytes": 22110,
+      "sha256": "ae392f709d1ef48f8d43b5fea62529b0547f68971e72bd1c32b4fc9afd706533",
+      "payload_fnv64": "1133b4cc881c4609",
+      "payload_sha256": "0c25dad0ec0d08c68191591850c35da401bf5a547bdaa3c0dbf1d9184d3a2542",
+      "identical_file": false,
+      "identical_reference": true,
+      "identical_mip_layout": true,
+      "container_difference_offsets": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "archive": "base/the_keeper.tangoresource",
+      "name": "generated/textures/textures/clut/ch06_keeper_church.bimage",
+      "kind": "lut",
+      "bytes": 22110,
+      "sha256": "bc37e446ecb0a9dc820237d66ccbe0ad9db08602cd6133093b610e943c8d63ae",
+      "payload_fnv64": "7c560d0a7180fbb4",
+      "payload_sha256": "4dfe7f5126eff6dc75a5bbbf85ad8b3aa2a0602544c0eac200138a34fcafa367",
+      "identical_file": false,
+      "identical_reference": true,
+      "identical_mip_layout": true,
+      "container_difference_offsets": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "archive": "base/the_keeper.tangoresource",
+      "name": "generated/textures/textures/clut/default.bimage",
+      "kind": "lut",
+      "bytes": 22110,
+      "sha256": "ae392f709d1ef48f8d43b5fea62529b0547f68971e72bd1c32b4fc9afd706533",
+      "payload_fnv64": "1133b4cc881c4609",
+      "payload_sha256": "0c25dad0ec0d08c68191591850c35da401bf5a547bdaa3c0dbf1d9184d3a2542",
+      "identical_file": false,
+      "identical_reference": true,
+      "identical_mip_layout": true,
+      "container_difference_offsets": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "archive": "base/the_keeper.tangoresource",
+      "name": "generated/textures/textures/clut/save_first_color.bimage",
+      "kind": "lut",
+      "bytes": 22110,
+      "sha256": "f607968a9c83e84f3e752c7e5282bfd55ed2b1b09caff06efb3a17bf0dd5558b",
+      "payload_fnv64": "0001ba3d1688844b",
+      "payload_sha256": "d2969948094e1d2da1d47ba6a6a50ebc8f5246a1c573755a181b61b113ab0eb8",
+      "identical_file": false,
+      "identical_reference": true,
+      "identical_mip_layout": true,
+      "container_difference_offsets": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "archive": "base/the_keeper.tangoresource",
+      "name": "generated/textures/textures/clut/save_grayscale.bimage",
+      "kind": "lut",
+      "bytes": 22110,
+      "sha256": "74be303ea38561cc2b4aefa2020cdc4a159aaef02a00e72b272fa8c54b678fd1",
+      "payload_fnv64": "b94f43f0494e5b44",
+      "payload_sha256": "ede42775dc2ef92be2aa681cdefb1d0cb48fd79e210bd3a504e2bd2beb84ba4d",
+      "identical_file": false,
+      "identical_reference": true,
+      "identical_mip_layout": true,
+      "container_difference_offsets": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "archive": "base/the_keeper.tangoresource",
+      "name": "generated/textures/textures/clut/ch06_keeper_cave_end.bimage",
+      "kind": "lut",
+      "bytes": 22110,
+      "sha256": "156fa19678d5232bc01534e2e515b7f6a301a6607c6415f1d0254ea041c2f11c",
+      "payload_fnv64": "f936b0a147d10697",
+      "payload_sha256": "01669f63e00e56d7150096c3bff7734897936a1d634bbf1cbcdded3be0cdf55c",
+      "identical_file": false,
+      "identical_reference": true,
+      "identical_mip_layout": true,
+      "container_difference_offsets": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "archive": "base/the_keeper.tangoresource",
+      "name": "generated/textures/textures/clut/ch06_keeper_path01.bimage",
+      "kind": "lut",
+      "bytes": 22110,
+      "sha256": "fd6e5e77027551edbc5bc96e514141197cbbbbb286bc13c38c178699f1a9b217",
+      "payload_fnv64": "aa6d5e9a88a38965",
+      "payload_sha256": "8c0a31cc2b3f5e6f3a98e3e4e9a4f78b6b4604756e4b2d97378e57f424cf56b8",
+      "identical_file": false,
+      "identical_reference": true,
+      "identical_mip_layout": true,
+      "container_difference_offsets": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "archive": "base/the_keeper.tangoresource",
+      "name": "generated/textures/textures/clut/ch06_keeper_cavetunnel_l.bimage",
+      "kind": "lut",
+      "bytes": 22110,
+      "sha256": "b96217e26aacb0a2632657c71d6094716e3212ea174e36ed4ab1e93a1516880e",
+      "payload_fnv64": "712357a55a4c07d2",
+      "payload_sha256": "d9b954ee2b954ddfdd204b1c98f65ebf9295d53208cdc8d57a21f69433e9c159",
+      "identical_file": false,
+      "identical_reference": true,
+      "identical_mip_layout": true,
+      "container_difference_offsets": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "archive": "base/the_keeper.tangoresource",
+      "name": "generated/textures/textures/clut/ch06_keeper_cavetunnel_r.bimage",
+      "kind": "lut",
+      "bytes": 22110,
+      "sha256": "a6edb4eb1cd8f0ea2b15caa9c7b4d2eaefd381e96ea5b111a9410b0ae16fa789",
+      "payload_fnv64": "91386b0fc60d71a4",
+      "payload_sha256": "31994cc8f3cbbb4c89f0b26be4c3df2aa5dd3ae3a329c023ec5e08288e7f3dd0",
+      "identical_file": false,
+      "identical_reference": true,
+      "identical_mip_layout": true,
+      "container_difference_offsets": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "archive": "base/the_keeper.tangoresource",
+      "name": "generated/textures/textures/clut/ch06_keeper_cavetunnel.bimage",
+      "kind": "lut",
+      "bytes": 22110,
+      "sha256": "9578b2b47fb6daf6f669cee002910e14abdb52f568efb12d873d98f3c9213c86",
+      "payload_fnv64": "c0c9e9a4a7fc7bcd",
+      "payload_sha256": "bcf97493beb5767b93c41134a0b02a37f73969a07c9a6b05094b2ffe710ae194",
+      "identical_file": false,
+      "identical_reference": true,
+      "identical_mip_layout": true,
+      "container_difference_offsets": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "archive": "base/the_ride.tangoresource",
+      "name": "generated/textures/textures/clut/default.bimage",
+      "kind": "lut",
+      "bytes": 22110,
+      "sha256": "ae392f709d1ef48f8d43b5fea62529b0547f68971e72bd1c32b4fc9afd706533",
+      "payload_fnv64": "1133b4cc881c4609",
+      "payload_sha256": "0c25dad0ec0d08c68191591850c35da401bf5a547bdaa3c0dbf1d9184d3a2542",
+      "identical_file": false,
+      "identical_reference": true,
+      "identical_mip_layout": true,
+      "container_difference_offsets": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "archive": "base/the_ride.tangoresource",
+      "name": "generated/textures/textures/clut/default.bimage",
+      "kind": "lut",
+      "bytes": 22110,
+      "sha256": "ae392f709d1ef48f8d43b5fea62529b0547f68971e72bd1c32b4fc9afd706533",
+      "payload_fnv64": "1133b4cc881c4609",
+      "payload_sha256": "0c25dad0ec0d08c68191591850c35da401bf5a547bdaa3c0dbf1d9184d3a2542",
+      "identical_file": false,
+      "identical_reference": true,
+      "identical_mip_layout": true,
+      "container_difference_offsets": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "archive": "base/the_ride.tangoresource",
+      "name": "generated/textures/textures/clut/ch12_hotel_inside_01.bimage",
+      "kind": "lut",
+      "bytes": 22110,
+      "sha256": "62920b25a33bc3045a2aae45e447fb21cf9540dfef80444feb0eaefff728dbe7",
+      "payload_fnv64": "e1930bbd216d3db4",
+      "payload_sha256": "1d05c495488b02fc42b77a6ca70dd2426ef4986457632e3dc7179b0d29c2bf8d",
+      "identical_file": false,
+      "identical_reference": true,
+      "identical_mip_layout": true,
+      "container_difference_offsets": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "archive": "base/title.tangoresource",
+      "name": "generated/textures/textures/clut/default.bimage",
+      "kind": "lut",
+      "bytes": 22110,
+      "sha256": "8b76cd7aa4eef6134d7f46d813289eb84e6bdabd39eb127d911adaa3fbc434f0",
+      "payload_fnv64": "1133b4cc881c4609",
+      "payload_sha256": "0c25dad0ec0d08c68191591850c35da401bf5a547bdaa3c0dbf1d9184d3a2542",
+      "identical_file": true,
+      "identical_reference": true,
+      "identical_mip_layout": true,
+      "container_difference_offsets": []
+    },
+    {
+      "archive": "base/title.tangoresource",
+      "name": "generated/textures/textures/clut/default.bimage",
+      "kind": "lut",
+      "bytes": 22110,
+      "sha256": "8b76cd7aa4eef6134d7f46d813289eb84e6bdabd39eb127d911adaa3fbc434f0",
+      "payload_fnv64": "1133b4cc881c4609",
+      "payload_sha256": "0c25dad0ec0d08c68191591850c35da401bf5a547bdaa3c0dbf1d9184d3a2542",
+      "identical_file": true,
+      "identical_reference": true,
+      "identical_mip_layout": true,
+      "container_difference_offsets": []
+    },
+    {
+      "archive": "base/title.tangoresource",
+      "name": "generated/textures/textures/clut/ch4_hallway.bimage",
+      "kind": "lut",
+      "bytes": 22110,
+      "sha256": "1bbf12c7469a48e8c09d652a8e65154048198943c48713a0bbdde7c99748de09",
+      "payload_fnv64": "544ada90589e5edd",
+      "payload_sha256": "2c2056eff040ee1a45ed66bfd17d6fc25502e06ab95678bdd79d2a8104550f79",
+      "identical_file": true,
+      "identical_reference": true,
+      "identical_mip_layout": true,
+      "container_difference_offsets": []
+    },
+    {
+      "archive": "base/ulterior_motives.tangoresource",
+      "name": "generated/textures/textures/clut/default.bimage",
+      "kind": "lut",
+      "bytes": 22110,
+      "sha256": "ae392f709d1ef48f8d43b5fea62529b0547f68971e72bd1c32b4fc9afd706533",
+      "payload_fnv64": "1133b4cc881c4609",
+      "payload_sha256": "0c25dad0ec0d08c68191591850c35da401bf5a547bdaa3c0dbf1d9184d3a2542",
+      "identical_file": false,
+      "identical_reference": true,
+      "identical_mip_layout": true,
+      "container_difference_offsets": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "archive": "base/ulterior_motives.tangoresource",
+      "name": "generated/textures/textures/clut/save_first_color.bimage",
+      "kind": "lut",
+      "bytes": 22110,
+      "sha256": "f607968a9c83e84f3e752c7e5282bfd55ed2b1b09caff06efb3a17bf0dd5558b",
+      "payload_fnv64": "0001ba3d1688844b",
+      "payload_sha256": "d2969948094e1d2da1d47ba6a6a50ebc8f5246a1c573755a181b61b113ab0eb8",
+      "identical_file": false,
+      "identical_reference": true,
+      "identical_mip_layout": true,
+      "container_difference_offsets": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "archive": "base/ulterior_motives.tangoresource",
+      "name": "generated/textures/textures/clut/save_grayscale.bimage",
+      "kind": "lut",
+      "bytes": 22110,
+      "sha256": "74be303ea38561cc2b4aefa2020cdc4a159aaef02a00e72b272fa8c54b678fd1",
+      "payload_fnv64": "b94f43f0494e5b44",
+      "payload_sha256": "ede42775dc2ef92be2aa681cdefb1d0cb48fd79e210bd3a504e2bd2beb84ba4d",
+      "identical_file": false,
+      "identical_reference": true,
+      "identical_mip_layout": true,
+      "container_difference_offsets": [
+        0,
+        1,
+        2,
+        3
+      ]
+    }
+  ],
+  "lut_occurrences": 84,
+  "unique_lut_payloads": 40,
+  "blood_shader_variants": 3,
+  "puzzle_map_identical": true,
+  "scope": "Supplied main game with update archive precedence; DLC not audited. No runtime or full PKG signature validation."
+}

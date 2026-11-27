@@ -1,0 +1,59 @@
+[
+  {
+    "filename": "恶灵附身1港中CUSA01190.pkg",
+    "size": 35619799040,
+    "header_sha256": "e6d5cae78b5e960592168effeffad4866c34ef3321a0d395cae8d9811dfd31d9",
+    "param_sfo": {
+      "APP_TYPE": 1,
+      "APP_VER": "01.00",
+      "ATTRIBUTE": 0,
+      "CATEGORY": "gd",
+      "CONTENT_ID": "HP1003-CUSA01190_00-THEEVILWITHINCHI",
+      "DOWNLOAD_DATA_SIZE": 0,
+      "FORMAT": "obs",
+      "PARENTAL_LEVEL": 9,
+      "PUBTOOLINFO": "c_date=20180603,sdk_ver=01700000,st_type=digital50,img0_l0_size=33970,img0_l1_size=0,img0_sc_ksize=10240,img0_pc_ksize=24000",
+      "PUBTOOLVER": 42532864,
+      "SERVICE_ID_ADDCONT_ADD_1": "",
+      "SERVICE_ID_ADDCONT_ADD_2": "",
+      "SERVICE_ID_ADDCONT_ADD_3": "",
+      "SERVICE_ID_ADDCONT_ADD_4": "",
+      "SERVICE_ID_ADDCONT_ADD_5": "",
+      "SERVICE_ID_ADDCONT_ADD_6": "",
+      "SERVICE_ID_ADDCONT_ADD_7": "",
+      "SYSTEM_VER": 24117248,
+      "TITLE": "The Evil Within",
+      "TITLE_ID": "CUSA01190",
+      "VERSION": "01.01"
+    }
+  },
+  {
+    "filename": "HP1003-CUSA01190_00-THEEVILWITHINCHI-A0106-V0100[2468C.com].pkg",
+    "size": 4470603776,
+    "header_sha256": "228a49c725811b95ab5a9c9716ba36e2ee843ee21249c1e094e9708800eb8547",
+    "param_sfo": {
+      "APP_TYPE": 1,
+      "APP_VER": "01.06",
+      "ATTRIBUTE": 0,
+      "CATEGORY": "gp",
+      "CONTENT_ID": "HP1003-CUSA01190_00-THEEVILWITHINCHI",
+      "DOWNLOAD_DATA_SIZE": 0,
+      "FORMAT": "obs",
+      "PARENTAL_LEVEL": 9,
+      "PUBTOOLINFO": "c_date=20231228,sdk_ver=01700000,st_type=digital25,img0_l0_size=4264,img0_l1_size=0,img0_sc_ksize=5632,img0_pc_ksize=3520",
+      "PUBTOOLVER": 59179008,
+      "REMOTE_PLAY_KEY_ASSIGN": 0,
+      "SERVICE_ID_ADDCONT_ADD_1": "",
+      "SERVICE_ID_ADDCONT_ADD_2": "",
+      "SERVICE_ID_ADDCONT_ADD_3": "",
+      "SERVICE_ID_ADDCONT_ADD_4": "",
+      "SERVICE_ID_ADDCONT_ADD_5": "",
+      "SERVICE_ID_ADDCONT_ADD_6": "",
+      "SERVICE_ID_ADDCONT_ADD_7": "",
+      "SYSTEM_VER": 24117248,
+      "TITLE": "The Evil Within",
+      "TITLE_ID": "CUSA01190",
+      "VERSION": "01.00"
+    }
+  }
+]

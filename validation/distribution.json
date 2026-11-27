@@ -1,41 +1,35 @@
 {
   "status": "passed",
-  "scope": "Publication integrity, exact patch-content/source preservation, archive integrity and README local links. No new console validation.",
-  "latest_release": "tew-cusa00203-0106-skip-intro-r02",
+  "latest_release": "tew-0106-unified-r01",
+  "title_ids": [
+    "CUSA00203",
+    "CUSA01190"
+  ],
   "option_count": 13,
-  "preserved_prior_option_count": 12,
-  "withdrawn_intro_option_absent": true,
-  "files": {
-    "CUSA00203.xml": {
-      "sha256": "f8747910b8af2b3fbedaa187f61a9a733362ea7a7a70051eb57d3b749eeff46f",
-      "bytes": 55924
-    },
-    "fallback/without-intro/CUSA00203.xml": {
-      "sha256": "84cb2fd5958e669881866a3032ceb52eced74ee0762f37ec430773b1b4a4adbd",
-      "bytes": 55420
-    },
-    "fallback/visual-only/CUSA00203.xml": {
-      "sha256": "05b0948a44b9fb90eb0018fa7e6d22ff7de03be6b12dc0c73b1dbb6e952fc0d0",
-      "bytes": 18810
-    },
-    "downloads/tew-cusa00203-0106-skip-intro-r02.zip": {
-      "sha256": "d478c25f0d086803294e248a56be2df021e58a42b2167531af1638e653e19b30",
-      "bytes": 46555
-    },
-    "source/audio-playback-r01.S": {
-      "sha256": "bcaada677fab4da49a255b4a3d8514127181349ff9fd942d3880dbb9b0c4996d",
-      "bytes": 12934
-    },
-    "source/adaptive-colors-mild.S": {
-      "sha256": "6915e4a2e5b8b2e86aaee638f958407aad2e466d96e1b7d33d671e84556bf382",
-      "bytes": 3392
-    },
-    "source/smaa-fxaa-fallback.S": {
-      "sha256": "a0136aaaf4c0c2a5d053ae205f36d557e587cff766b7f0814a9670db86b3167c",
-      "bytes": 1110
-    }
-  },
+  "preserved_prior_option_count": 13,
+  "patch_payloads_unchanged": true,
+  "universal_and_regional_xml_identical": true,
   "local_readme_links_valid": true,
-  "archive_matches_xml_and_rollback": true,
-  "no_game_payloads_or_raw_recordings_in_publication": true
+  "archive_roundtrip_valid": true,
+  "withdrawn_intro_option_absent": true,
+  "intro_user_confirmation": "2026-11-27",
+  "no_game_payloads_or_raw_recordings_added": true,
+  "files": {
+    "TheEvilWithin_01.06.xml": {
+      "sha256": "e54a08b8238f59757fb5dea392142c678b987196a06209dcc71038c925c43302",
+      "bytes": 55957
+    },
+    "CUSA00203.xml": {
+      "sha256": "e54a08b8238f59757fb5dea392142c678b987196a06209dcc71038c925c43302",
+      "bytes": 55957
+    },
+    "CUSA01190.xml": {
+      "sha256": "e54a08b8238f59757fb5dea392142c678b987196a06209dcc71038c925c43302",
+      "bytes": 55957
+    },
+    "downloads/tew-0106-unified-r01.zip": {
+      "sha256": "82fad90db4a2faed0c1a7d7a9e68b73673ee5dc4f72b711c5ac02822a30aba3b",
+      "bytes": 159681
+    }
+  }
 }

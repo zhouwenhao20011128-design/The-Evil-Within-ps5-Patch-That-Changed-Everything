@@ -1,6 +1,5 @@
 {
-  "release": "tew-cusa00203-0106-skip-intro-r02",
-  "title_id": "CUSA00203",
+  "release": "tew-0106-unified-r01",
   "game_version": "01.06",
   "reference_setup": {
     "console": "PS5 Pro",
@@ -11,17 +10,23 @@
     "visuals": "Reported successful for the described UI, blood, clarity and SMAA fixes; not a full-game benchmark or all-platform certification.",
     "audio": "User reports major improvement and immediate running-onset sound with Audio Playback - Test. Full-game, all-path playback and synchronization are not established.",
     "intro_r01": "Withdrawn after a startup-cover stall report. Not distributed here. Exact hang location was not established.",
-    "intro_r02": "Local checks passed; no console success report yet. Leave Skip Intro Logo off for an initial baseline."
+    "intro_r02": "User confirms revised Skip Intro Logo works on console. Report received 2026-11-27; region not explicitly restated. Does not imply a separate CUSA01190 playthrough.",
+    "cusa01190": "Offline executable/targeted-resource compatibility passed; no distinct console-playthrough report yet.",
+    "weapon_wheel_keys": "Reported missing key icon/count; investigation deferred at user request. Not changed in this release."
   },
-  "preserved_options": 12,
+  "preserved_options": 13,
   "latest_option_count": 13,
-  "recommended_initial_intro_state": "off",
   "required_restart": "Fully close the game process and launch again after changing XML or options.",
   "reference_executable_sha256": "329bb341b6d0663e3c6122f6cac74962a663912165c33b3a9dbc4d1f96833abb",
   "limitations": [
-    "Only CUSA00203 v01.06 offsets are supplied.",
+    "Only the analyzed CUSA00203 and CUSA01190 01.06 builds are targeted; DLC not audited.",
     "No universal stable 4K/40, 1800p/60 or 120 FPS guarantee.",
     "No native HDR, VRR enforcement or RGB-output-range patch.",
     "Frozen validation reports predate some user feedback; local pass is not console proof."
-  ]
+  ],
+  "title_ids": [
+    "CUSA00203",
+    "CUSA01190"
+  ],
+  "intro_selection": "Optional; user-confirmed working. Existing regional selections are retained; no forced enabling."
 }

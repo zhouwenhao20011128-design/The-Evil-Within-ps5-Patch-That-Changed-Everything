@@ -1,0 +1,207 @@
+{
+  "package": "tew-cusa01190-0106-complete-r01",
+  "title_id": "CUSA01190",
+  "app_ver": "01.06",
+  "runtime_validated": false,
+  "offline_compatibility_passed": true,
+  "variants": [
+    {
+      "file": "CUSA01190.xml",
+      "sha256": "329c854c1eb0c7d4fc6c0576beaaf9658636b343061ddea23fcb9828ab9ef707",
+      "source": "github-publish/CUSA00203.xml",
+      "source_sha256": "f8747910b8af2b3fbedaa187f61a9a733362ea7a7a70051eb57d3b749eeff46f",
+      "entries": 13,
+      "legal_combinations": 2048,
+      "patch_lines_unchanged": true,
+      "native_parser_passed": true,
+      "version_gating_passed": true,
+      "native_requirements_passed": true,
+      "setting_roundtrip_passed": true,
+      "default_off_with_supplied_settings": true,
+      "idempotent_merge_passed": true,
+      "write_windows": 500,
+      "settings": [
+        {
+          "name": "1440p + UI Fix",
+          "hash": "71327e05"
+        },
+        {
+          "name": "1800p + UI Fix",
+          "hash": "6cf53c75"
+        },
+        {
+          "name": "4K + UI Fix",
+          "hash": "83863f89"
+        },
+        {
+          "name": "40 FPS (60/120 FPS Off)",
+          "hash": "8962d824"
+        },
+        {
+          "name": "60 FPS Unlock",
+          "hash": "e6fada47"
+        },
+        {
+          "name": "120 FPS Unlock",
+          "hash": "26d9b020"
+        },
+        {
+          "name": "Motion Blur Off",
+          "hash": "c59f3892"
+        },
+        {
+          "name": "Distance Blur Off",
+          "hash": "10ae7495"
+        },
+        {
+          "name": "SMAA Anti-Aliasing",
+          "hash": "125a37fb"
+        },
+        {
+          "name": "Blood Flicker Fix",
+          "hash": "8d2c78df"
+        },
+        {
+          "name": "Adaptive Colors - Mild",
+          "hash": "5a4b6793"
+        },
+        {
+          "name": "Audio Playback - Test",
+          "hash": "05da31a4"
+        },
+        {
+          "name": "Skip Intro Logo",
+          "hash": "165da708"
+        }
+      ]
+    },
+    {
+      "file": "fallback/without-intro/CUSA01190.xml",
+      "sha256": "bc050affc2f9da9218bc7a3d412c88d51c9961d350615beb4fd80a38fea6448d",
+      "source": "dist/tew-cusa00203-0106-audio-playback-r01/CUSA00203.xml",
+      "source_sha256": "84cb2fd5958e669881866a3032ceb52eced74ee0762f37ec430773b1b4a4adbd",
+      "entries": 12,
+      "legal_combinations": 1024,
+      "patch_lines_unchanged": true,
+      "native_parser_passed": true,
+      "version_gating_passed": true,
+      "native_requirements_passed": true,
+      "setting_roundtrip_passed": true,
+      "default_off_with_supplied_settings": true,
+      "idempotent_merge_passed": true,
+      "write_windows": 499,
+      "settings": [
+        {
+          "name": "1440p + UI Fix",
+          "hash": "71327e05"
+        },
+        {
+          "name": "1800p + UI Fix",
+          "hash": "6cf53c75"
+        },
+        {
+          "name": "4K + UI Fix",
+          "hash": "83863f89"
+        },
+        {
+          "name": "40 FPS (60/120 FPS Off)",
+          "hash": "8962d824"
+        },
+        {
+          "name": "60 FPS Unlock",
+          "hash": "e6fada47"
+        },
+        {
+          "name": "120 FPS Unlock",
+          "hash": "26d9b020"
+        },
+        {
+          "name": "Motion Blur Off",
+          "hash": "c59f3892"
+        },
+        {
+          "name": "Distance Blur Off",
+          "hash": "10ae7495"
+        },
+        {
+          "name": "SMAA Anti-Aliasing",
+          "hash": "125a37fb"
+        },
+        {
+          "name": "Blood Flicker Fix",
+          "hash": "8d2c78df"
+        },
+        {
+          "name": "Adaptive Colors - Mild",
+          "hash": "5a4b6793"
+        },
+        {
+          "name": "Audio Playback - Test",
+          "hash": "05da31a4"
+        }
+      ]
+    },
+    {
+      "file": "fallback/visual-only/CUSA01190.xml",
+      "sha256": "5b83699f620a0f545d033afe421bec86820eadf2989a8bd75823d3b94cb41e45",
+      "source": "dist/tew-cusa00203-0106-adaptive-color-r02/CUSA00203.xml",
+      "source_sha256": "05b0948a44b9fb90eb0018fa7e6d22ff7de03be6b12dc0c73b1dbb6e952fc0d0",
+      "entries": 11,
+      "legal_combinations": 512,
+      "patch_lines_unchanged": true,
+      "native_parser_passed": true,
+      "version_gating_passed": true,
+      "native_requirements_passed": true,
+      "setting_roundtrip_passed": true,
+      "default_off_with_supplied_settings": true,
+      "idempotent_merge_passed": true,
+      "write_windows": 150,
+      "settings": [
+        {
+          "name": "1440p + UI Fix",
+          "hash": "71327e05"
+        },
+        {
+          "name": "1800p + UI Fix",
+          "hash": "6cf53c75"
+        },
+        {
+          "name": "4K + UI Fix",
+          "hash": "83863f89"
+        },
+        {
+          "name": "40 FPS (60/120 FPS Off)",
+          "hash": "8962d824"
+        },
+        {
+          "name": "60 FPS Unlock",
+          "hash": "e6fada47"
+        },
+        {
+          "name": "120 FPS Unlock",
+          "hash": "26d9b020"
+        },
+        {
+          "name": "Motion Blur Off",
+          "hash": "c59f3892"
+        },
+        {
+          "name": "Distance Blur Off",
+          "hash": "10ae7495"
+        },
+        {
+          "name": "SMAA Anti-Aliasing",
+          "hash": "125a37fb"
+        },
+        {
+          "name": "Blood Flicker Fix",
+          "hash": "8d2c78df"
+        },
+        {
+          "name": "Adaptive Colors - Mild",
+          "hash": "5a4b6793"
+        }
+      ]
+    }
+  ]
+}
