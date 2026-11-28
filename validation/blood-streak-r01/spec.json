@@ -1,0 +1,115 @@
+{
+  "release": "blood-streak-r01",
+  "target": {
+    "title_id": "CUSA00203",
+    "app_version": "01.06",
+    "app_elf": "eboot.bin",
+    "source_sha256": "329bb341b6d0663e3c6122f6cac74962a663912165c33b3a9dbc4d1f96833abb"
+  },
+  "guard_windows": [
+    {
+      "address": "0x593d8a",
+      "original": "4989c68b13488b7dd0488b07488b40284c89f6ffd0488d7dd0e808d32600"
+    }
+  ],
+  "rx_padding_window": {
+    "start": "0x1e5fa80",
+    "end": "0x1e60000",
+    "basis": "RX LOAD ends 0x1e5f9e4, aligned page ends 0x1e60000. r05 UI occupies 0x1e5fa80..0x1e5fb64; marker starts 0x1e5fc00. Padding is not file-backed."
+  },
+  "baseline_sha256": "e39094e6bd03aae53da3187954414d2f32bfb00764f06bfe115d6c901573007b",
+  "builder_sha256": "65a2ca939952679e7c56997922c9f43883a92e0f8ff05df46f2e06b747ec75c8",
+  "assembly_sha256": "d4c7abee3b10ab90a5f6915e56607010888fb1cb697817a133c7d0446975d98c",
+  "code_length": 135,
+  "entries": [
+    {
+      "name": "Blood Flicker Fix - Extended",
+      "writes": [
+        {
+          "address": "0x1e5fc00",
+          "original": null,
+          "replacement": "4c89f6ffd09c505152565741504151415241534d85f6745c3b0375584c8d1d64000000bf06000000413b03753f4d89f089c149b9b30100000001000049ba25232284e49cf2cb410fb6104931d24d0fafd149ffc0ffc975ee4d3b5308750e418b530441c704161414948aeb084983c310ffcf75b4415b415a415941585f5e5a59589de9184173fea0080000e0000000ce24e2e44d5ccf41a0080000e0000000866b07b47bdc2d0554070000dc0000006d9d001efcfdcd3854070000dc000000f0f39ac87b844940a8080000e8000000325f9ea28bdbc789a8080000e8000000101d278b2e4326a900000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+          "kind": "rx_page_padding",
+          "code_length": 135
+        },
+        {
+          "address": "0x593d9a",
+          "original": "4c89f6ffd0",
+          "replacement": "e961be8c01"
+        }
+      ]
+    }
+  ],
+  "targets": [
+    {
+      "name": "01.06/occluderblendzbias_p.sb",
+      "raw_size": 2208,
+      "raw_sha256": "de706fe7ed08f621b28681ee2691d2d52aeb9b6c9733689af4b147bf76dbcfd6",
+      "fnv64": "41cf5c4de4e224ce",
+      "raw_patch_offset": "0xe0",
+      "gpu_code_offset": "0x44",
+      "before": "146a948a",
+      "after": "1414948a"
+    },
+    {
+      "name": "base/occluderblendzbias_p.sb",
+      "raw_size": 2208,
+      "raw_sha256": "97cbc1085f4e202ea1d8922fff086f800fd6888c2964bae828efb9f35d580952",
+      "fnv64": "052ddc7bb4076b86",
+      "raw_patch_offset": "0xe0",
+      "gpu_code_offset": "0x44",
+      "before": "146a948a",
+      "after": "1414948a"
+    },
+    {
+      "name": "01.06/occluderblendzbias_powermapfullres_p.sb",
+      "raw_size": 1876,
+      "raw_sha256": "81ccf5fbc2c1b3e6243f2290eed2ea2c578e528de697c623dd033d4374b74797",
+      "fnv64": "38cdfdfc1e009d6d",
+      "raw_patch_offset": "0xdc",
+      "gpu_code_offset": "0x44",
+      "before": "146a948a",
+      "after": "1414948a"
+    },
+    {
+      "name": "base/occluderblendzbias_powermapfullres_p.sb",
+      "raw_size": 1876,
+      "raw_sha256": "1f22de72d62efe7d94538d2e61abb311cdd3130ee26615475f3dfcd7dc275b9d",
+      "fnv64": "4049847bc89af3f0",
+      "raw_patch_offset": "0xdc",
+      "gpu_code_offset": "0x44",
+      "before": "146a948a",
+      "after": "1414948a"
+    },
+    {
+      "name": "01.06/occluderblendwrapzbias_p.sb",
+      "raw_size": 2216,
+      "raw_sha256": "4cefb67c78480f4660c328c98ed07f1743e4c942f73bef3ae567aa55bf1d2b08",
+      "fnv64": "89c7db8ba29e5f32",
+      "raw_patch_offset": "0xe8",
+      "gpu_code_offset": "0x4c",
+      "before": "146a948a",
+      "after": "1414948a"
+    },
+    {
+      "name": "base/occluderblendwrapzbias_p.sb",
+      "raw_size": 2216,
+      "raw_sha256": "b1d7ac0e36aa6db498b7d067cf697b72258d0041925bd424af6165824f882322",
+      "fnv64": "a926432e8b271d10",
+      "raw_patch_offset": "0xe8",
+      "gpu_code_offset": "0x4c",
+      "before": "146a948a",
+      "after": "1414948a"
+    }
+  ],
+  "runtime_validated": false,
+  "live_video_material_identified": false,
+  "limitations": [
+    "Candidate coverage extension, not a confirmed fix for IMG_5671.",
+    "Wrapped variant shares the original all-clipped path; shared users of this shader may also change.",
+    "Whole original shader fingerprints only. Color shader, alpha, textures and geometry are unchanged.",
+    "Base fingerprints are compatibility coverage; use of those fingerprints at runtime is unconfirmed.",
+    "The redundant original-to-original color copy in M is omitted; actual color bytes remain identical.",
+    "No local GPU rendering, depth, blend-state, or real draw coverage validation."
+  ]
+}

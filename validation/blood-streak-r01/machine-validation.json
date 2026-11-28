@@ -1,0 +1,169 @@
+{
+  "status": "passed",
+  "machine_executions": 2136,
+  "matched_executions": 112,
+  "old_M_equivalence_executions": 968,
+  "reader_executions": 48,
+  "test_variants": 260,
+  "spec_sha256": "f9a59b7d755691b9589f2039f71bc8a5127b60055e3da9e9842144d16c178ee4",
+  "payload_sha256": "036531fc0cdc741280ed3ca82abf1ae04db892a6bcb328ded4995101b85071c1",
+  "verifier_sha256": "dedd04b2c38152081736e62cb263a8a4d55ffde795181a499dbd9029f7eee146",
+  "gpu_mask_checks": [
+    {
+      "target": "01.06/occluderblendzbias_p.sb",
+      "cases": 980,
+      "changed_offset": "0x44",
+      "existing_exit": "0x2b8",
+      "final_valid_mask_zero": true,
+      "earlier_exports_may_have_nonzero_exec": true
+    },
+    {
+      "target": "base/occluderblendzbias_p.sb",
+      "cases": 980,
+      "changed_offset": "0x44",
+      "existing_exit": "0x2b8",
+      "final_valid_mask_zero": true,
+      "earlier_exports_may_have_nonzero_exec": true
+    },
+    {
+      "target": "01.06/occluderblendzbias_powermapfullres_p.sb",
+      "cases": 980,
+      "changed_offset": "0x44",
+      "existing_exit": "0x1a8",
+      "final_valid_mask_zero": true,
+      "earlier_exports_may_have_nonzero_exec": true
+    },
+    {
+      "target": "base/occluderblendzbias_powermapfullres_p.sb",
+      "cases": 980,
+      "changed_offset": "0x44",
+      "existing_exit": "0x1a8",
+      "final_valid_mask_zero": true,
+      "earlier_exports_may_have_nonzero_exec": true
+    },
+    {
+      "target": "01.06/occluderblendwrapzbias_p.sb",
+      "cases": 980,
+      "changed_offset": "0x4c",
+      "existing_exit": "0x2c0",
+      "final_valid_mask_zero": true,
+      "earlier_exports_may_have_nonzero_exec": true
+    },
+    {
+      "target": "base/occluderblendwrapzbias_p.sb",
+      "cases": 980,
+      "changed_offset": "0x4c",
+      "existing_exit": "0x2c0",
+      "final_valid_mask_zero": true,
+      "earlier_exports_may_have_nonzero_exec": true
+    }
+  ],
+  "common_archive_size_candidates": [
+    {
+      "version": "base",
+      "name": "generated/shader_retail/pssl/occluderblendzbias_p.sb",
+      "match": "base/occluderblendzbias_p.sb",
+      "sha256": "97cbc1085f4e202ea1d8922fff086f800fd6888c2964bae828efb9f35d580952"
+    },
+    {
+      "version": "base",
+      "name": "generated/shader_retail/pssl/occluderblendzbias_powermapfullres_p.sb",
+      "match": "base/occluderblendzbias_powermapfullres_p.sb",
+      "sha256": "1f22de72d62efe7d94538d2e61abb311cdd3130ee26615475f3dfcd7dc275b9d"
+    },
+    {
+      "version": "base",
+      "name": "generated/shader_retail/pssl/occluderblendwrapzbias_p.sb",
+      "match": "base/occluderblendwrapzbias_p.sb",
+      "sha256": "b1d7ac0e36aa6db498b7d067cf697b72258d0041925bd424af6165824f882322"
+    },
+    {
+      "version": "base",
+      "name": "generated/shader_retail/pssl/gpuprtbrendernmta_vf_vfx_tng_p.sb",
+      "match": null,
+      "sha256": "8105868dded9af28627541be1c23e9835be6a5d46f1944f0ae53379002b96fb7"
+    },
+    {
+      "version": "base",
+      "name": "generated/shader_retail/pssl/c_inversesoftparticletextureblendnovfx_tng_vv.sb",
+      "match": null,
+      "sha256": "9a02fc24f55613ff49c226ae8315af4263037e0a5a019a21588c6ef6a57a3b25"
+    },
+    {
+      "version": "base",
+      "name": "generated/shader_retail/pssl/c_inversesoftparticletextureaddnovfx_tng_vv.sb",
+      "match": null,
+      "sha256": "9a02fc24f55613ff49c226ae8315af4263037e0a5a019a21588c6ef6a57a3b25"
+    },
+    {
+      "version": "base",
+      "name": "generated/shader_retail/pssl/c_inversesoftparticletextureblenddestaddnovfx_tng_vv.sb",
+      "match": null,
+      "sha256": "9a02fc24f55613ff49c226ae8315af4263037e0a5a019a21588c6ef6a57a3b25"
+    },
+    {
+      "version": "base",
+      "name": "generated/shader_retail/pssl/occluderblendwraptranszbias_powermapfullres_p.sb",
+      "match": "base/occluderblendzbias_powermapfullres_p.sb",
+      "sha256": "1f22de72d62efe7d94538d2e61abb311cdd3130ee26615475f3dfcd7dc275b9d"
+    },
+    {
+      "version": "01.06",
+      "name": "generated/shader_retail/pssl/occluderblendzbias_p.sb",
+      "match": "01.06/occluderblendzbias_p.sb",
+      "sha256": "de706fe7ed08f621b28681ee2691d2d52aeb9b6c9733689af4b147bf76dbcfd6"
+    },
+    {
+      "version": "01.06",
+      "name": "generated/shader_retail/pssl/occluderblendzbias_powermapfullres_p.sb",
+      "match": "01.06/occluderblendzbias_powermapfullres_p.sb",
+      "sha256": "81ccf5fbc2c1b3e6243f2290eed2ea2c578e528de697c623dd033d4374b74797"
+    },
+    {
+      "version": "01.06",
+      "name": "generated/shader_retail/pssl/gpuprtbrendernmta_vf_vfx_tng_p.sb",
+      "match": null,
+      "sha256": "8105868dded9af28627541be1c23e9835be6a5d46f1944f0ae53379002b96fb7"
+    },
+    {
+      "version": "01.06",
+      "name": "generated/shader_retail/pssl/c_inversesoftparticletextureblendnovfx_tng_vv.sb",
+      "match": null,
+      "sha256": "9a02fc24f55613ff49c226ae8315af4263037e0a5a019a21588c6ef6a57a3b25"
+    },
+    {
+      "version": "01.06",
+      "name": "generated/shader_retail/pssl/c_inversesoftparticletextureaddnovfx_tng_vv.sb",
+      "match": null,
+      "sha256": "9a02fc24f55613ff49c226ae8315af4263037e0a5a019a21588c6ef6a57a3b25"
+    },
+    {
+      "version": "01.06",
+      "name": "generated/shader_retail/pssl/c_inversesoftparticletextureblenddestaddnovfx_tng_vv.sb",
+      "match": null,
+      "sha256": "9a02fc24f55613ff49c226ae8315af4263037e0a5a019a21588c6ef6a57a3b25"
+    },
+    {
+      "version": "01.06",
+      "name": "generated/shader_retail/pssl/occluderblendwrapzbias_p.sb",
+      "match": "01.06/occluderblendwrapzbias_p.sb",
+      "sha256": "4cefb67c78480f4660c328c98ed07f1743e4c942f73bef3ae567aa55bf1d2b08"
+    },
+    {
+      "version": "01.06",
+      "name": "generated/shader_retail/pssl/occluderblendwraptranszbias_powermapfullres_p.sb",
+      "match": "01.06/occluderblendzbias_powermapfullres_p.sb",
+      "sha256": "81ccf5fbc2c1b3e6243f2290eed2ea2c578e528de697c623dd033d4374b74797"
+    }
+  ],
+  "console_validated": false,
+  "gpu_executed": false,
+  "limitations": [
+    "Candidate coverage extension, not a confirmed fix for IMG_5671.",
+    "Wrapped variant shares the original all-clipped path; shared users of this shader may also change.",
+    "Whole original shader fingerprints only. Color shader, alpha, textures and geometry are unchanged.",
+    "Base fingerprints are compatibility coverage; use of those fingerprints at runtime is unconfirmed.",
+    "The redundant original-to-original color copy in M is omitted; actual color bytes remain identical.",
+    "No local GPU rendering, depth, blend-state, or real draw coverage validation."
+  ]
+}

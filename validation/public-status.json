@@ -7,13 +7,14 @@
   },
   "status": {
     "visuals": "Reported successful for the described UI, blood, clarity and SMAA fixes; not a full-game benchmark or all-platform certification.",
-    "audio": "User reports major improvement and immediate running-onset sound with Audio Playback - Test. Full-game, all-path playback and synchronization are not established.",
+    "audio": "Test 2 received clearer-footstep feedback. Expanded Audio FIX and improve with 47 selection is locally validated; complete console efficacy unconfirmed.",
     "intro_r01": "Withdrawn after a startup-cover stall report. Not distributed here. Exact hang location was not established.",
     "intro_r02": "User confirms revised Skip Intro Logo works on console. Report received 2026-11-27; region not explicitly restated. Does not imply a separate CUSA01190 playthrough.",
-    "cusa01190": "Offline executable/targeted-resource compatibility passed; no distinct console-playthrough report yet.",
-    "weapon_wheel_keys": "Reported missing key icon/count; investigation deferred at user request. Not changed in this release."
+    "cusa01190": "Prior executable/targeted resources verified offline; new blood resource fingerprints not rechecked because original PKGs were unavailable at previous paths.",
+    "weapon_wheel_keys": "Reported missing key icon/count; investigation deferred at user request. Not changed in this release.",
+    "blood_extension": "Coverage gap identified; Chapter 2 streak live shader identity and fix efficacy unconfirmed. Original M color/alpha and two prepass edits retained."
   },
-  "preserved_options": 13,
+  "preserved_options": 11,
   "latest_option_count": 13,
   "required_restart": "Fully close the game process and launch again after changing XML or options.",
   "reference_executable_sha256": "329bb341b6d0663e3c6122f6cac74962a663912165c33b3a9dbc4d1f96833abb",
@@ -27,10 +28,16 @@
     "CUSA00203",
     "CUSA01190"
   ],
-  "intro_selection": "Optional; user-confirmed working. Existing regional selections are retained; no forced enabling.",
+  "intro_selection": "Optional, user-confirmed working; its option ID and patch bytes are retained.",
   "releases": {
-    "CUSA00203": "tew-cusa00203-0106-regional-r01",
-    "CUSA01190": "tew-cusa01190-0106-regional-r01"
+    "CUSA00203": "tew-cusa00203-version-2.0",
+    "CUSA01190": "tew-cusa01190-version-2.0"
   },
-  "distribution": "Separate regional XML files; each declares only its own title ID."
+  "distribution": "Separate regional XML files; each declares only its own title ID.",
+  "collection_version": "version-2.0",
+  "publication_date": "2026-11-27",
+  "changed_option_names": [
+    "Audio FIX and improve",
+    "Blood Flicker Fix - Extended"
+  ]
 }

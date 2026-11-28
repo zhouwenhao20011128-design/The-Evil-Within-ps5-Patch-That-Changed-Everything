@@ -1,32 +1,100 @@
 {
   "status": "passed",
-  "releases": {
-    "CUSA00203": "tew-cusa00203-0106-regional-r01",
-    "CUSA01190": "tew-cusa01190-0106-regional-r01"
-  },
+  "version": "version-2.0",
+  "publication_date": "2026-11-27",
   "one_title_id_per_xml": true,
-  "patch_payloads_unchanged": true,
-  "same_region_settings_preserved": true,
-  "intro_user_confirmation": "2026-11-27",
-  "native_parser_cases": 6,
-  "local_readme_links_valid": true,
+  "complete_xml_identical_to_frozen_package": true,
+  "unchanged_options_from_regional_r01": 11,
+  "changed_options": [
+    "Audio FIX and improve",
+    "Blood Flicker Fix - Extended"
+  ],
+  "native_parser_cases": 8,
+  "local_document_links_checked": 22,
   "archive_roundtrips_valid": true,
-  "files": {
+  "checks": [
+    {
+      "file": "CUSA00203.xml",
+      "title_id": "CUSA00203",
+      "options": 13,
+      "legal_combinations": 2048,
+      "sha256": "bad52866da0971e0752e815de0eec5952d8a90af0db9105235544de1274ea4f0",
+      "native_parser": "PASS CUSA00203.xml: 13 options, launch requirements, unique/default-off IDs, version filter, self merge"
+    },
+    {
+      "file": "fallback/without-intro/CUSA00203.xml",
+      "title_id": "CUSA00203",
+      "options": 12,
+      "legal_combinations": 1024,
+      "sha256": "4e9f3bc971bb3f744a1e14c6775d07524de844755768e8b01c7f44d20d2f1f48",
+      "native_parser": "PASS CUSA00203.xml: 12 options, launch requirements, unique/default-off IDs, version filter, self merge"
+    },
+    {
+      "file": "fallback/visual-only/CUSA00203.xml",
+      "title_id": "CUSA00203",
+      "options": 11,
+      "legal_combinations": 512,
+      "sha256": "beeca0dce5eb2be46bdb3424981cd766eefc8ffd5df895878019452651d068eb",
+      "native_parser": "PASS CUSA00203.xml: 11 options, launch requirements, unique/default-off IDs, version filter, self merge"
+    },
+    {
+      "file": "fallback/original-blood/CUSA00203.xml",
+      "title_id": "CUSA00203",
+      "options": 13,
+      "legal_combinations": 2048,
+      "sha256": "e39094e6bd03aae53da3187954414d2f32bfb00764f06bfe115d6c901573007b",
+      "native_parser": "PASS CUSA00203.xml: 13 options, launch requirements, unique/default-off IDs, version filter, self merge"
+    },
+    {
+      "file": "CUSA01190.xml",
+      "title_id": "CUSA01190",
+      "options": 13,
+      "legal_combinations": 2048,
+      "sha256": "ed65061af9be308377d1f65e163a2f10fd5d3cab294edcc827abbc30260fcd0f",
+      "native_parser": "PASS CUSA01190.xml: 13 options, launch requirements, unique/default-off IDs, version filter, self merge"
+    },
+    {
+      "file": "fallback/without-intro/CUSA01190.xml",
+      "title_id": "CUSA01190",
+      "options": 12,
+      "legal_combinations": 1024,
+      "sha256": "a80b8396c71452e72fa6b25cba2ff37ce59a707152f7587199e76cbd72d9c6cf",
+      "native_parser": "PASS CUSA01190.xml: 12 options, launch requirements, unique/default-off IDs, version filter, self merge"
+    },
+    {
+      "file": "fallback/visual-only/CUSA01190.xml",
+      "title_id": "CUSA01190",
+      "options": 11,
+      "legal_combinations": 512,
+      "sha256": "c613ebe1ae2941f7bfd5965a0c47fa49bc8beb6f4cecac01a9366df3a18d9342",
+      "native_parser": "PASS CUSA01190.xml: 11 options, launch requirements, unique/default-off IDs, version filter, self merge"
+    },
+    {
+      "file": "fallback/original-blood/CUSA01190.xml",
+      "title_id": "CUSA01190",
+      "options": 13,
+      "legal_combinations": 2048,
+      "sha256": "8a3ba29daac6e221345e6f3976fab2d2a947376f3ba51606cc60295ee9d73c9b",
+      "native_parser": "PASS CUSA01190.xml: 13 options, launch requirements, unique/default-off IDs, version filter, self merge"
+    }
+  ],
+  "release_files": {
     "CUSA00203.xml": {
-      "sha256": "b120da59df8701f19ef58c6066c0d3878b2f11899273f963f70ac7bbdc0f6076",
-      "bytes": 55934
+      "bytes": 67935,
+      "sha256": "bad52866da0971e0752e815de0eec5952d8a90af0db9105235544de1274ea4f0"
+    },
+    "tew-cusa00203-version-2.0.zip": {
+      "bytes": 131383,
+      "sha256": "ac951b979e898197a6d5eba14533eb4a789f29f8489c06aa9633266528b22595"
     },
     "CUSA01190.xml": {
-      "sha256": "3b8cf663dbf4e30ff355355d80e0e714e34555b7b1e018a1ed9ff6917d28fa87",
-      "bytes": 55934
+      "bytes": 67935,
+      "sha256": "ed65061af9be308377d1f65e163a2f10fd5d3cab294edcc827abbc30260fcd0f"
     },
-    "downloads/tew-cusa00203-0106-regional-r01.zip": {
-      "sha256": "987062b36590d7f54368a8c7967e4209221f5ccc077251ed848f8337b76ba470",
-      "bytes": 115910
-    },
-    "downloads/tew-cusa01190-0106-regional-r01.zip": {
-      "sha256": "4d002338240e190581c1973536c0c92be31a97bd8cec098796205f30f1851203",
-      "bytes": 115904
+    "tew-cusa01190-version-2.0.zip": {
+      "bytes": 131385,
+      "sha256": "d2ea33bc72e4844ed1036f1662d21ebd84e242eb549fff63b5338db2f6e4db10"
     }
-  }
+  },
+  "real_console_or_gpu_test_performed": false
 }

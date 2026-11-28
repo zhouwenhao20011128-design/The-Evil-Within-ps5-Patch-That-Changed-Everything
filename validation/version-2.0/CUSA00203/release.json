@@ -1,0 +1,15 @@
+{
+  "title_id": "CUSA00203",
+  "app_version": "01.06",
+  "options": 13,
+  "unchanged_options": 12,
+  "legal_combinations": 2048,
+  "blood_hash": "4ec2a813",
+  "baseline_sha256": "e39094e6bd03aae53da3187954414d2f32bfb00764f06bfe115d6c901573007b",
+  "xml_sha256": "bad52866da0971e0752e815de0eec5952d8a90af0db9105235544de1274ea4f0",
+  "console_validated": false,
+  "live_video_material_identified": false,
+  "new_regional_shader_fingerprints_checked": true,
+  "audio_47_unchanged": true,
+  "old_M_blood_regression_passed": true
+}

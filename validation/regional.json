@@ -1,73 +1,71 @@
 {
-  "releases": {
-    "CUSA00203": "tew-cusa00203-0106-regional-r01",
-    "CUSA01190": "tew-cusa01190-0106-regional-r01"
-  },
-  "title_ids": [
-    "CUSA00203",
-    "CUSA01190"
-  ],
-  "app_ver": "01.06",
-  "option_count": 13,
-  "one_title_id_per_xml": true,
-  "patch_writes_changed": false,
-  "intro_status": "User-confirmed working; feedback retained.",
-  "reused_full_combination_count": 2048,
-  "new_full_combination_runs": 0,
+  "version": "version-2.0",
   "checks": [
     {
-      "title_id": "CUSA00203",
       "file": "CUSA00203.xml",
-      "entries": 13,
-      "sha256": "b120da59df8701f19ef58c6066c0d3878b2f11899273f963f70ac7bbdc0f6076",
-      "single_title_native_parser_passed": true,
-      "version_and_requirements_passed": true,
-      "patch_lines_and_setting_hashes_preserved": true
+      "title_id": "CUSA00203",
+      "options": 13,
+      "legal_combinations": 2048,
+      "sha256": "bad52866da0971e0752e815de0eec5952d8a90af0db9105235544de1274ea4f0",
+      "native_parser": "PASS CUSA00203.xml: 13 options, launch requirements, unique/default-off IDs, version filter, self merge"
     },
     {
-      "title_id": "CUSA00203",
       "file": "fallback/without-intro/CUSA00203.xml",
-      "entries": 12,
-      "sha256": "84cb2fd5958e669881866a3032ceb52eced74ee0762f37ec430773b1b4a4adbd",
-      "single_title_native_parser_passed": true,
-      "version_and_requirements_passed": true,
-      "patch_lines_and_setting_hashes_preserved": true
-    },
-    {
       "title_id": "CUSA00203",
+      "options": 12,
+      "legal_combinations": 1024,
+      "sha256": "4e9f3bc971bb3f744a1e14c6775d07524de844755768e8b01c7f44d20d2f1f48",
+      "native_parser": "PASS CUSA00203.xml: 12 options, launch requirements, unique/default-off IDs, version filter, self merge"
+    },
+    {
       "file": "fallback/visual-only/CUSA00203.xml",
-      "entries": 11,
-      "sha256": "05b0948a44b9fb90eb0018fa7e6d22ff7de03be6b12dc0c73b1dbb6e952fc0d0",
-      "single_title_native_parser_passed": true,
-      "version_and_requirements_passed": true,
-      "patch_lines_and_setting_hashes_preserved": true
+      "title_id": "CUSA00203",
+      "options": 11,
+      "legal_combinations": 512,
+      "sha256": "beeca0dce5eb2be46bdb3424981cd766eefc8ffd5df895878019452651d068eb",
+      "native_parser": "PASS CUSA00203.xml: 11 options, launch requirements, unique/default-off IDs, version filter, self merge"
     },
     {
-      "title_id": "CUSA01190",
+      "file": "fallback/original-blood/CUSA00203.xml",
+      "title_id": "CUSA00203",
+      "options": 13,
+      "legal_combinations": 2048,
+      "sha256": "e39094e6bd03aae53da3187954414d2f32bfb00764f06bfe115d6c901573007b",
+      "native_parser": "PASS CUSA00203.xml: 13 options, launch requirements, unique/default-off IDs, version filter, self merge"
+    },
+    {
       "file": "CUSA01190.xml",
-      "entries": 13,
-      "sha256": "3b8cf663dbf4e30ff355355d80e0e714e34555b7b1e018a1ed9ff6917d28fa87",
-      "single_title_native_parser_passed": true,
-      "version_and_requirements_passed": true,
-      "patch_lines_and_setting_hashes_preserved": true
+      "title_id": "CUSA01190",
+      "options": 13,
+      "legal_combinations": 2048,
+      "sha256": "ed65061af9be308377d1f65e163a2f10fd5d3cab294edcc827abbc30260fcd0f",
+      "native_parser": "PASS CUSA01190.xml: 13 options, launch requirements, unique/default-off IDs, version filter, self merge"
     },
     {
-      "title_id": "CUSA01190",
       "file": "fallback/without-intro/CUSA01190.xml",
-      "entries": 12,
-      "sha256": "bc050affc2f9da9218bc7a3d412c88d51c9961d350615beb4fd80a38fea6448d",
-      "single_title_native_parser_passed": true,
-      "version_and_requirements_passed": true,
-      "patch_lines_and_setting_hashes_preserved": true
+      "title_id": "CUSA01190",
+      "options": 12,
+      "legal_combinations": 1024,
+      "sha256": "a80b8396c71452e72fa6b25cba2ff37ce59a707152f7587199e76cbd72d9c6cf",
+      "native_parser": "PASS CUSA01190.xml: 12 options, launch requirements, unique/default-off IDs, version filter, self merge"
     },
     {
-      "title_id": "CUSA01190",
       "file": "fallback/visual-only/CUSA01190.xml",
-      "entries": 11,
-      "sha256": "5b83699f620a0f545d033afe421bec86820eadf2989a8bd75823d3b94cb41e45",
-      "single_title_native_parser_passed": true,
-      "version_and_requirements_passed": true,
-      "patch_lines_and_setting_hashes_preserved": true
+      "title_id": "CUSA01190",
+      "options": 11,
+      "legal_combinations": 512,
+      "sha256": "c613ebe1ae2941f7bfd5965a0c47fa49bc8beb6f4cecac01a9366df3a18d9342",
+      "native_parser": "PASS CUSA01190.xml: 11 options, launch requirements, unique/default-off IDs, version filter, self merge"
+    },
+    {
+      "file": "fallback/original-blood/CUSA01190.xml",
+      "title_id": "CUSA01190",
+      "options": 13,
+      "legal_combinations": 2048,
+      "sha256": "8a3ba29daac6e221345e6f3976fab2d2a947376f3ba51606cc60295ee9d73c9b",
+      "native_parser": "PASS CUSA01190.xml: 13 options, launch requirements, unique/default-off IDs, version filter, self merge"
     }
-  ]
+  ],
+  "prior_report": "history/regional-r01/regional.json",
+  "new_hk_blood_fingerprints_rechecked": false
 }
