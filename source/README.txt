@@ -1,18 +1,15 @@
-Source excerpts for review / 用于审阅的补丁汇编
+Version-2.1 source excerpts / 2.1 补丁汇编
 
-Current version-2.0 files:
-- audio-fix-and-improve.S: generated integrated audio source. The separate native
-  24-to-47 selection-limit write is recorded in validation/audio-improve-r01/spec.json.
-- blood-flicker-extended.S: six-fingerprint dispatcher; the appended table and emitted
-  bytes are recorded in validation/blood-streak-r01/spec.json.
-- adaptive-colors-mild.S and smaa-fxaa-fallback.S: unchanged accepted visual logic.
-- audio-playback-r01.S: historical candidate, not the current audio payload.
+Current: audio-fix-and-improve.S includes the expanded cutscene startup matcher.
+color-lighting.S and softer-bloom.S form the combined color/light option;
+native scene contrast is preserved. ui-1620p.S is the new resolution UI helper.
+blood-flicker-extended.S and smaa-fxaa-fallback.S retain their 2.0 logic.
 
-These are review excerpts, not a standalone end-to-end rebuild system. Actual addresses,
-relocated fragments, data tables and writes are documented in XML and validation specs.
-Do not assemble one file and inject it blindly. Historical reports describe their old builds.
+adaptive-colors-mild.S and audio-playback-r01.S are historical reference files.
+Historical validation folders describe their own builds. Current source identities
+and payload checks are in validation/version-2.1/. XML contains the final addresses
+and relocated bytes. These excerpts are not a standalone build system.
 
-2.0 当前音频源码为 audio-fix-and-improve.S，血液为 blood-flicker-extended.S。
-47 上限的原生代码修改、指纹表与最终重定位以对应 validation 规格/XML 为准。
-色彩、SMAA 源码保留；audio-playback-r01.S 仅为历史参考。这不是完整一键构建系统，
-不能直接单独组装后注入。历史验证目录只描述对应旧版。
+当前源码对应过场声音扩展、综合色彩/泛光、1620p UI；血液与 SMAA 逻辑沿用 2.0。
+旧色彩及 audio-playback-r01.S 仅为历史参考。以 version-2.1 校验记录和 XML
+中的最终地址及字节为准；这些汇编片段不是一键构建工具。

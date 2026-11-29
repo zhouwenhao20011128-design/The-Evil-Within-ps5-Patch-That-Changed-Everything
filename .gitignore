@@ -6,3 +6,4 @@ inputs/
 eboot.bin
 *.elf
 !source/
+research/

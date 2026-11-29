@@ -1,0 +1,54 @@
+{
+  "audio": {
+    "source": "source/audio-fix-and-improve.S",
+    "source_sha256": "4b0524aa5f2d40ad72ec77f7273774f9d770887e54e8c2e5e08bce5fa6dc3065",
+    "prior_spec_sha256": "0c752d18781df3cf43a886687ccf93b2f09b35661995914f031dfd40618076fe",
+    "prior_cpu_report_sha256": "1fd132d3bed0ef3d00de7efe7c0118a7523742c961a210526fe45c950500d9ed",
+    "prior_cpu_checks_passed": true,
+    "console_validation": false,
+    "cutscene_scope": "sound/voice_talk/<language>/cut/<nonempty filename>",
+    "startup_grace_ms": 250,
+    "selected_sound_limit": 47,
+    "bink_changed": false
+  },
+  "colors": {
+    "source": "source/color-lighting.S",
+    "source_sha256": "708eb7354f8f73b9040faa540e751e084829d4d3e555f45932cddb755f7dc7e5",
+    "prior_spec_sha256": "8c43bde4bbc3813ca3944c115c4394a32e27821f3346d534509a5657db343364",
+    "prior_cpu_report_sha256": "3c097a561e0325c769e143a1ec5df5f97286180393cba78a44f21cc885f62b0b",
+    "prior_cpu_checks_passed": true,
+    "console_validation": false,
+    "adaptive_chroma_coefficient": 205,
+    "v20_coefficient": 179,
+    "scope": "Known main-game colored LUT chains; unknown/grayscale bypass.",
+    "bright_shoulder": true,
+    "native_scene_contrast_preserved": true
+  },
+  "bloom": {
+    "source": "source/softer-bloom.S",
+    "source_sha256": "b3bb735191a7ebddc991847c58848893ecd2298a38b19124487b5c24ac554326",
+    "prior_spec_sha256": "601ccc00ba48951883f6a81c37992175d3bb20938581c92cb858990bb09964a8",
+    "prior_cpu_report_sha256": "0ff7a84015adf3369521c00ae53d9221b3f5150a0018b7bd986045a8fc26b225",
+    "prior_cpu_checks_passed": true,
+    "console_validation": false,
+    "glare_scale_ceiling": 0.5625,
+    "no_character_fill": true
+  },
+  "resolution_1620": {
+    "source": "source/ui-1620p.S",
+    "source_sha256": "6f0ce543e7d09715c75667d2db1df0e44c7291c1188bf49f829a9df6a60e4a5b",
+    "prior_preparation_sha256": "0129d24a1fa80928cf3e800ad73e573a1d6df6b7a5baa7c35ba94517816cc862",
+    "prior_cpu_report_sha256": "feb76221007b1048a3a2d1cd14cc9f24d60afbeab90fa2a3be4c31a752fc9833",
+    "output": [
+      2880,
+      1620
+    ],
+    "main_scene": [
+      2880,
+      1152
+    ],
+    "existing_sizing_scheme": true,
+    "prior_cpu_checks_passed": true,
+    "console_validation": false
+  }
+}

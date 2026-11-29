@@ -1,56 +1,90 @@
 {
   "status": "passed",
-  "version": "version-2.0",
-  "publication_date": "2026-11-27",
-  "one_title_id_per_xml": true,
-  "complete_xml_identical_to_frozen_package": true,
-  "unchanged_options_from_regional_r01": 11,
-  "changed_options": [
-    "Audio FIX and improve",
-    "Blood Flicker Fix - Extended"
-  ],
-  "native_parser_cases": 2,
-  "local_document_links_checked": 2,
-  "archive_roundtrips_valid": true,
+  "version": "version-2.1",
+  "publication_date": "2026-11-29",
+  "options": 14,
   "checks": [
     {
-      "file": "CUSA00203.xml",
       "title_id": "CUSA00203",
-      "options": 13,
-      "legal_combinations": 2048,
-      "combination_checks_reused": true,
-      "sha256": "bad52866da0971e0752e815de0eec5952d8a90af0db9105235544de1274ea4f0",
-      "native_parser": "PASS CUSA00203.xml: 13 options, launch requirements, unique/default-off IDs, version filter, self merge"
+      "game_version": "01.06",
+      "options": 14,
+      "xml_sha256": "8971f6578c900a3319818ac9a1c8278d4e9fe87b430ab79a0fa0bfef8206d46d",
+      "payload_matches_current_collection": true,
+      "metadata_change": "Note only; names and IDs retained from current collection.",
+      "payload_changes_from_v20": [
+        {
+          "option": "1620p + UI Fix",
+          "change": "added"
+        },
+        {
+          "option": "Color & Lighting",
+          "previous_name": "Adaptive Colors - Mild",
+          "change": "payload_changed"
+        },
+        {
+          "option": "Audio FIX and improve",
+          "previous_name": "Audio FIX and improve",
+          "change": "payload_changed"
+        }
+      ],
+      "other_11_payloads_unchanged_from_v20": true,
+      "native_parser": "PASS CUSA00203: 14 options; short notes; IDs, update gating, all resolution/FPS choices and launch requirements verified",
+      "regional_write_windows_checked": true,
+      "overlaps_only_between_exclusive_modes": true,
+      "console_validation": false
     },
     {
-      "file": "CUSA01190.xml",
       "title_id": "CUSA01190",
-      "options": 13,
-      "legal_combinations": 2048,
-      "combination_checks_reused": true,
-      "sha256": "ed65061af9be308377d1f65e163a2f10fd5d3cab294edcc827abbc30260fcd0f",
-      "native_parser": "PASS CUSA01190.xml: 13 options, launch requirements, unique/default-off IDs, version filter, self merge"
+      "game_version": "01.06",
+      "options": 14,
+      "xml_sha256": "3e33865162694e5d8cea5f55c6828f4648a2cfa17949c4dee6df392b30bd3d76",
+      "payload_matches_current_collection": true,
+      "metadata_change": "Note only; names and IDs retained from current collection.",
+      "payload_changes_from_v20": [
+        {
+          "option": "1620p + UI Fix",
+          "change": "added"
+        },
+        {
+          "option": "Color & Lighting",
+          "previous_name": "Adaptive Colors - Mild",
+          "change": "payload_changed"
+        },
+        {
+          "option": "Audio FIX and improve",
+          "previous_name": "Audio FIX and improve",
+          "change": "payload_changed"
+        }
+      ],
+      "other_11_payloads_unchanged_from_v20": true,
+      "native_parser": "PASS CUSA01190: 14 options; short notes; IDs, update gating, all resolution/FPS choices and launch requirements verified",
+      "regional_write_windows_checked": true,
+      "overlaps_only_between_exclusive_modes": true,
+      "console_validation": false
     }
   ],
   "release_files": {
     "CUSA00203.xml": {
-      "bytes": 67935,
-      "sha256": "bad52866da0971e0752e815de0eec5952d8a90af0db9105235544de1274ea4f0"
+      "bytes": 74790,
+      "sha256": "8971f6578c900a3319818ac9a1c8278d4e9fe87b430ab79a0fa0bfef8206d46d"
     },
-    "tew-cusa00203-version-2.0.zip": {
-      "bytes": 27631,
-      "sha256": "630ecee6bd70edc714f1e6dec521609f7ffdf850c866b1a5c2cb9717c5cdfdd0"
+    "tew-cusa00203-version-2.1.zip": {
+      "bytes": 27781,
+      "sha256": "7496d6830dcb376227edbf2c56b162f514d0175b24353cc34ca52cc3e27cb5b5"
     },
     "CUSA01190.xml": {
-      "bytes": 67935,
-      "sha256": "ed65061af9be308377d1f65e163a2f10fd5d3cab294edcc827abbc30260fcd0f"
+      "bytes": 74790,
+      "sha256": "3e33865162694e5d8cea5f55c6828f4648a2cfa17949c4dee6df392b30bd3d76"
     },
-    "tew-cusa01190-version-2.0.zip": {
-      "bytes": 27633,
-      "sha256": "def9b53daa57ce588103fc210e868d3907740f99fc9dc210bb7462efbde75de0"
+    "tew-cusa01190-version-2.1.zip": {
+      "bytes": 27782,
+      "sha256": "1ee72f3ce9dcb224bec8c13638a37504a9419f623eb4604378d8e3c412fe60a7"
     }
   },
-  "fallback_variants_distributed": false,
-  "zip_contents": "Regional XML, concise bilingual README, LICENSE, NOTICE, SHA256SUMS",
-  "real_console_or_gpu_test_performed": false
+  "archive_roundtrips_valid": true,
+  "one_title_id_per_xml": true,
+  "notes_simplified": true,
+  "payload_unchanged_from_current_local_collection": true,
+  "new_console_or_gpu_test_performed": false,
+  "performance_experiments_included": false
 }

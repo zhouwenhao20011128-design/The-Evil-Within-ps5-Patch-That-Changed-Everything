@@ -3,7 +3,7 @@
   <TitleID>
     <ID>CUSA00203</ID>
   </TitleID>
-  <Metadata Title="The Evil Within" Name="1440p + UI Fix" NeoRequires="pro" Note="2560x1440 rendering. Includes the complete weapon wheel, HUD and crossbow UI fixes. Choose one resolution. Requires PS4 Pro mode. Fully restart after changes." Author="gasb07; TEW local research" PatchVer="1.0" AppVer="01.06" AppElf="eboot.bin">
+  <Metadata Title="The Evil Within" Name="1440p + UI Fix" NeoRequires="pro" Note="2560x1440 output with UI fixes. Pro required." Author="gasb07; TEW local research" PatchVer="1.0" AppVer="01.06" AppElf="eboot.bin">
     <PatchList>
       <Line Type="bytes" Address="0xfd0dca" Value="81c900000000" />
       <Line Type="bytes" Address="0x5fb9b8" Value="be00000000" />
@@ -50,7 +50,55 @@
       <Line Type="bytes" Address="0x1e5fa80" Value="41504d89f0eb0641504c8b45884151574883ec204c8d0d55da54004d39080f85a3000000664183b8940000001d0f8294000000664183b8940000003d0f8785000000813f000048457513817f040000e1447574f30f10057d000000eb3c813f000020457513817f040000b4447559f30f100566000000eb21813f000070457408813fffff6f45753f817f04000007457536f30f1005470000000fc6c0000f100f0f59c80f110c24f30f7e4f100f59c8660fd64c2410f30f104f18f30f59c8f30f114c24184889e7e8847662fe4883c4205f41594158c366909a99193f0000403f0000003f" />
     </PatchList>
   </Metadata>
-  <Metadata Title="The Evil Within" Name="1800p + UI Fix" NeoRequires="pro" Note="3200x1800 rendering. Includes the complete weapon wheel, HUD and crossbow UI fixes. Choose one resolution. Requires PS4 Pro mode. Fully restart after changes." Author="gasb07; TEW local research" PatchVer="1.0" AppVer="01.06" AppElf="eboot.bin">
+  <Metadata Title="The Evil Within" Name="1620p + UI Fix" NeoRequires="pro" Note="2880x1620 output with UI fixes. Pro required. Experimental." Author="gasb07; TEW local research" PatchVer="1.0" AppVer="01.06" AppElf="eboot.bin">
+    <PatchList>
+      <Line Type="bytes" Address="0xfd0dca" Value="81c900000000" />
+      <Line Type="bytes" Address="0x5fb9b8" Value="be00000000" />
+      <Line Type="bytes" Address="0xfccb8b" Value="41804d0300" />
+      <Line Type="bytes" Address="0x5a8606" Value="be00000000" />
+      <Line Type="bytes" Address="0x5a8659" Value="be00000000" />
+      <Line Type="bytes" Address="0x5fbb90" Value="be00000000" />
+      <Line Type="bytes" Address="0x59b77c" Value="e87f428c01" />
+      <Line Type="bytes" Address="0x638de3" Value="e83f6c8201" />
+      <Line Type="bytes" Address="0xfd234f" Value="83e100" />
+      <Line Type="bytes" Address="0xfcba82" Value="81ce00000000" />
+      <Line Type="bytes" Address="0xfcf4e3" Value="31c990909090" />
+      <Line Type="bytes" Address="0x6378b0" Value="b8400b0000" />
+      <Line Type="bytes" Address="0x6378c0" Value="b854060000" />
+      <Line Type="bytes" Address="0x6378a0" Value="b880040000" />
+      <Line Type="bytes" Address="0x1995980" Value="000034450080ca44" />
+      <Line Type="bytes" Address="0x6385ee" Value="c785f0bdffff400b0000" />
+      <Line Type="bytes" Address="0x6385f8" Value="c785f4bdffff80040000" />
+      <Line Type="bytes" Address="0x6386f9" Value="48b8400b000080040000" />
+      <Line Type="bytes" Address="0x638c8b" Value="48b8400b000080040000" />
+      <Line Type="bytes" Address="0x638d12" Value="48b8400b000080040000" />
+      <Line Type="bytes" Address="0x6548da" Value="41c70424400b0000" />
+      <Line Type="bytes" Address="0x6548e2" Value="41c70754060000" />
+      <Line Type="bytes" Address="0x6548e9" Value="48b8400b000080040000" />
+      <Line Type="bytes" Address="0x654901" Value="be400b0000" />
+      <Line Type="bytes" Address="0x654906" Value="ba54060000" />
+      <Line Type="bytes" Address="0x62b3be" Value="c745a054060000" />
+      <Line Type="bytes" Address="0x62b3c9" Value="ba400b0000" />
+      <Line Type="bytes" Address="0x62b3ce" Value="b954060000" />
+      <Line Type="bytes" Address="0x62b3dc" Value="ba400b0000" />
+      <Line Type="bytes" Address="0x62b3e1" Value="b954060000" />
+      <Line Type="bytes" Address="0x62b463" Value="ba400b0000" />
+      <Line Type="bytes" Address="0x62b474" Value="ba400b0000" />
+      <Line Type="bytes" Address="0x1993280" Value="0080ca44" />
+      <Line Type="bytes" Address="0x597064" Value="ba000060c5" />
+      <Line Type="bytes" Address="0x59708a" Value="be000060c5" />
+      <Line Type="bytes" Address="0x5970e0" Value="c74318000060c5" />
+      <Line Type="bytes" Address="0x597146" Value="ba000060c5" />
+      <Line Type="bytes" Address="0x5978af" Value="b8000060c5" />
+      <Line Type="bytes" Address="0x7ca982" Value="48c783900000000000905a" />
+      <Line Type="bytes" Address="0x1e5fa00" Value="81ff00c41c01721a81ff000077017312bf0000770181fe000001007305be00000100e9397e73fe814f1000000080488b47c04885c0740a818808010000000000018b470425ff070000ffc069c080060000c1e803ffc8894708e902df5cfe" />
+      <Line Type="bytes" Address="0xbc458a" Value="e8f1b42901" />
+      <Line Type="bytes" Address="0xbc492f" Value="e84cb12901" />
+      <Line Type="bytes" Address="0xbc4f61" Value="e821ab2901" />
+      <Line Type="bytes" Address="0x1e5fa80" Value="41504d89f0eb0641504c8b45884151574883ec204c8d0d55da54004d39087566664183b8940000001d725b664183b8940000003d7750813f000034457548817f040080ca447409817f04ff7fca447536f30f1005400000000fc6c0000f100f0f59c80f110c24f30f7e4f100f59c8660fd64c2410f30f104f18f30f59c8f30f114c24184889e7e8c57662fe4883c4205f41594158c30f1f00abaa2a3f" />
+    </PatchList>
+  </Metadata>
+  <Metadata Title="The Evil Within" Name="1800p + UI Fix" NeoRequires="pro" Note="3200x1800 output with UI fixes. Pro required." Author="gasb07; TEW local research" PatchVer="1.0" AppVer="01.06" AppElf="eboot.bin">
     <PatchList>
       <Line Type="bytes" Address="0xfd0dca" Value="81c900000000" />
       <Line Type="bytes" Address="0x5fb9b8" Value="be00000000" />
@@ -98,7 +146,7 @@
       <Line Type="bytes" Address="0x1e5fa80" Value="41504d89f0eb0641504c8b45884151574883ec204c8d0d55da54004d39080f85a3000000664183b8940000001d0f8294000000664183b8940000003d0f8785000000813f000048457513817f040000e1447574f30f10057d000000eb3c813f000020457513817f040000b4447559f30f100566000000eb21813f000070457408813fffff6f45753f817f04000007457536f30f1005470000000fc6c0000f100f0f59c80f110c24f30f7e4f100f59c8660fd64c2410f30f104f18f30f59c8f30f114c24184889e7e8847662fe4883c4205f41594158c366909a99193f0000403f0000003f" />
     </PatchList>
   </Metadata>
-  <Metadata Title="The Evil Within" Name="4K + UI Fix" NeoRequires="pro,8gib" Note="3840x2160 rendering. Includes the complete weapon wheel, HUD and crossbow UI fixes. Choose one resolution. Requires PS4 Pro mode and 8 GiB mode. Fully restart after changes." Author="gasb07; TEW local research" PatchVer="1.0" AppVer="01.06" AppElf="eboot.bin">
+  <Metadata Title="The Evil Within" Name="4K + UI Fix" NeoRequires="pro,8gib" Note="3840x2160 output with UI fixes. Pro + 8 GiB required." Author="gasb07; TEW local research" PatchVer="1.0" AppVer="01.06" AppElf="eboot.bin">
     <PatchList>
       <Line Type="bytes" Address="0xfd0dca" Value="81c900000000" />
       <Line Type="bytes" Address="0x5fb9b8" Value="be00000000" />
@@ -145,35 +193,35 @@
       <Line Type="bytes" Address="0x1e5fa80" Value="41504d89f0eb0641504c8b45884151574883ec204c8d0d55da54004d39080f85a3000000664183b8940000001d0f8294000000664183b8940000003d0f8785000000813f000048457513817f040000e1447574f30f10057d000000eb3c813f000020457513817f040000b4447559f30f100566000000eb21813f000070457408813fffff6f45753f817f04000007457536f30f1005470000000fc6c0000f100f0f59c80f110c24f30f7e4f100f59c8660fd64c2410f30f104f18f30f59c8f30f114c24184889e7e8847662fe4883c4205f41594158c366909a99193f0000403f0000003f" />
     </PatchList>
   </Metadata>
-  <Metadata Title="The Evil Within" Name="40 FPS (60/120 FPS Off)" NeoRequires="120hz" Note="40 FPS target at 120 Hz output. Retains the original mode accepted by the user. Requests 120 Hz at launch; requires a compatible display. Choose this OR 60 FPS Unlock OR 120 FPS Unlock. Works with one resolution option. Fully restart after changes." Author="TEW local research; based on illusion FPS patch" PatchVer="0.1" AppVer="01.06" AppElf="eboot.bin">
+  <Metadata Title="The Evil Within" Name="40 FPS (60/120 FPS Off)" NeoRequires="120hz" Note="40 FPS target. 120 Hz display required." Author="TEW local research; based on illusion FPS patch" PatchVer="0.1" AppVer="01.06" AppElf="eboot.bin">
     <PatchList>
       <Line Type="byte" Address="0x00637ce3" Value="0x02" />
     </PatchList>
   </Metadata>
-  <Metadata Title="The Evil Within" Name="60 FPS Unlock" Note="Remove the 30 FPS cap for gameplay up to 60 FPS. Actual frame rate depends on the scene and resolution. Choose one frame-rate option. Fully restart after changes." Author="illusion" PatchVer="1.0" AppVer="01.06" AppElf="eboot.bin">
+  <Metadata Title="The Evil Within" Name="60 FPS Unlock" Note="Unlock up to 60 FPS. Actual FPS varies by scene." Author="illusion" PatchVer="1.0" AppVer="01.06" AppElf="eboot.bin">
     <PatchList>
       <Line Type="byte" Address="0x00637ce3" Value="0x00" />
     </PatchList>
   </Metadata>
-  <Metadata Title="The Evil Within" Name="120 FPS Unlock" NeoRequires="120hz" Note="Unlock gameplay above 60 FPS, up to 120 FPS. Requests 120 Hz output and requires a compatible display. Actual frame rate depends on the scene and resolution. Choose one frame-rate option. Fully restart after changes." Author="illusion" PatchVer="1.0" AppVer="01.06" AppElf="eboot.bin">
+  <Metadata Title="The Evil Within" Name="120 FPS Unlock" NeoRequires="120hz" Note="Unlock up to 120 FPS. Needs 120 Hz. Actual FPS varies." Author="illusion" PatchVer="1.0" AppVer="01.06" AppElf="eboot.bin">
     <PatchList>
       <Line Type="byte" Address="0x00637ce3" Value="0x00" />
     </PatchList>
   </Metadata>
-  <Metadata Title="The Evil Within" Name="Motion Blur Off" Note="Disable camera and object motion blur together. Fully restart after changes." Author="TEW local research" PatchVer="0.1" AppVer="01.06" AppElf="eboot.bin">
+  <Metadata Title="The Evil Within" Name="Motion Blur Off" Note="Disable camera and object motion blur." Author="TEW local research" PatchVer="0.1" AppVer="01.06" AppElf="eboot.bin">
     <PatchList>
       <Line Type="bytes" Address="0x6039c2" Value="30c990" />
       <Line Type="bytes" Address="0x60399b" Value="30c090" />
     </PatchList>
   </Metadata>
-  <Metadata Title="The Evil Within" Name="Distance Blur Off" Note="Remove the depth-of-field and bokeh blur responsible for the reported distant softness. Keeps the accepted clarity patch unchanged. Fully restart after changes." Author="TEW local research" PatchVer="0.1" AppVer="01.06" AppElf="eboot.bin">
+  <Metadata Title="The Evil Within" Name="Distance Blur Off" Note="Remove distant depth-of-field blur." Author="TEW local research" PatchVer="0.1" AppVer="01.06" AppElf="eboot.bin">
     <PatchList>
       <Line Type="bytes" Address="0x6213c6" Value="41b60090" />
       <Line Type="bytes" Address="0x611b98" Value="c5f857c090" />
       <Line Type="bytes" Address="0x619057" Value="c5f057c99090909090" />
     </PatchList>
   </Metadata>
-  <Metadata Title="The Evil Within" Name="SMAA Anti-Aliasing" Note="Use SMAA with automatic FXAA fallback in the tested Chapter 5 puzzle-room area. Includes the accepted room fix; no second AA option needed. Returns to SMAA outside that area. Fully restart after changes." Author="TEW local research" PatchVer="0.1" AppVer="01.06" AppElf="eboot.bin">
+  <Metadata Title="The Evil Within" Name="SMAA Anti-Aliasing" Note="Smoother edges; auto FXAA in the Chapter 5 puzzle area." Author="TEW local research" PatchVer="0.1" AppVer="01.06" AppElf="eboot.bin">
     <PatchList>
       <Line Type="bytes" Address="0x603799" Value="b30090" />
       <Line Type="bytes" Address="0x6037c9" Value="b30090" />
@@ -182,22 +230,41 @@
       <Line Type="bytes" Address="0x1e5fed0" Value="9c504883ec18f30f7f04240fae5c24100fb6c985c97468498b8610bb01064885c0745cf20f1080c8020000660f2e0561000000724a660f2e055f0000007740f20f1080d0020000660f2e0555000000722e660f2e05530000007724f20f1080d8020000660f2e05490000007212660f2e0547000000770831c981e7ffdfffff0fae542410f30f6f0424488d642418589dc1e110c3000000000038e8c0000000008018e7c00000000000bceb400000000000e8ec4000000000000079c00000000000807640" />
     </PatchList>
   </Metadata>
-  <Metadata Title="The Evil Within" Name="Blood Flicker Fix - Extended" Note="Candidate extension of accepted M fix: add exact wrapped/prepass and base-resource fingerprints. Original final color and alpha unchanged. Recorded streak shader identity and new console effect remain unconfirmed. Fully restart. Do not stack older blood options." Author="TEW local research" PatchVer="0.1" AppVer="01.06" AppElf="eboot.bin">
+  <Metadata Title="The Evil Within" Name="Blood Flicker Fix - Extended" Note="Reduce blood flicker, with extra blood-streak coverage." Author="TEW local research" PatchVer="0.1" AppVer="01.06" AppElf="eboot.bin">
     <PatchList>
       <Line Type="bytes" Address="0x1e5fc00" Value="4c89f6ffd09c505152565741504151415241534d85f6745c3b0375584c8d1d64000000bf06000000413b03753f4d89f089c149b9b30100000001000049ba25232284e49cf2cb410fb6104931d24d0fafd149ffc0ffc975ee4d3b5308750e418b530441c704161414948aeb084983c310ffcf75b4415b415a415941585f5e5a59589de9184173fea0080000e0000000ce24e2e44d5ccf41a0080000e0000000866b07b47bdc2d0554070000dc0000006d9d001efcfdcd3854070000dc000000f0f39ac87b844940a8080000e8000000325f9ea28bdbc789a8080000e8000000101d278b2e4326a900000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000" />
       <Line Type="bytes" Address="0x593d9a" Value="e961be8c01" />
     </PatchList>
   </Metadata>
-  <Metadata Title="The Evil Within" Name="Adaptive Colors - Mild" Note="Milder all-hue adaptive colors. Extra chroma coefficient reduced from 205/256 to 179/256; colored-shadow lift unchanged. Replaces Adaptive Colors (Test). Fully restart after changing. No native HDR or PC color-match claim." Author="TEW local research" PatchVer="0.1" AppVer="01.06" AppElf="eboot.bin">
+  <Metadata Title="The Evil Within" Name="Color &amp; Lighting" Note="Richer colors and softer glare; keeps native scene contrast." Author="TEW local research" PatchVer="1.6" AppVer="01.06" AppElf="eboot.bin">
     <PatchList>
       <Line Type="bytes" Address="0x57d3a4" Value="e8bb278e019090" />
-      <Line Type="bytes" Address="0x1e5fb64" Value="83f80475584183fe0475524183fc01754c4881fb80010000754350515256574150415141524153415453e985010000488d3d6ea672078b0d60a672074c3b170f84100200004883c708ffc975ef5b415c415b415a415941585f5e5a59584883c33041ffccc3" />
-      <Line Type="bytes" Address="0x1e5fd18" Value="4c89ee31db41b80001000041b91000000049ba25232284e49cf2cb49bbb30100000001000048391e0f856bfeffff443946080f8561feffff44394e0c0f8557feffff4489c1410fafc9c1e102394e100f8544feffff394e200f853bfeffff394e240f8232feffff488b7e184885ff0f8425feffff0fb6074931c24d0fafd348ffc7ffc975ef4883c63041d1e84183f901760341d1e9ffc383fb097589e9dafdffff4c89ee488b7e18448b661041c1ec02440fb6074589c10fb647014139c0440f42c04139c1440f47c80fb647024139c0440f42c04139c1440f47c84539c80f84c40100004169c1b300000031d241f7f0448d90000100004489c14429c9b8ff0000004429c00fafc00fafc16bc05a31d2b90001fe00f7f1458d0c004589c341c1e308bb02000000e9530100004883c630498d85b00100004839c60f8264ffffffe954fdffff" />
-      <Line Type="bytes" Address="0x1e5ff97" Value="0fb6041f4429c0410fafc24401d8410fafc14489d9d1e901c831d241f7f388041fffcb0f89d7ffffff4883c70441ffcc0f85fbfdffffe972feffff" />
+      <Line Type="bytes" Address="0x1e5fb64" Value="83f80475584183fe0475524183fc01754c4881fb80010000754350515256574150415141524153415453e985010000488d3d6ea672078b0d60a672074c3b170f84100200004883c708ffc975ef5b415c415b415a415941585f5e5a59584883c33041ffccc34181f9c00000000f86ef0300004489c82dc00000000fafc0c1e8084589ca4129c24489c9d1e9bb02000000e9de030000" />
+      <Line Type="bytes" Address="0x1e5fd18" Value="4c89ee31db41b80001000041b91000000049ba25232284e49cf2cb49bbb30100000001000048391e0f856bfeffff443946080f8561feffff44394e0c0f8557feffff4489c1410fafc9c1e102394e100f8544feffff394e200f853bfeffff394e240f8232feffff488b7e184885ff0f8425feffff0fb6074931c24d0fafd348ffc7ffc975ef4883c63041d1e84183f901760341d1e9ffc383fb097589e9dafdffff4c89ee488b7e18448b661041c1ec02440fb6074589c10fb647014139c0440f42c04139c1440f47c80fb647024139c0440f42c04139c1440f47c84539c80f84cdfdffff4169c1cd00000031d241f7f0448d90000100004489c14429c9b8ff0000004429c00fafc00fafc16bc05a31d2b90001fe00f7f1458d0c004589c341c1e308bb02000000e9530100004883c630498d85b00100004839c60f8264ffffffe954fdffff" />
+      <Line Type="bytes" Address="0x1e5ff97" Value="0fb6041f4429c0410fafc24401d8410fafc14489d9d1e901c831d241f7f388041fffcb0f89d7ffffffe904fcffff4883c70441ffcc0f85f6fdffffe96dfeffff0fb6041f410fafc201c831d241f7f188041fffcb0f89e6ffffffe9cfffffff" />
       <Line Type="bytes" Address="0x958a200" Value="27000000000000004b8488163dba01008d4a7b9335a99b0c09461c88ccb433111595dd7d26ee4614ffd1dec796730918e891630739a65219a616b7938e1c6b20ffa65df054241023342c23941c082f2587f1cb133f2591282fff1d0c4d0c4a354cec7e027506273a7e323d15f0f3543c44ec0f278eb9d43c6130bf161b370c4b9ec1ce6bce80544f0a1e6482425f2253dd5e9e5890da4a54554f402fe663465f3d6f42a30dc3c362d2074c5aa5572371b4fb80710a0d567c380f9f17175ff37c1012ad387f03b587c4e42d95a143e089a4710dc60f6b389193fa1fa0f05b37a86589a3889a5e6daaf13880373b8ca2adcd7bfca7a4e9c9c0681bfa24f02b47d0a95fc2747ddd54ddf68ce810bd3d18deb43d6d21bd0b93e1fe9751d900c6afe35f30e3114b72c8f3f143093e1f17f6f39706d147a1b036f951f9b1b775e29df9" />
+      <Line Type="bytes" Address="0x65bce3" Value="5051520fb74b02e992b5ffff" />
+      <Line Type="bytes" Address="0x657281" Value="81f9fe1f0000e997cbffff" />
+      <Line Type="bytes" Address="0x653e23" Value="0f87ad7ffeffe944d4ffff" />
+      <Line Type="bytes" Address="0x651272" Value="488b05b7b5e501e904fbffff" />
+      <Line Type="bytes" Address="0x650d82" Value="4885c00f844bb0feffe9f3feffff" />
+      <Line Type="bytes" Address="0x650c83" Value="488b90c0170000e9a381ffff" />
+      <Line Type="bytes" Address="0x648e32" Value="4885d20f849b2fffffe933c6ffff" />
+      <Line Type="bytes" Address="0x645473" Value="3b4a70e988efffff" />
+      <Line Type="bytes" Address="0x644403" Value="0f85cd79ffffe986f4ffff" />
+      <Line Type="bytes" Address="0x643894" Value="48c1e104e925edffff" />
+      <Line Type="bytes" Address="0x6425c2" Value="418b440f60e976f2ffff" />
+      <Line Type="bytes" Address="0x641842" Value="3d0000807fe986ffffff" />
+      <Line Type="bytes" Address="0x6417d2" Value="0f83fea5ffffe9a4d5ffff" />
+      <Line Type="bytes" Address="0x63ed81" Value="3d0000103fe9c9beffff" />
+      <Line Type="bytes" Address="0x63ac54" Value="0f867c110000e9b2f8ffff" />
+      <Line Type="bytes" Address="0x63a511" Value="41c7440f600000103fe9b7180000" />
+      <Line Type="bytes" Address="0x63bdd6" Value="5a5958e936edffff" />
+      <Line Type="bytes" Address="0x63ab14" Value="483dfe1f0000c3" />
+      <Line Type="bytes" Address="0x6d6d3b" Value="e8a34ff8ff90" />
     </PatchList>
   </Metadata>
-  <Metadata Title="The Evil Within" Name="Audio FIX and improve" Note="Fully restart. Integrated audio startup improvement: general non-looping first-block readiness, short-SFX startup protection, menu/UI prefetch, and first-block PLAY pairing. Raises ranked sound selection to the native 47 maximum while preserving the 96-cost budget. Two requested 1ms sleeps per cached audio tick across voices. Retains Test 2 behavior with broader coverage; does not guarantee every audio issue is fixed." Author="TEW local research" PatchVer="0.1" AppVer="01.06" AppElf="eboot.bin">
+  <Metadata Title="The Evil Within" Name="Audio FIX and improve" Note="Improve SFX and cutscene startup. 47-sound selection limit." Author="TEW local research" PatchVer="0.2" AppVer="01.06" AppElf="eboot.bin">
     <PatchList>
       <Line Type="bytes" Address="0x70b952" Value="53e8581c23015051e974000000" />
       <Line Type="bytes" Address="0x70b9d3" Value="4c8b5c2418e964010000" />
@@ -326,7 +393,7 @@
       <Line Type="bytes" Address="0x6e4af4" Value="0f8709ea0400e953fcffff" />
       <Line Type="bytes" Address="0x6e4752" Value="488b70084885f6e9b6e00400" />
       <Line Type="bytes" Address="0x732814" Value="0f84e90c000050e974030000" />
-      <Line Type="bytes" Address="0x732b94" Value="e8ada2f3ff5fe944010000" />
+      <Line Type="bytes" Address="0x732b94" Value="e8ec9409005fe944010000" />
       <Line Type="bytes" Address="0x732ce3" Value="83f902e99a000000" />
       <Line Type="bytes" Address="0x732d85" Value="0f8578070000e9c1210700" />
       <Line Type="bytes" Address="0x733503" Value="c3" />
@@ -646,46 +713,91 @@
       <Line Type="bytes" Address="0x6718d3" Value="31d24531c0e948feffff" />
       <Line Type="bytes" Address="0x671725" Value="e8167c0900e9d3ffffff" />
       <Line Type="bytes" Address="0x671702" Value="e89d1a00004883c408c3" />
-      <Line Type="bytes" Address="0x6716a2" Value="e8ba4e0a0085c9e9a4ffffff" />
-      <Line Type="bytes" Address="0x671652" Value="0f85d3b8ffffe9a5ffffff" />
-      <Line Type="bytes" Address="0x671602" Value="41803b73e9a7ffffff" />
-      <Line Type="bytes" Address="0x6715b2" Value="0f8573b9ffffe9c44e1300" />
-      <Line Type="bytes" Address="0x7a6481" Value="41807b016fe9d6000000" />
-      <Line Type="bytes" Address="0x7a6561" Value="0f85c469ecffe9350f0000" />
-      <Line Type="bytes" Address="0x7a74a1" Value="41807b0275e947030000" />
-      <Line Type="bytes" Address="0x7a77f2" Value="0f853357ecffe945000000" />
-      <Line Type="bytes" Address="0x7a7842" Value="41807b036ee9f8000000" />
-      <Line Type="bytes" Address="0x7a7944" Value="0f85e155ecffe9f3000000" />
-      <Line Type="bytes" Address="0x7a7a42" Value="41807b0464e905010000" />
-      <Line Type="bytes" Address="0x7a7b51" Value="0f85d453ecffe936010000" />
-      <Line Type="bytes" Address="0x7a7c92" Value="41807b052fe997020000" />
-      <Line Type="bytes" Address="0x7a7f33" Value="0f85f24fecffe903120000" />
-      <Line Type="bytes" Address="0x7a9141" Value="41807b0600e9ba000000" />
-      <Line Type="bytes" Address="0x7a9205" Value="0f84203decffe9163decff" />
-      <Line Type="bytes" Address="0x66cf26" Value="b902000000c3" />
-      <Line Type="bytes" Address="0x66ce46" Value="e816970a00e9b1ffffff" />
-      <Line Type="bytes" Address="0x66ce01" Value="85c90f8572491400e945db1300" />
-      <Line Type="bytes" Address="0x7aa953" Value="41803b73e985010000" />
-      <Line Type="bytes" Address="0x7aaae1" Value="0f85946c0000e945040000" />
-      <Line Type="bytes" Address="0x7aaf31" Value="41807b016fe9d70decff" />
-      <Line Type="bytes" Address="0x66bd12" Value="0f85635a1400e925f41300" />
-      <Line Type="bytes" Address="0x7ab142" Value="41807b0275e995030000" />
-      <Line Type="bytes" Address="0x7ab4e1" Value="0f8594620000e948090000" />
-      <Line Type="bytes" Address="0x7abe34" Value="41807b036ee944010000" />
-      <Line Type="bytes" Address="0x7abf82" Value="0f85f3570000e9e90b0000" />
-      <Line Type="bytes" Address="0x7acb76" Value="41807b0464e992180000" />
-      <Line Type="bytes" Address="0x7ae412" Value="0f8563330000e9c40d0000" />
-      <Line Type="bytes" Address="0x7af1e1" Value="41807b052fe97a000000" />
-      <Line Type="bytes" Address="0x7af265" Value="0f8510250000e905000000" />
-      <Line Type="bytes" Address="0x7af275" Value="41807b0675e946000000" />
-      <Line Type="bytes" Address="0x7af2c5" Value="0f85b0240000e923000000" />
-      <Line Type="bytes" Address="0x7af2f3" Value="41807b0769e9d4030000" />
-      <Line Type="bytes" Address="0x7af6d1" Value="0f85a4200000e9e90f0000" />
-      <Line Type="bytes" Address="0x7b06c5" Value="41807b082fe9060c0000" />
-      <Line Type="bytes" Address="0x7b12d5" Value="0f85a0040000e9c1030000" />
-      <Line Type="bytes" Address="0x7b16a1" Value="41807b0900e998010000" />
-      <Line Type="bytes" Address="0x7b1843" Value="0f8432ffffffe928ffffff" />
-      <Line Type="bytes" Address="0x7b1776" Value="b902000000c3" />
+      <Line Type="bytes" Address="0x6716a2" Value="e8ba4e0a0083f901e9a3ffffff" />
+      <Line Type="bytes" Address="0x671652" Value="0f8482a9150051e9a4ffffff" />
+      <Line Type="bytes" Address="0x671602" Value="4c89df803f73e9a5ffffff" />
+      <Line Type="bytes" Address="0x6715b2" Value="0f85fae81400e9c44e1300" />
+      <Line Type="bytes" Address="0x7a6481" Value="807f016f0f85279a0100e9d1000000" />
+      <Line Type="bytes" Address="0x7a6561" Value="807f02750f8547990100e9310f0000" />
+      <Line Type="bytes" Address="0x7a74a1" Value="807f036e0f85078a0100e942030000" />
+      <Line Type="bytes" Address="0x7a77f2" Value="807f0464e947000000" />
+      <Line Type="bytes" Address="0x7a7842" Value="0f856a860100e9f7000000" />
+      <Line Type="bytes" Address="0x7a7944" Value="807f052fe9f5000000" />
+      <Line Type="bytes" Address="0x7a7a42" Value="0f856a840100e904010000" />
+      <Line Type="bytes" Address="0x7a7b51" Value="807f06760f8557830100e932010000" />
+      <Line Type="bytes" Address="0x7a7c92" Value="807f076fe998020000" />
+      <Line Type="bytes" Address="0x7a7f33" Value="0f85797f0100e903120000" />
+      <Line Type="bytes" Address="0x7a9141" Value="807f08690f85676d0100e9b5000000" />
+      <Line Type="bytes" Address="0x7a9205" Value="807f0963e9f33becff" />
+      <Line Type="bytes" Address="0x66ce01" Value="0f85ab301500807f0a65e943db1300" />
+      <Line Type="bytes" Address="0x7aa953" Value="0f8559550100e9c825ecff" />
+      <Line Type="bytes" Address="0x66cf26" Value="807f0b5fe9b2db1300" />
+      <Line Type="bytes" Address="0x7aaae1" Value="0f85cb530100807f0c74e941040000" />
+      <Line Type="bytes" Address="0x7aaf31" Value="0f857b4f0100807f0d61e9d20decff" />
+      <Line Type="bytes" Address="0x66bd12" Value="0f859a411500e929110000" />
+      <Line Type="bytes" Address="0x66ce46" Value="807f0e6ce9f3e21300" />
+      <Line Type="bytes" Address="0x7ab142" Value="0f856a4d0100e994030000" />
+      <Line Type="bytes" Address="0x7ab4e1" Value="807f0f6b0f85c7490100e944090000" />
+      <Line Type="bytes" Address="0x7abe34" Value="807f102fe945010000" />
+      <Line Type="bytes" Address="0x7abf82" Value="0f852a3f0100e9e90b0000" />
+      <Line Type="bytes" Address="0x7acb76" Value="4883c711e993180000" />
+      <Line Type="bytes" Address="0x7ae412" Value="4531c08a1784d2e9c30d0000" />
+      <Line Type="bytes" Address="0x7af1e1" Value="0f84cb0c010080fa2fe976000000" />
+      <Line Type="bytes" Address="0x7af265" Value="0f845a140000e905000000" />
+      <Line Type="bytes" Address="0x7af275" Value="41ffc0e948000000" />
+      <Line Type="bytes" Address="0x7af2c5" Value="4183f820e925000000" />
+      <Line Type="bytes" Address="0x7af2f3" Value="0f87b90b0100e9d3030000" />
+      <Line Type="bytes" Address="0x7af6d1" Value="48ffc7e93cedffff" />
+      <Line Type="bytes" Address="0x7b06c5" Value="4585c0e9080c0000" />
+      <Line Type="bytes" Address="0x7b12d5" Value="0f84d7eb0000e9c1030000" />
+      <Line Type="bytes" Address="0x7b16a1" Value="803f2f0f8508e80000e9c7000000" />
+      <Line Type="bytes" Address="0x7b1776" Value="807f0163e9c4000000" />
+      <Line Type="bytes" Address="0x7b1843" Value="0f8569e60000e9671aebff" />
+      <Line Type="bytes" Address="0x6632b5" Value="807f0275e913b81500" />
+      <Line Type="bytes" Address="0x7bead1" Value="0f85db130000807f0374e9e1010000" />
+      <Line Type="bytes" Address="0x7becc1" Value="0f85eb110000807f042fe9d2020000" />
+      <Line Type="bytes" Address="0x7befa2" Value="0f850a0f0000e9e4000000" />
+      <Line Type="bytes" Address="0x7bf091" Value="807f05000f84170e0000e9f50c0000" />
+      <Line Type="bytes" Address="0x7bfd95" Value="59b901000000e93ac20000" />
+      <Line Type="bytes" Address="0x7bfeb2" Value="5985c90f851fc10000e932010000" />
+      <Line Type="bytes" Address="0x7bfff2" Value="41803b73e966290000" />
+      <Line Type="bytes" Address="0x7c2961" Value="0f8573960000e916060000" />
+      <Line Type="bytes" Address="0x7c2f82" Value="41807b016fe978000000" />
+      <Line Type="bytes" Address="0x7c3004" Value="0f85d08f0000e965050000" />
+      <Line Type="bytes" Address="0x7c3574" Value="41807b0275e9a7790000" />
+      <Line Type="bytes" Address="0x7caf25" Value="0f85af100000e9a6b0ffff" />
+      <Line Type="bytes" Address="0x7c5fd6" Value="41807b036ee933550000" />
+      <Line Type="bytes" Address="0x7cb513" Value="0f85c10a0000e9f8acffff" />
+      <Line Type="bytes" Address="0x7c6216" Value="41807b0464e9b3530000" />
+      <Line Type="bytes" Address="0x7cb5d3" Value="0f85010a0000e998feffff" />
+      <Line Type="bytes" Address="0x7cb476" Value="41807b052fe943020000" />
+      <Line Type="bytes" Address="0x7cb6c3" Value="0f8511090000e9e4030000" />
+      <Line Type="bytes" Address="0x7cbab2" Value="41807b0600e968000000" />
+      <Line Type="bytes" Address="0x7cbb24" Value="0f84b0040000e9a6040000" />
+      <Line Type="bytes" Address="0x7cbfd5" Value="b902000000c3" />
+      <Line Type="bytes" Address="0x7cc085" Value="e8d7a4f4ffe9a4000000" />
+      <Line Type="bytes" Address="0x7cc133" Value="85c90f85f02fe7ffe944000000" />
+      <Line Type="bytes" Address="0x7cc184" Value="41803b73e926000000" />
+      <Line Type="bytes" Address="0x7cc1b3" Value="0f85722fe7ffe9c6000000" />
+      <Line Type="bytes" Address="0x7cc284" Value="41807b016fe965000000" />
+      <Line Type="bytes" Address="0x7cc2f3" Value="0f85322ee7ffe9e7000000" />
+      <Line Type="bytes" Address="0x7cc3e5" Value="41807b0275e906000000" />
+      <Line Type="bytes" Address="0x7cc3f5" Value="0f85302de7ffe9b4030000" />
+      <Line Type="bytes" Address="0x7cc7b4" Value="41807b036ee957110000" />
+      <Line Type="bytes" Address="0x7cd915" Value="0f851018e7ffe906afe7ff" />
+      <Line Type="bytes" Address="0x648826" Value="41807b0464e9916d1800" />
+      <Line Type="bytes" Address="0x7cf5c1" Value="0f8564fbe6ffe959240000" />
+      <Line Type="bytes" Address="0x7d1a25" Value="41807b052fe945030000" />
+      <Line Type="bytes" Address="0x7d1d74" Value="0f85b1d3e6ffe9a72de7ff" />
+      <Line Type="bytes" Address="0x644b26" Value="41807b0675e965d81800" />
+      <Line Type="bytes" Address="0x7d2395" Value="0f8590cde6ffe925000000" />
+      <Line Type="bytes" Address="0x7d23c5" Value="41807b0769e9a44d0000" />
+      <Line Type="bytes" Address="0x7d7173" Value="0f85b27fe6ffe928b5e6ff" />
+      <Line Type="bytes" Address="0x6426a6" Value="41807b082fe96592ffff" />
+      <Line Type="bytes" Address="0x63b915" Value="0f8510380000e926450000" />
+      <Line Type="bytes" Address="0x63fe46" Value="41807b0900e905adffff" />
+      <Line Type="bytes" Address="0x63ab55" Value="0f84d0450000e9c6450000" />
+      <Line Type="bytes" Address="0x63f126" Value="b902000000c3" />
       <Line Type="bytes" Address="0x6fc8f6" Value="e80bd20100" />
       <Line Type="bytes" Address="0x6fcb99" Value="e8b4ed0000" />
       <Line Type="bytes" Address="0x6fc53d" Value="e810f40000" />
@@ -704,7 +816,7 @@
       <Line Type="bytes" Address="0x958a400" Value="000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000736f756e642f766f6963655f74616c6b2f656e676c6973682f6375742f6375745f373030355f303f2e77617600736f756e642f766f6963655f74616c6b2f656e676c6973682f6375742f6375745f313030335f303f2e77617600736f756e642f706c617965722f666f6f74737465702f2a00000000000000000000000000000000000000000000736f756e642f706c617965722f636c6f74685f6d766d745f706c617965722f2a00000000000000000000000000736f756e642f706c617965722f6974656d2f2a0000000000000000000000000000000000000000000000000000736f756e642f75692f636f6d6d6f6e2f75695f6765745f2a00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000" />
     </PatchList>
   </Metadata>
-  <Metadata Title="The Evil Within" Name="Skip Intro Logo" Note="Skip only the startup Tango logo playback request; keep original initialization, resource reads, native skip flag and video-wait branches. User confirms the revised r02 option works on console. Replaces withdrawn Skip Intro Videos. Fully restart after changes." Author="TEW local research" PatchVer="1.0" AppVer="01.06" AppElf="eboot.bin">
+  <Metadata Title="The Evil Within" Name="Skip Intro Logo" Note="Skip the startup Tango logo." Author="TEW local research" PatchVer="1.0" AppVer="01.06" AppElf="eboot.bin">
     <PatchList>
       <Line Type="bytes" Address="0x4101d5" Value="909090" />
     </PatchList>

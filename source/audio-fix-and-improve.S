@@ -740,6 +740,77 @@ ready_prefetch:
 .global grace_scope
 grace_scope:
     call legacy_scope
+    cmp ecx,1
+    je .Lgeneral_return
+    push rcx
+    mov rdi,r11
+    cmp byte ptr [rdi+0],115
+    jne .Lcut_scope_miss
+    cmp byte ptr [rdi+1],111
+    jne .Lcut_scope_miss
+    cmp byte ptr [rdi+2],117
+    jne .Lcut_scope_miss
+    cmp byte ptr [rdi+3],110
+    jne .Lcut_scope_miss
+    cmp byte ptr [rdi+4],100
+    jne .Lcut_scope_miss
+    cmp byte ptr [rdi+5],47
+    jne .Lcut_scope_miss
+    cmp byte ptr [rdi+6],118
+    jne .Lcut_scope_miss
+    cmp byte ptr [rdi+7],111
+    jne .Lcut_scope_miss
+    cmp byte ptr [rdi+8],105
+    jne .Lcut_scope_miss
+    cmp byte ptr [rdi+9],99
+    jne .Lcut_scope_miss
+    cmp byte ptr [rdi+10],101
+    jne .Lcut_scope_miss
+    cmp byte ptr [rdi+11],95
+    jne .Lcut_scope_miss
+    cmp byte ptr [rdi+12],116
+    jne .Lcut_scope_miss
+    cmp byte ptr [rdi+13],97
+    jne .Lcut_scope_miss
+    cmp byte ptr [rdi+14],108
+    jne .Lcut_scope_miss
+    cmp byte ptr [rdi+15],107
+    jne .Lcut_scope_miss
+    cmp byte ptr [rdi+16],47
+    jne .Lcut_scope_miss
+    add rdi,17
+    xor r8d,r8d
+.Lcut_language:
+    mov dl,[rdi]
+    test dl,dl
+    je .Lcut_scope_miss
+    cmp dl,47
+    je .Lcut_folder
+    inc r8d
+    cmp r8d,32
+    ja .Lcut_scope_miss
+    inc rdi
+    jmp .Lcut_language
+.Lcut_folder:
+    test r8d,r8d
+    je .Lcut_scope_miss
+    cmp byte ptr [rdi+0],47
+    jne .Lcut_scope_miss
+    cmp byte ptr [rdi+1],99
+    jne .Lcut_scope_miss
+    cmp byte ptr [rdi+2],117
+    jne .Lcut_scope_miss
+    cmp byte ptr [rdi+3],116
+    jne .Lcut_scope_miss
+    cmp byte ptr [rdi+4],47
+    jne .Lcut_scope_miss
+    cmp byte ptr [rdi+5],0
+    je .Lcut_scope_miss
+    pop rcx
+    mov ecx,1
+    jmp .Lgeneral_return
+.Lcut_scope_miss:
+    pop rcx
     test ecx,ecx
     jne .Lgeneral_return
     cmp byte ptr [r11],115
