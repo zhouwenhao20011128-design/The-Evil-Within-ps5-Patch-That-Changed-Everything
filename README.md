@@ -8,7 +8,7 @@ A community patch collection for the PS4 edition of *The Evil Within* on PS5 Pro
 
 ### Compatibility and downloads
 
-**Game update 1.06** · **version-2.2** · **15 options**
+**Game update 1.06** · **version-2.5** · **14 options**
 
 Download the XML that matches your game ID. The release page also has ZIP packages and checksums. [CUSA00203.xml] · [CUSA01190.xml (Hong Kong)] · [GitHub Release]
 
@@ -33,13 +33,12 @@ Reference setup used for development and testing was PS5 Pro firmware 13.20 with
 | `60 FPS Unlock` | Raises the frame-rate ceiling to 60 FPS. |
 | `120 FPS Unlock` | Raises the frame-rate ceiling to 120 FPS. Requires 120 Hz output. |
 | `Motion Blur Off` | Disables camera and object motion blur. |
-| `Distance Blur Off` | Removes distant depth-of-field blur. |
-| `SMAA Anti-Aliasing` | Smooths edges and switches to FXAA in the Chapter 5 puzzle area. |
+| `Distance Blur Off - Late Composite` | Removes distant depth-of-field blur during final composition. |
+| `SMAA + Native FXAA` | Smooths edges with both passes and uses FXAA alone in the Chapter 5 puzzle area. |
 | `Blood Flicker Fix - Extended` | Reduces blood flicker, including on additional bloodstain types. |
-| `Color & Lighting` | Enriches color and softens bloom and harsh highlights while preserving scene contrast. |
-| `Audio FIX and improve` | Improves sound effects and in-engine cutscene audio startup. Raises the sound-selection limit to 47. |
+| `Color & Lighting` | Enriches color and softens highlights, bloom, lit fog, light shafts and selected lamp glows. |
+| `Audio FIX and improve` | Improves sound effects and in-engine cutscene audio startup. Allows up to 47 selected sounds and corrects the surface type of the half-soak blood material. |
 | `Skip Intro Logo` | Skips the Tango logo at startup. |
-| `Screen Grain Off` | Removes post-processing grain and lens-dirt overlays, including those intentionally added to scenes. |
 
 Frame rates vary by scene. Both regional XMLs passed offline checks. Some scenes and DLC still need console verification. [Release notes][GitHub Release]
 
@@ -51,7 +50,7 @@ Unofficial community patches. Thanks to the NeoEnabler contributors and the play
 
 ### 兼容版本与下载
 
-**游戏更新 1.06** · **version-2.2** · **15 个选项**
+**游戏更新 1.06** · **version-2.5** · **14 个选项**
 
 按游戏编号下载对应的 XML。发布页也提供 ZIP 安装包和校验清单。 [CUSA00203.xml] · [CUSA01190.xml 港版] · [GitHub 发布页][GitHub Release]
 
@@ -76,21 +75,20 @@ Unofficial community patches. Thanks to the NeoEnabler contributors and the play
 | `60 FPS Unlock` | 将帧率上限提高到 60 帧。 |
 | `120 FPS Unlock` | 将帧率上限提高到 120 帧。需实际 120 Hz 输出。 |
 | `Motion Blur Off` | 关闭镜头和物体动态模糊。 |
-| `Distance Blur Off` | 去除远景景深模糊。 |
-| `SMAA Anti-Aliasing` | 改善锯齿，在第五章密室区域自动切换为 FXAA。 |
+| `Distance Blur Off - Late Composite` | 在最终合成时去除远景景深模糊。 |
+| `SMAA + Native FXAA` | 同时使用 SMAA 和原生 FXAA 平滑边缘，第五章密室区回退到 FXAA。 |
 | `Blood Flicker Fix - Extended` | 减少血迹闪烁，覆盖更多血迹类型。 |
-| `Color & Lighting` | 增强色彩，压低泛光和刺眼高光，保留场景对比度。 |
-| `Audio FIX and improve` | 改善音效及游戏内过场的声音启动，将声音筛选上限提高到 47 项。 |
+| `Color & Lighting` | 增强色彩，柔化高光、泛光、受光雾气、光束和选定灯具的发光。 |
+| `Audio FIX and improve` | 改善音效及游戏内过场的声音启动，将声音筛选上限设为 47，并修正特定半浸血迹的地面类型。 |
 | `Skip Intro Logo` | 跳过启动时的 Tango 标志。 |
-| `Screen Grain Off` | 去除后处理的屏幕颗粒与镜头污渍，包括场景刻意添加的同类效果。 |
 
 实际帧率随场景负载变化。两区 XML 均通过本地检查，部分场景和 DLC 仍待实机验证。 [更新说明][GitHub Release]
 
 本项目为非官方社区补丁。感谢 NeoEnabler 的贡献者，以及参与反馈和测试的玩家。 [NeoEnabler] · [Issue #46] · [许可证](LICENSE) · [致谢](NOTICE)
 
-[CUSA00203.xml]: https://github.com/zhouwenhao20011128-design/The-Evil-Within-ps5-Patch-That-Changed-Everything/releases/download/version-2.2/CUSA00203.xml
-[CUSA01190.xml (Hong Kong)]: https://github.com/zhouwenhao20011128-design/The-Evil-Within-ps5-Patch-That-Changed-Everything/releases/download/version-2.2/CUSA01190.xml
-[CUSA01190.xml 港版]: https://github.com/zhouwenhao20011128-design/The-Evil-Within-ps5-Patch-That-Changed-Everything/releases/download/version-2.2/CUSA01190.xml
-[GitHub Release]: https://github.com/zhouwenhao20011128-design/The-Evil-Within-ps5-Patch-That-Changed-Everything/releases/tag/version-2.2
+[CUSA00203.xml]: https://github.com/zhouwenhao20011128-design/The-Evil-Within-ps5-Patch-That-Changed-Everything/releases/download/version-2.5/CUSA00203.xml
+[CUSA01190.xml (Hong Kong)]: https://github.com/zhouwenhao20011128-design/The-Evil-Within-ps5-Patch-That-Changed-Everything/releases/download/version-2.5/CUSA01190.xml
+[CUSA01190.xml 港版]: https://github.com/zhouwenhao20011128-design/The-Evil-Within-ps5-Patch-That-Changed-Everything/releases/download/version-2.5/CUSA01190.xml
+[GitHub Release]: https://github.com/zhouwenhao20011128-design/The-Evil-Within-ps5-Patch-That-Changed-Everything/releases/tag/version-2.5
 [NeoEnabler]: https://github.com/gasb07/NeoEnabler
 [Issue #46]: https://github.com/gasb07/NeoEnabler/issues/46

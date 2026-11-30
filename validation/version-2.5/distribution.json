@@ -1,0 +1,40 @@
+{
+  "status": "passed",
+  "version": "version-2.5",
+  "game_version": "01.06",
+  "options": 14,
+  "source": "Validated trial XML, byte-identical.",
+  "both_regions_offline_check": [
+    {
+      "title": "CUSA00203",
+      "xml_sha256": "3f5726d80eb0c79d95f06afb480b5c6cd6f8cc778b2c90b868856d302fbbe2e1",
+      "options": 14,
+      "parser": "PASS CUSA00203: 14 options; initial 9 active; version gates, IDs, toggles, display/memory requirements"
+    },
+    {
+      "title": "CUSA01190",
+      "xml_sha256": "51cc66ebf83bcf58c42f53f0f500b059f5f6eff2833362b375e6e6e66afb5bd6",
+      "options": 14,
+      "parser": "PASS CUSA01190: 14 options; initial 9 active; version gates, IDs, toggles, display/memory requirements"
+    }
+  ],
+  "release_assets": {
+    "CUSA00203.xml": {
+      "sha256": "3f5726d80eb0c79d95f06afb480b5c6cd6f8cc778b2c90b868856d302fbbe2e1",
+      "bytes": 110158
+    },
+    "tew-cusa00203-version-2.5.zip": {
+      "sha256": "78c4377f3fc70ebd6c5399be61327f733ded7cb46678638d31897c9498c7e223",
+      "bytes": 34015
+    },
+    "CUSA01190.xml": {
+      "sha256": "51cc66ebf83bcf58c42f53f0f500b059f5f6eff2833362b375e6e6e66afb5bd6",
+      "bytes": 110158
+    },
+    "tew-cusa01190-version-2.5.zip": {
+      "sha256": "27b9049436f85f434ed9e8b627449bab4c765ae0633c8ff0eb54931d5c2bdae7",
+      "bytes": 34016
+    }
+  },
+  "lamp_and_bloodpool_playtest_pending": true
+}

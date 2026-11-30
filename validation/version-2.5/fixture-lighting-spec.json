@@ -1,0 +1,260 @@
+{
+  "texture_targets": [
+    {
+      "name": "generated/textures/models/envobjects/ktmodel/kt_candle_00_add.bimage",
+      "sha256": "08998d249214838ce2df2677d7ce9f142a8b09aec2e34c927270e2c7fea5d3a2",
+      "hash": 14115953584774600094,
+      "width": 64,
+      "height": 64,
+      "count": 5
+    },
+    {
+      "name": "generated/textures/models/fx/particles/zwei_models/mf_models/candle_fire_01.bimage",
+      "sha256": "b3f6b084ecd1672a2a433e48c8e644019a07dd0a0c289b760eebfa4ae8e43cbd",
+      "hash": 14651516606632318646,
+      "width": 64,
+      "height": 128,
+      "count": 5
+    },
+    {
+      "name": "generated/textures/models/envobjects/ktmodel/kt_candle_03_add.bimage",
+      "sha256": "07ea06b3fe4b9a5a0e1569190c9e67fedc41d34f869d3428084b92e03660a26e",
+      "hash": 8141233465123179236,
+      "width": 64,
+      "height": 64,
+      "count": 5
+    },
+    {
+      "name": "generated/textures/models/envobjects/ktmodel/kt_candle_02_add.bimage",
+      "sha256": "1a928ffb3693544c5f004df6408f288cc6939380381d12948e7235f1da72637b",
+      "hash": 6334592470736976165,
+      "width": 64,
+      "height": 64,
+      "count": 5
+    },
+    {
+      "name": "generated/textures/models/envobjects/ktmodel/kt_candle_01_add.bimage",
+      "sha256": "475c5316454aad287f280d2cb018053dce347f157aca116b681d78e8d538e0c8",
+      "hash": 7431917352278214932,
+      "width": 256,
+      "height": 256,
+      "count": 7
+    },
+    {
+      "name": "generated/textures/models/envobjects/ktmodel/kt_candlesocket_00_add.bimage",
+      "sha256": "d04c17a64e8fa080659f547aeb994c9068aacaed0e8738bcc1763a32f4583d3a",
+      "hash": 828269254170477813,
+      "width": 64,
+      "height": 64,
+      "count": 5
+    }
+  ],
+  "particle_targets": [
+    {
+      "name": "generated/decls/particletng/_gamedata/st/ph0001/efs_p01_jo_innerrecesses_corridorlamp_01_ng.decl",
+      "sha256": "01259b3715b7f1c76b61745c4cd4cdf0d73c9f35808af9977b0034166da1cc19",
+      "hash": 9720456658385568942,
+      "size": 5405,
+      "first_edit": 0,
+      "edit_count": 3,
+      "groups": [
+        {
+          "group": "core_flare_center",
+          "original": [
+            1.0,
+            0.988,
+            0.98
+          ],
+          "revised": [
+            0.75,
+            0.74,
+            0.73
+          ]
+        },
+        {
+          "group": "core_flare_copy0",
+          "original": [
+            0.769,
+            1.0,
+            0.663
+          ],
+          "revised": [
+            0.58,
+            0.75,
+            0.5
+          ]
+        },
+        {
+          "group": "cls_glow",
+          "original": [
+            4.5,
+            2.682,
+            1.094
+          ],
+          "revised": [
+            3.375,
+            2.011,
+            0.821
+          ]
+        }
+      ]
+    },
+    {
+      "name": "generated/decls/particletng/_gamedata/st/ph0001/efs_p01_jo_innerrecesses_corridorlamp_02_ng.decl",
+      "sha256": "634ac298a796b7629b4447b08a185751c4fc7010350ee9db49d99f6d8fef346f",
+      "hash": 10897623836530194553,
+      "size": 3772,
+      "first_edit": 3,
+      "edit_count": 2,
+      "groups": [
+        {
+          "group": "core_flare_copy0",
+          "original": [
+            1.0,
+            0.4,
+            0.0
+          ],
+          "revised": [
+            0.8,
+            0.3,
+            0.0
+          ]
+        },
+        {
+          "group": "cls_glow",
+          "original": [
+            4.5,
+            2.682,
+            1.094
+          ],
+          "revised": [
+            3.375,
+            2.011,
+            0.821
+          ]
+        }
+      ]
+    },
+    {
+      "name": "generated/decls/particletng/_gamedata/st/ph0001/efs_p01_jo_innerrecesses_ambbulb_1_ng.decl",
+      "sha256": "7bb62f04dcb300a2c22a0afcd15b0a63061a10be0deebcea5b2408ab14b9f629",
+      "hash": 9661107934385123542,
+      "size": 4628,
+      "first_edit": 5,
+      "edit_count": 2,
+      "groups": [
+        {
+          "group": "core_glow",
+          "original": [
+            1.0,
+            0.984,
+            0.953
+          ],
+          "revised": [
+            0.75,
+            0.74,
+            0.71
+          ]
+        },
+        {
+          "group": "cls_glow",
+          "original": [
+            4.5,
+            2.682,
+            1.094
+          ],
+          "revised": [
+            3.375,
+            2.011,
+            0.821
+          ]
+        }
+      ]
+    },
+    {
+      "name": "generated/decls/particletng/_gamedata/st/ph0001/efs_p01_jo_innerrecesses_ambbulb_3_ng.decl",
+      "sha256": "c512a2ba95dc7d134da5872e8a867a74f9f8ef92818063ec2831f2d7eb384f3d",
+      "hash": 12454386743045309331,
+      "size": 3338,
+      "first_edit": 7,
+      "edit_count": 1,
+      "groups": [
+        {
+          "group": "cls_glow",
+          "original": [
+            2.068,
+            2.718,
+            2.697
+          ],
+          "revised": [
+            1.551,
+            2.038,
+            2.023
+          ]
+        }
+      ]
+    },
+    {
+      "name": "generated/decls/particletng/_gamedata/st/ph0001/efs_p01_jo_innerrecesses_ambbulb_4_ng.decl",
+      "sha256": "a5a0a472b275e07075692c11a35cfb119c9a3924ae909e3ba5184377d8e13d6a",
+      "hash": 5546132081191771836,
+      "size": 5696,
+      "first_edit": 8,
+      "edit_count": 1,
+      "groups": [
+        {
+          "group": "cls_glow",
+          "original": [
+            4.5,
+            2.682,
+            1.094
+          ],
+          "revised": [
+            3.375,
+            2.011,
+            0.821
+          ]
+        }
+      ]
+    },
+    {
+      "name": "generated/decls/particletng/_gamedata/st/ph0001/efs_p01_jo_innerrecesses_bulb_2_ng.decl",
+      "sha256": "bec527b4b994eb6097dfd3647c45e37b25d38ced5b22996888883be3628e458c",
+      "hash": 12931501733662883116,
+      "size": 5712,
+      "first_edit": 9,
+      "edit_count": 1,
+      "groups": [
+        {
+          "group": "core_flare",
+          "original": [
+            1.5,
+            0.876,
+            0.541
+          ],
+          "revised": [
+            1.125,
+            0.657,
+            0.406
+          ]
+        }
+      ]
+    }
+  ],
+  "nominal_rgb_gain": 0.75,
+  "data_bytes": 688,
+  "new_rows": 208,
+  "checks": [
+    {
+      "title": "CUSA00203",
+      "xml_sha256": "3f5726d80eb0c79d95f06afb480b5c6cd6f8cc778b2c90b868856d302fbbe2e1",
+      "parser": "PASS CUSA00203: 14 options; initial 9 active; version gates, IDs, toggles, display/memory requirements"
+    },
+    {
+      "title": "CUSA01190",
+      "xml_sha256": "51cc66ebf83bcf58c42f53f0f500b059f5f6eff2833362b375e6e6e66afb5bd6",
+      "parser": "PASS CUSA01190: 14 options; initial 9 active; version gates, IDs, toggles, display/memory requirements"
+    }
+  ],
+  "console_render_verified": false
+}

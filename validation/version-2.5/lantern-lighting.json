@@ -1,0 +1,11 @@
+{
+  "status": "passed",
+  "spec_sha256": "7603f3d61c13515a0d0626962ca3da797ed3257c3eb1e82146e54ee6bf1cc9b2",
+  "cases": 76,
+  "existing_lut_byte_and_flag_parity": true,
+  "target_texture_mips": 3,
+  "target_BC1_blocks": 21,
+  "BC1_selectors_and_alpha_mode_preserved": true,
+  "matched_declaration_only": true,
+  "console_render_checked": false
+}

@@ -1,0 +1,8 @@
+{
+  "status": "passed",
+  "cases": 24,
+  "matched_payload_only": true,
+  "preserved_native_lexer_call": true,
+  "checked_two_loader_sites_and_two_aslr_slides": true,
+  "actual_console_audio": false
+}

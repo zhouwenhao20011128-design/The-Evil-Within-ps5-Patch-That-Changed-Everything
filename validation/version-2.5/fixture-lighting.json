@@ -1,0 +1,9 @@
+{
+  "status": "passed",
+  "cases": 264,
+  "decoded_blocks": 30028,
+  "BC1_transparency_preserved": true,
+  "existing_lantern_and_LUT_parity": true,
+  "spec_sha256": "86f5f3becab6e86698c353c56d5e268d1f7a7308b03221c4da254cea8c5afc65",
+  "actual_console_image_verified": false
+}
