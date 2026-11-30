@@ -27,9 +27,9 @@ check_bloom:
     # Unsigned float-bit comparisons reject negatives, NaNs and infinities.
     cmp eax,0x7f800000
     jae bloom_done
-    cmp eax,0x3f100000
+    cmp eax,0x3ee00000
     jbe bloom_done
-    mov dword ptr [r15+rcx+0x60],0x3f100000
+    mov dword ptr [r15+rcx+0x60],0x3ee00000
     jmp bloom_done
 bloom_done:
     pop rdx

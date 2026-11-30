@@ -56,7 +56,7 @@ color_highlight:
     cmp r9d,192
     jbe color_next_pixel
     mov eax,r9d
-    sub eax,192
+    sub eax,179
     imul eax,eax
     shr eax,8
     mov r10d,r9d

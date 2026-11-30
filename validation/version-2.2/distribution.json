@@ -1,0 +1,47 @@
+{
+  "status": "passed",
+  "version": "version-2.2",
+  "base": "97f527ac4853aee033d2daf341f8f0edfe3e135d",
+  "options": 15,
+  "updated_option": "Color & Lighting",
+  "new_option": "Screen Grain Off",
+  "both_regions_offline_check": [
+    {
+      "title_id": "CUSA00203",
+      "xml_sha256": "eed4b273bbde8d299afc0257a234db31fb4a5d737537b8259f40f43a9d326841",
+      "unchanged_existing_options": 13,
+      "matched_regional_write_windows": 774,
+      "parser": "PASS CUSA00203: 15 options, version gating, stable IDs, 12 resolution/FPS combinations, independent grain toggle"
+    },
+    {
+      "title_id": "CUSA01190",
+      "xml_sha256": "8f267d2d183f0d5f63465bf84c34571ae98e6e287f688106176784f3c65c2422",
+      "unchanged_existing_options": 13,
+      "matched_regional_write_windows": 774,
+      "parser": "PASS CUSA01190: 15 options, version gating, stable IDs, 12 resolution/FPS combinations, independent grain toggle"
+    }
+  ],
+  "patch_specs": {
+    "lighting": "9e530ea66735ee4b9b5e152a45142ac5dee52274fadd38b3916fb524836efbae",
+    "screen_grain": "28ac55042b41f61111813b108c3a8f8fd3fde70f6d64d8e3f11e8ae90b15977f"
+  },
+  "release_assets": {
+    "CUSA00203.xml": {
+      "sha256": "eed4b273bbde8d299afc0257a234db31fb4a5d737537b8259f40f43a9d326841",
+      "bytes": 76085
+    },
+    "tew-cusa00203-version-2.2.zip": {
+      "sha256": "1f684f7576fe53d960c2a619038a3bc57399ef542d4db79d90a9f8494e19baa7",
+      "bytes": 28013
+    },
+    "CUSA01190.xml": {
+      "sha256": "8f267d2d183f0d5f63465bf84c34571ae98e6e287f688106176784f3c65c2422",
+      "bytes": 76085
+    },
+    "tew-cusa01190-version-2.2.zip": {
+      "sha256": "21be1d4a6a4202ab2e616d81d9cae7e2832a86798d06330850234f58e8cc1cfa",
+      "bytes": 28012
+    }
+  },
+  "ps5_visual_playtest": false
+}

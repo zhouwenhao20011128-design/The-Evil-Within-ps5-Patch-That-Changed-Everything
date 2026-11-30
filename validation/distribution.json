@@ -1,90 +1,47 @@
 {
   "status": "passed",
-  "version": "version-2.1",
-  "publication_date": "2026-11-29",
-  "options": 14,
-  "checks": [
+  "version": "version-2.2",
+  "base": "97f527ac4853aee033d2daf341f8f0edfe3e135d",
+  "options": 15,
+  "updated_option": "Color & Lighting",
+  "new_option": "Screen Grain Off",
+  "both_regions_offline_check": [
     {
       "title_id": "CUSA00203",
-      "game_version": "01.06",
-      "options": 14,
-      "xml_sha256": "8971f6578c900a3319818ac9a1c8278d4e9fe87b430ab79a0fa0bfef8206d46d",
-      "payload_matches_current_collection": true,
-      "metadata_change": "Note only; names and IDs retained from current collection.",
-      "payload_changes_from_v20": [
-        {
-          "option": "1620p + UI Fix",
-          "change": "added"
-        },
-        {
-          "option": "Color & Lighting",
-          "previous_name": "Adaptive Colors - Mild",
-          "change": "payload_changed"
-        },
-        {
-          "option": "Audio FIX and improve",
-          "previous_name": "Audio FIX and improve",
-          "change": "payload_changed"
-        }
-      ],
-      "other_11_payloads_unchanged_from_v20": true,
-      "native_parser": "PASS CUSA00203: 14 options; short notes; IDs, update gating, all resolution/FPS choices and launch requirements verified",
-      "regional_write_windows_checked": true,
-      "overlaps_only_between_exclusive_modes": true,
-      "console_validation": false
+      "xml_sha256": "eed4b273bbde8d299afc0257a234db31fb4a5d737537b8259f40f43a9d326841",
+      "unchanged_existing_options": 13,
+      "matched_regional_write_windows": 774,
+      "parser": "PASS CUSA00203: 15 options, version gating, stable IDs, 12 resolution/FPS combinations, independent grain toggle"
     },
     {
       "title_id": "CUSA01190",
-      "game_version": "01.06",
-      "options": 14,
-      "xml_sha256": "3e33865162694e5d8cea5f55c6828f4648a2cfa17949c4dee6df392b30bd3d76",
-      "payload_matches_current_collection": true,
-      "metadata_change": "Note only; names and IDs retained from current collection.",
-      "payload_changes_from_v20": [
-        {
-          "option": "1620p + UI Fix",
-          "change": "added"
-        },
-        {
-          "option": "Color & Lighting",
-          "previous_name": "Adaptive Colors - Mild",
-          "change": "payload_changed"
-        },
-        {
-          "option": "Audio FIX and improve",
-          "previous_name": "Audio FIX and improve",
-          "change": "payload_changed"
-        }
-      ],
-      "other_11_payloads_unchanged_from_v20": true,
-      "native_parser": "PASS CUSA01190: 14 options; short notes; IDs, update gating, all resolution/FPS choices and launch requirements verified",
-      "regional_write_windows_checked": true,
-      "overlaps_only_between_exclusive_modes": true,
-      "console_validation": false
+      "xml_sha256": "8f267d2d183f0d5f63465bf84c34571ae98e6e287f688106176784f3c65c2422",
+      "unchanged_existing_options": 13,
+      "matched_regional_write_windows": 774,
+      "parser": "PASS CUSA01190: 15 options, version gating, stable IDs, 12 resolution/FPS combinations, independent grain toggle"
     }
   ],
-  "release_files": {
+  "patch_specs": {
+    "lighting": "9e530ea66735ee4b9b5e152a45142ac5dee52274fadd38b3916fb524836efbae",
+    "screen_grain": "28ac55042b41f61111813b108c3a8f8fd3fde70f6d64d8e3f11e8ae90b15977f"
+  },
+  "release_assets": {
     "CUSA00203.xml": {
-      "bytes": 74790,
-      "sha256": "8971f6578c900a3319818ac9a1c8278d4e9fe87b430ab79a0fa0bfef8206d46d"
+      "sha256": "eed4b273bbde8d299afc0257a234db31fb4a5d737537b8259f40f43a9d326841",
+      "bytes": 76085
     },
-    "tew-cusa00203-version-2.1.zip": {
-      "bytes": 27781,
-      "sha256": "7496d6830dcb376227edbf2c56b162f514d0175b24353cc34ca52cc3e27cb5b5"
+    "tew-cusa00203-version-2.2.zip": {
+      "sha256": "1f684f7576fe53d960c2a619038a3bc57399ef542d4db79d90a9f8494e19baa7",
+      "bytes": 28013
     },
     "CUSA01190.xml": {
-      "bytes": 74790,
-      "sha256": "3e33865162694e5d8cea5f55c6828f4648a2cfa17949c4dee6df392b30bd3d76"
+      "sha256": "8f267d2d183f0d5f63465bf84c34571ae98e6e287f688106176784f3c65c2422",
+      "bytes": 76085
     },
-    "tew-cusa01190-version-2.1.zip": {
-      "bytes": 27782,
-      "sha256": "1ee72f3ce9dcb224bec8c13638a37504a9419f623eb4604378d8e3c412fe60a7"
+    "tew-cusa01190-version-2.2.zip": {
+      "sha256": "21be1d4a6a4202ab2e616d81d9cae7e2832a86798d06330850234f58e8cc1cfa",
+      "bytes": 28012
     }
   },
-  "archive_roundtrips_valid": true,
-  "one_title_id_per_xml": true,
-  "notes_simplified": true,
-  "payload_unchanged_from_current_local_collection": true,
-  "new_console_or_gpu_test_performed": false,
-  "performance_experiments_included": false
+  "ps5_visual_playtest": false
 }

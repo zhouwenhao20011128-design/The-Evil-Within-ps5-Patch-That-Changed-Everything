@@ -1,0 +1,75 @@
+{
+  "option": "Color & Lighting",
+  "base": "version-2.1",
+  "base_commit": "97f527a",
+  "app_version": "01.06",
+  "inputs": {
+    "CUSA00203": {
+      "xml_sha256": "8971f6578c900a3319818ac9a1c8278d4e9fe87b430ab79a0fa0bfef8206d46d",
+      "eboot_sha256": "329bb341b6d0663e3c6122f6cac74962a663912165c33b3a9dbc4d1f96833abb"
+    },
+    "CUSA01190": {
+      "xml_sha256": "3e33865162694e5d8cea5f55c6828f4648a2cfa17949c4dee6df392b30bd3d76",
+      "eboot_sha256": "a697a825a9e1e59d99466670aa7ae633882a76c37dffcdfc14fc3c057f9cc51f"
+    }
+  },
+  "writes": [
+    {
+      "address": "0x1e5fbda",
+      "before": "c0",
+      "replacement": "b3"
+    },
+    {
+      "address": "0x63ed82",
+      "before": "0000103f",
+      "replacement": "0000e03e"
+    },
+    {
+      "address": "0x63a516",
+      "before": "0000103f",
+      "replacement": "0000e03e"
+    }
+  ],
+  "source": {
+    "color-lighting.S": "e22fb5e71e9c8991991a06c059a45a0bb44ac79126c9245d65e143de57c7d73b",
+    "softer-bloom.S": "1a416b95cb67d24df9b9fd0541c164d206d30b94288557358111b9b801ff344b"
+  },
+  "measurements": {
+    "matched_luts": 39,
+    "authored_mips": 351,
+    "authored_lut_nodes": 213369,
+    "nodes_unchanged_under_knee": 80748,
+    "changed_highlight_nodes": 130011,
+    "max_equal_levels": 2,
+    "neutral_ramp_samples": {
+      "0": [
+        0,
+        0
+      ],
+      "128": [
+        128,
+        128
+      ],
+      "192": [
+        192,
+        192
+      ],
+      "224": [
+        220,
+        217
+      ],
+      "240": [
+        231,
+        226
+      ],
+      "255": [
+        240,
+        233
+      ]
+    }
+  },
+  "positive_finite_bloom_cap": 0.4375,
+  "prior_positive_finite_bloom_cap": 0.5625,
+  "gpu_executed": false,
+  "console_validated": false
+}

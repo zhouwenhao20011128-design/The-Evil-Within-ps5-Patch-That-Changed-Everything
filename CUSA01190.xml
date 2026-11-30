@@ -236,10 +236,10 @@
       <Line Type="bytes" Address="0x593d9a" Value="e961be8c01" />
     </PatchList>
   </Metadata>
-  <Metadata Title="The Evil Within" Name="Color &amp; Lighting" Note="Richer colors and softer glare; keeps native scene contrast." Author="TEW local research" PatchVer="1.6" AppVer="01.06" AppElf="eboot.bin">
+  <Metadata Title="The Evil Within" Name="Color &amp; Lighting" Note="Richer colors, dimmer glare and softer bright highlights." Author="TEW local research" PatchVer="1.7" AppVer="01.06" AppElf="eboot.bin">
     <PatchList>
       <Line Type="bytes" Address="0x57d3a4" Value="e8bb278e019090" />
-      <Line Type="bytes" Address="0x1e5fb64" Value="83f80475584183fe0475524183fc01754c4881fb80010000754350515256574150415141524153415453e985010000488d3d6ea672078b0d60a672074c3b170f84100200004883c708ffc975ef5b415c415b415a415941585f5e5a59584883c33041ffccc34181f9c00000000f86ef0300004489c82dc00000000fafc0c1e8084589ca4129c24489c9d1e9bb02000000e9de030000" />
+      <Line Type="bytes" Address="0x1e5fb64" Value="83f80475584183fe0475524183fc01754c4881fb80010000754350515256574150415141524153415453e985010000488d3d6ea672078b0d60a672074c3b170f84100200004883c708ffc975ef5b415c415b415a415941585f5e5a59584883c33041ffccc34181f9c00000000f86ef0300004489c82db30000000fafc0c1e8084589ca4129c24489c9d1e9bb02000000e9de030000" />
       <Line Type="bytes" Address="0x1e5fd18" Value="4c89ee31db41b80001000041b91000000049ba25232284e49cf2cb49bbb30100000001000048391e0f856bfeffff443946080f8561feffff44394e0c0f8557feffff4489c1410fafc9c1e102394e100f8544feffff394e200f853bfeffff394e240f8232feffff488b7e184885ff0f8425feffff0fb6074931c24d0fafd348ffc7ffc975ef4883c63041d1e84183f901760341d1e9ffc383fb097589e9dafdffff4c89ee488b7e18448b661041c1ec02440fb6074589c10fb647014139c0440f42c04139c1440f47c80fb647024139c0440f42c04139c1440f47c84539c80f84cdfdffff4169c1cd00000031d241f7f0448d90000100004489c14429c9b8ff0000004429c00fafc00fafc16bc05a31d2b90001fe00f7f1458d0c004589c341c1e308bb02000000e9530100004883c630498d85b00100004839c60f8264ffffffe954fdffff" />
       <Line Type="bytes" Address="0x1e5ff97" Value="0fb6041f4429c0410fafc24401d8410fafc14489d9d1e901c831d241f7f388041fffcb0f89d7ffffffe904fcffff4883c70441ffcc0f85f6fdffffe96dfeffff0fb6041f410fafc201c831d241f7f188041fffcb0f89e6ffffffe9cfffffff" />
       <Line Type="bytes" Address="0x958a200" Value="27000000000000004b8488163dba01008d4a7b9335a99b0c09461c88ccb433111595dd7d26ee4614ffd1dec796730918e891630739a65219a616b7938e1c6b20ffa65df054241023342c23941c082f2587f1cb133f2591282fff1d0c4d0c4a354cec7e027506273a7e323d15f0f3543c44ec0f278eb9d43c6130bf161b370c4b9ec1ce6bce80544f0a1e6482425f2253dd5e9e5890da4a54554f402fe663465f3d6f42a30dc3c362d2074c5aa5572371b4fb80710a0d567c380f9f17175ff37c1012ad387f03b587c4e42d95a143e089a4710dc60f6b389193fa1fa0f05b37a86589a3889a5e6daaf13880373b8ca2adcd7bfca7a4e9c9c0681bfa24f02b47d0a95fc2747ddd54ddf68ce810bd3d18deb43d6d21bd0b93e1fe9751d900c6afe35f30e3114b72c8f3f143093e1f17f6f39706d147a1b036f951f9b1b775e29df9" />
@@ -256,9 +256,9 @@
       <Line Type="bytes" Address="0x6425c2" Value="418b440f60e976f2ffff" />
       <Line Type="bytes" Address="0x641842" Value="3d0000807fe986ffffff" />
       <Line Type="bytes" Address="0x6417d2" Value="0f83fea5ffffe9a4d5ffff" />
-      <Line Type="bytes" Address="0x63ed81" Value="3d0000103fe9c9beffff" />
+      <Line Type="bytes" Address="0x63ed81" Value="3d0000e03ee9c9beffff" />
       <Line Type="bytes" Address="0x63ac54" Value="0f867c110000e9b2f8ffff" />
-      <Line Type="bytes" Address="0x63a511" Value="41c7440f600000103fe9b7180000" />
+      <Line Type="bytes" Address="0x63a511" Value="41c7440f600000e03ee9b7180000" />
       <Line Type="bytes" Address="0x63bdd6" Value="5a5958e936edffff" />
       <Line Type="bytes" Address="0x63ab14" Value="483dfe1f0000c3" />
       <Line Type="bytes" Address="0x6d6d3b" Value="e8a34ff8ff90" />
@@ -819,6 +819,22 @@
   <Metadata Title="The Evil Within" Name="Skip Intro Logo" Note="Skip the startup Tango logo." Author="TEW local research" PatchVer="1.0" AppVer="01.06" AppElf="eboot.bin">
     <PatchList>
       <Line Type="bytes" Address="0x4101d5" Value="909090" />
+    </PatchList>
+  </Metadata>
+  <Metadata Title="The Evil Within" Name="Screen Grain Off" Note="Remove residual screen grain." Author="TEW local research" PatchVer="1.0" AppVer="01.06" AppElf="eboot.bin">
+    <PatchList>
+      <Line Type="bytes" Address="0x00616abe" Value="c5f857c00f1f440000" />
+      <Line Type="bytes" Address="0x006d795b" Value="00000000" />
+      <Line Type="bytes" Address="0x006d7963" Value="00000000" />
+      <Line Type="bytes" Address="0x006d796b" Value="00000000" />
+      <Line Type="bytes" Address="0x006d6d63" Value="e84d30efff" />
+      <Line Type="bytes" Address="0x005c9db5" Value="480fbf43029c5152483dfe1f00000f87da689000e9d6d40600" />
+      <Line Type="bytes" Address="0x006372a4" Value="488b0d8555e7014885c90f84ef938900488b91901a0000e973f33100" />
+      <Line Type="bytes" Address="0x00956633" Value="4885d20f84891902003b42700f8449b22d00e97b190200" />
+      <Line Type="bytes" Address="0x00977fc5" Value="488b91981a00004885d20f84f6730d003b4270e9e8730d00" />
+      <Line Type="bytes" Address="0x00a4f3c5" Value="0f84c3241e00488b91500700004885d20f84c8124800e9a5241e00" />
+      <Line Type="bytes" Address="0x00c31885" Value="3b42700f8515ee29004889c148c1e10431d2e9fded2900" />
+      <Line Type="bytes" Address="0x00ed0699" Value="4989540f604189540f685a599dc3" />
     </PatchList>
   </Metadata>
 </Patch>

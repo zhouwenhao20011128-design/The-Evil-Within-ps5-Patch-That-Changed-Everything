@@ -1,0 +1,22 @@
+{
+  "status": "passed",
+  "spec_sha256": "9e530ea66735ee4b9b5e152a45142ac5dee52274fadd38b3916fb524836efbae",
+  "native_x86": {
+    "CUSA00203": {
+      "lut_pairs": 86,
+      "bloom_hook_executions": 900,
+      "native_nested_scope_calls": 288
+    },
+    "CUSA01190": {
+      "lut_pairs": 86,
+      "bloom_hook_executions": 900,
+      "native_nested_scope_calls": 288
+    }
+  },
+  "aslr_slides": [
+    0,
+    1073741824
+  ],
+  "renderer_gpu_executed": false,
+  "console_validated": false
+}

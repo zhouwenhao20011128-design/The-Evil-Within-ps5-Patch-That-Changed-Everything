@@ -1,0 +1,20 @@
+{
+  "status": "passed",
+  "spec_sha256": "28ac55042b41f61111813b108c3a8f8fd3fde70f6d64d8e3f11e8ae90b15977f",
+  "case_count": 48,
+  "shader_paths": [
+    "postprocess",
+    "postprocessblurhq",
+    "postprocessblurhqdlc",
+    "postprocessgameeffects",
+    "postprocessgameeffectsdlc"
+  ],
+  "both_regions": true,
+  "two_module_slides": true,
+  "color_option_combinations": true,
+  "executable_scope_test": "Native expression evaluation, nested apply/pop, dirty flags, raw/copy records.",
+  "guard_test": "Missing handles/registry, ID bounds, register and flag preservation.",
+  "setter_test": "Native Screen Grain upload and built-in override suppress RGB while preserving alpha.",
+  "actual_gpu": false,
+  "console_validated": false
+}

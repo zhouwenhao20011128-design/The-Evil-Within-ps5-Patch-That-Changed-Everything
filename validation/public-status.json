@@ -1,12 +1,12 @@
 {
-  "collection_version": "version-2.1",
+  "collection_version": "version-2.2",
   "publication_date": "2026-11-29",
   "game_version": "01.06",
   "title_ids": [
     "CUSA00203",
     "CUSA01190"
   ],
-  "latest_option_count": 14,
+  "latest_option_count": 15,
   "reference_setup": {
     "console": "PS5 Pro",
     "firmware": "13.20",
@@ -15,11 +15,12 @@
   "status": {
     "visuals": "Existing accepted visual features retained; not a full-game certification.",
     "resolution_1620": "New output/UI mode passed local checks; console behavior remains unverified.",
-    "colors": "All-hue enhancement, bright shoulder and softer bloom; native contrast, no added character fill.",
+    "colors": "Reduced bloom and softer bright highlights. Uses native scene contrast.",
     "audio": "Expanded cutscene-family startup protection. Prior SFX/menu and 47-selection behavior retained; not a universal audio fix.",
     "blood": "Exact 2.0 payload retained. Added streak coverage and Hong Kong resources still lack separate complete console confirmation.",
     "intro": "Existing user-confirmed Skip Intro Logo retained.",
-    "weapon_wheel_keys": "Previously deferred; not changed in this release."
+    "weapon_wheel_keys": "Previously deferred; not changed in this release.",
+    "screen_grain": "Optional layer removal verified locally on both regional builds."
   },
   "required_restart": "Fully close and restart after changing XML or options.",
   "limits": [
@@ -28,7 +29,7 @@
     "Historical local CPU checks do not establish full console compatibility."
   ],
   "releases": {
-    "CUSA00203": "tew-cusa00203-version-2.1",
-    "CUSA01190": "tew-cusa01190-version-2.1"
+    "CUSA00203": "tew-cusa00203-version-2.2",
+    "CUSA01190": "tew-cusa01190-version-2.2"
   }
 }

@@ -1,0 +1,153 @@
+{
+  "name": "Screen Grain Off",
+  "note": "Remove post-process grain and lens dirt.",
+  "writes": [
+    {
+      "address": "0x616abe",
+      "before": "c5fa10842440010000",
+      "replacement": "c5f857c00f1f440000"
+    },
+    {
+      "address": "0x6d795b",
+      "before": "6666663e",
+      "replacement": "00000000"
+    },
+    {
+      "address": "0x6d7963",
+      "before": "c3f5283e",
+      "replacement": "00000000"
+    },
+    {
+      "address": "0x6d796b",
+      "before": "3333333e",
+      "replacement": "00000000"
+    },
+    {
+      "address": "0x6d6d63",
+      "before": "480fbf4302",
+      "replacement": "e84d30efff"
+    },
+    {
+      "address": "0x5c9db5",
+      "before": "9090909090909090909090906666666666662e0f1f84000000",
+      "replacement": "480fbf43029c5152483dfe1f00000f87da689000e9d6d40600"
+    },
+    {
+      "address": "0x6372a4",
+      "before": "6666662e0f1f840000000000906666666666662e0f1f840000000000",
+      "replacement": "488b0d8555e7014885c90f84ef938900488b91901a0000e973f33100"
+    },
+    {
+      "address": "0x956633",
+      "before": "666666662e0f1f840000000000906666666666662e0f1f",
+      "replacement": "4885d20f84891902003b42700f8449b22d00e97b190200"
+    },
+    {
+      "address": "0x977fc5",
+      "before": "66662e0f1f840000000000906666666666662e0f1f840000",
+      "replacement": "488b91981a00004885d20f84f6730d003b4270e9e8730d00"
+    },
+    {
+      "address": "0xa4f3c5",
+      "before": "66662e0f1f840000000000906666666666662e0f1f840000000000",
+      "replacement": "0f84c3241e00488b91500700004885d20f84c8124800e9a5241e00"
+    },
+    {
+      "address": "0xc31885",
+      "before": "66662e0f1f840000000000906666666666662e0f1f8400",
+      "replacement": "3b42700f8515ee29004889c148c1e10431d2e9fded2900"
+    },
+    {
+      "address": "0xed0699",
+      "before": "0f1f800000000090666666666666",
+      "replacement": "4989540f604189540f685a599dc3"
+    }
+  ],
+  "source_sha256": "27c703f45abc494e3b7ade32c7c0eaf29466ca63781d7e7f35d467cd7f262dfa",
+  "release_bases": {
+    "CUSA00203": "8971f6578c900a3319818ac9a1c8278d4e9fe87b430ab79a0fa0bfef8206d46d",
+    "CUSA01190": "3e33865162694e5d8cea5f55c6828f4648a2cfa17949c4dee6df392b30bd3d76"
+  },
+  "native_windows": {
+    "registry_owner": {
+      "start": "0x664a3f",
+      "end": "0x664a5c",
+      "sha256": "3bbfe2657168c3b8439243b0485c47936675b7e69c054718ecbe3f40421b51ed"
+    },
+    "scene_noise_slot": {
+      "start": "0x576241",
+      "end": "0x5762c9",
+      "sha256": "7def28a715d7b7a1ac27a4c57916d51377540dcb55664d9cfe566f7b2f379fa1"
+    },
+    "lens_dirt_slot": {
+      "start": "0x5762e1",
+      "end": "0x576369",
+      "sha256": "828b409383f984b88035b0c3fcd8e6e8ccd6be12fdcba8018d537ee62549edda"
+    },
+    "runtime_noise_slot": {
+      "start": "0x566c01",
+      "end": "0x566c89",
+      "sha256": "bc230ca3ce51259c56fc3db5345fb6253ff8483402dc0f34d0f9fc947df3a99c"
+    },
+    "slider_upload": {
+      "start": "0x616a96",
+      "end": "0x616acc",
+      "sha256": "5bd3333739887628f799872550f253a81654df529a5b746f2f165e19cd7898cf"
+    },
+    "native_noise_override_selection": {
+      "start": "0x616c6d",
+      "end": "0x616ce7",
+      "sha256": "f044da99ec154deff7a18fad40b9356862f10cb87dd5c6af696f3bcd18cdabce"
+    },
+    "slider_sink": {
+      "start": "0x6d9a80",
+      "end": "0x6d9b6b",
+      "sha256": "4a01e111c3d68bb7df7bde8f3b6c4e3fba025d513010ffc6f9e30daae98aab1b"
+    },
+    "authored_noise_override": {
+      "start": "0x6d78d0",
+      "end": "0x6d79d0",
+      "sha256": "67bd56c5d4698e46029c6aef4a7125f4bc1aab7c6747465d265339c5a0ad6869"
+    },
+    "scope_application_and_tracking": {
+      "start": "0x6d6ce0",
+      "end": "0x6d6d85",
+      "sha256": "6a9f5ba5bdb92e89ad20e02e0fff5a2cc79af535b7481291e36968fbd8a89211"
+    },
+    "scope_restore": {
+      "start": "0x6d6df0",
+      "end": "0x6d6f20",
+      "sha256": "c398677376abb11750dc6b60aeefb89c54cfcd9624cd4fa49bfa97b19ddd3c47"
+    }
+  },
+  "shader_paths": [
+    {
+      "name": "postprocess",
+      "decl_sha256": "68509730d9dbb5069a1b1e0f6cacb7d0ace7a010ba1a8a27b506e7345cae90a8",
+      "uses_slider": true
+    },
+    {
+      "name": "postprocessblurhq",
+      "decl_sha256": "ce8314169880709f9e2ea2c50973a42a589e1b41a5c0d0c4c145557de5bac44b",
+      "uses_slider": false
+    },
+    {
+      "name": "postprocessblurhqdlc",
+      "decl_sha256": "26b9b9c32ab3ce98b4c6023b7dbd761c845ce80b37e0fea5f5f6c041bc3a1900",
+      "uses_slider": false
+    },
+    {
+      "name": "postprocessgameeffects",
+      "decl_sha256": "49920cbabe1cc143f89ccc0073e46028bd5b5a5eaf63ce10c9d37d1e0d758ed7",
+      "uses_slider": false
+    },
+    {
+      "name": "postprocessgameeffectsdlc",
+      "decl_sha256": "9ac4362863dbc0bcbcd7cf94a65a3ec51f715f312627105b210c9276d0f5e648",
+      "uses_slider": false
+    }
+  ],
+  "authored_overlay_change": "Clears RGB of noise, lens dirt and grain override. Leaves fade, vignette, world particles and bloom code intact.",
+  "engine_checks": "Both 1.06 executables checked at every write and native path.",
+  "gpu_executed": false
+}
