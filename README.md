@@ -1,60 +1,96 @@
 # The Evil Within — PS5 Patch
 
-**version-2.2 · CUSA00203 / CUSA01190 · Game update 1.06 · 15 options**
-
-《恶灵附身》PS4 版画质与声音补丁，主要在 PS5 Pro + NeoEnabler 环境开发。
-Visual and audio patches for the PS4 edition, developed primarily on PS5 Pro with NeoEnabler.
-
-**[下载 / Download version-2.2](https://github.com/zhouwenhao20011128-design/The-Evil-Within-ps5-Patch-That-Changed-Everything/releases/tag/version-2.2)**
-
-[CUSA00203.xml](https://github.com/zhouwenhao20011128-design/The-Evil-Within-ps5-Patch-That-Changed-Everything/releases/download/version-2.2/CUSA00203.xml) · [CUSA01190.xml 港版 / Hong Kong](https://github.com/zhouwenhao20011128-design/The-Evil-Within-ps5-Patch-That-Changed-Everything/releases/download/version-2.2/CUSA01190.xml)
-
-## 中文
-
-### 安装
-
-1. 确认游戏编号为 **CUSA00203 或 CUSA01190**、更新版本为 **1.06**，并已安装可用的 NeoEnabler。
-2. 完全退出游戏，用 File Manager 将对应 XML **覆盖**到 `/data/user/patches/xml_orbis/`。保留文件名，直接替换整个文件。
-3. 刷新补丁列表，按需勾选 **Color & Lighting** 和 **Screen Grain Off**。**分辨率和帧率各最多选一项**。
-4. 启动游戏。以后更改补丁也需完全退出并重启，无需替换游戏文件。
-
-### 2.2 更新
-
-**Color & Lighting** 进一步压低灯光光晕和刺眼高光。新增 **Screen Grain Off**，关闭部分画面效果在内置颗粒滑条归零后仍会叠加的屏幕颗粒和镜头污渍。[更新说明](releases/version-2.2.md)
-
-40 帧模式需要实际 **120 Hz** 输出。2.2 的两项画面改动已通过本地检查，实机观感待确认。
+[English](#english) · [简体中文](#简体中文)
 
 ## English
 
-### Install
+A community patch collection for the PS4 edition of *The Evil Within* on PS5 Pro with NeoEnabler. It includes higher resolutions with HUD fixes, 40/60/120 FPS options, picture and audio fixes, and an optional intro-logo skip.
 
-1. Use **CUSA00203 or CUSA01190, update 1.06**, with a working NeoEnabler setup.
-2. Fully close the game. Use File Manager to **replace** the matching XML in `/data/user/patches/xml_orbis/`. Keep its filename and replace the whole file.
-3. Refresh the list and enable **Color & Lighting** and **Screen Grain Off** as desired. Choose at most **one resolution and one FPS option**.
-4. Launch the game. Fully restart after any patch change; no game-file replacement is needed.
+### Compatibility and downloads
 
-### What's new in 2.2
+**Game update 1.06** · **version-2.2** · **15 options**
 
-**Color & Lighting** further reduces bright highlights and bloom. **Screen Grain Off** disables grain and lens dirt that can remain in some effects when the in-game grain slider is at zero. [Release notes](releases/version-2.2.md)
+Download the XML that matches your game ID. The release page also has ZIP packages and checksums. [CUSA00203.xml] · [CUSA01190.xml (Hong Kong)] · [GitHub Release]
 
-40 FPS requires **120 Hz** output. Both 2.2 changes passed offline checks and are awaiting PS5 visual confirmation.
+Reference setup used for development and testing was PS5 Pro firmware 13.20 with NeoEnabler 0.7.0.
 
-## 选项 / Options
+### Installation
 
-| Option | 功能 / Effect |
+1. Confirm the game ID and update version, then fully close the game.
+2. In NeoEnabler's File Manager, copy the matching XML to `/data/user/patches/xml_orbis/`. Keep its filename and replace the existing XML for that ID.
+3. Refresh the game list and enable the options you want. Choose **at most one resolution and one frame-rate option**.
+4. Launch the game. Fully close and relaunch it after changing the XML or any option.
+
+### Patch options
+
+| NeoEnabler option | What it does |
 | --- | --- |
-| `1440p / 1620p / 1800p / 4K + UI Fix` | 提高输出分辨率并修复 UI；需 Pro，4K 另需 8 GiB / Higher output resolution with UI fixes; Pro required, plus 8 GiB for 4K. |
-| `40 FPS (60/120 FPS Off)` | 40 帧目标，需 120 Hz / 40 FPS target; needs 120 Hz. |
-| `60 FPS Unlock` / `120 FPS Unlock` | 解锁帧率；120 档需 120 Hz / Unlock FPS; the 120 mode needs 120 Hz. |
-| `Motion Blur Off` | 关闭动态模糊 / Disable motion blur. |
-| `Distance Blur Off` | 消除远景景深模糊 / Remove distant depth-of-field blur. |
-| `SMAA Anti-Aliasing` | 改善锯齿，第五章密室自动切换 FXAA / Smoother edges; automatic FXAA in the Chapter 5 puzzle area. |
-| `Blood Flicker Fix - Extended` | 减少血液闪烁，含扩展血迹类型 / Reduce blood flicker with extra blood-streak coverage. |
-| `Color & Lighting` | 增强色彩、降低光晕并柔化亮部 / Richer colors, dimmer bloom and softer highlights. |
-| `Audio FIX and improve` | 改善音效及过场声音启动，47 项声音筛选上限 / Improve SFX and cutscene startup; 47-sound selection limit. |
-| `Skip Intro Logo` | 跳过启动 Tango 标志 / Skip the startup Tango logo. |
-| `Screen Grain Off` | 关闭残留屏幕颗粒和镜头污渍 / Remove residual screen grain and lens dirt. |
+| `1440p + UI Fix` | 2560×1440 with HUD and weapon-wheel fixes. Requires Pro mode. |
+| `1620p + UI Fix` | 2880×1620 with UI fixes. Requires Pro mode. Experimental. |
+| `1800p + UI Fix` | 3200×1800 with UI fixes. Requires Pro mode. |
+| `4K + UI Fix` | 3840×2160 with UI fixes. Requires Pro and 8 GiB modes. |
+| `40 FPS (60/120 FPS Off)` | Targets 40 FPS. Requires 120 Hz output. |
+| `60 FPS Unlock` | Raises the frame-rate ceiling to 60 FPS. |
+| `120 FPS Unlock` | Raises the frame-rate ceiling to 120 FPS. Requires 120 Hz output. |
+| `Motion Blur Off` | Disables camera and object motion blur. |
+| `Distance Blur Off` | Removes distant depth-of-field blur. |
+| `SMAA Anti-Aliasing` | Smooths edges and switches to FXAA in the Chapter 5 puzzle area. |
+| `Blood Flicker Fix - Extended` | Reduces blood flicker, including on additional bloodstain types. |
+| `Color & Lighting` | Enriches color and softens bloom and harsh highlights while preserving scene contrast. |
+| `Audio FIX and improve` | Improves sound effects and in-engine cutscene audio startup. Raises the sound-selection limit to 47. |
+| `Skip Intro Logo` | Skips the Tango logo at startup. |
+| `Screen Grain Off` | Removes post-processing grain and lens-dirt overlays, including those intentionally added to scenes. |
 
-仅支持上述游戏编号和版本；不要叠加旧实验 XML。 / Only the listed game IDs and update are supported; do not stack older experimental XMLs.
+Frame rates vary by scene. Both regional XMLs passed offline checks. Some scenes and DLC still need console verification. [Release notes][GitHub Release]
 
-Thanks to [gasb07 / NeoEnabler](https://github.com/gasb07/NeoEnabler) and the [issue #46 community](https://github.com/gasb07/NeoEnabler/issues/46). 非官方社区补丁 / Unofficial community patch. [LICENSE](LICENSE) · [NOTICE](NOTICE)
+Unofficial community patches. Thanks to the NeoEnabler contributors and the players who reported and tested issues. [NeoEnabler] · [Issue #46] · [License](LICENSE) · [Credits](NOTICE)
+
+## 简体中文
+
+《恶灵附身》PS4 版的社区补丁合集，供在 PS5 Pro 上使用 NeoEnabler 的玩家安装。包含高分辨率与界面修复、40／60／120 帧选项、画面与声音修复，以及跳过启动标志。
+
+### 兼容版本与下载
+
+**游戏更新 1.06** · **version-2.2** · **15 个选项**
+
+按游戏编号下载对应的 XML。发布页也提供 ZIP 安装包和校验清单。 [CUSA00203.xml] · [CUSA01190.xml 港版] · [GitHub 发布页][GitHub Release]
+
+开发和测试所用环境为 PS5 Pro 13.20 固件及 NeoEnabler 0.7.0。
+
+### 安装
+
+1. 确认游戏编号与更新版本，然后完全退出游戏。
+2. 在 NeoEnabler 的 File Manager 中，将对应 XML 复制到 `/data/user/patches/xml_orbis/`。保留文件名，覆盖同编号的旧 XML。
+3. 刷新游戏列表，按需勾选。**分辨率和帧率各最多选一项**。
+4. 启动游戏。更换 XML 或调整选项后，都要完全退出并重新启动游戏。
+
+### 补丁选项
+
+| NeoEnabler 选项 | 功能 |
+| --- | --- |
+| `1440p + UI Fix` | 2560×1440，含 HUD 和武器轮盘修复。需 Pro 模式。 |
+| `1620p + UI Fix` | 2880×1620，含 UI 修复。需 Pro 模式，仍为实验档位。 |
+| `1800p + UI Fix` | 3200×1800，含 UI 修复。需 Pro 模式。 |
+| `4K + UI Fix` | 3840×2160，含 UI 修复。需 Pro 和 8 GiB 模式。 |
+| `40 FPS (60/120 FPS Off)` | 以 40 帧为目标。需实际 120 Hz 输出。 |
+| `60 FPS Unlock` | 将帧率上限提高到 60 帧。 |
+| `120 FPS Unlock` | 将帧率上限提高到 120 帧。需实际 120 Hz 输出。 |
+| `Motion Blur Off` | 关闭镜头和物体动态模糊。 |
+| `Distance Blur Off` | 去除远景景深模糊。 |
+| `SMAA Anti-Aliasing` | 改善锯齿，在第五章密室区域自动切换为 FXAA。 |
+| `Blood Flicker Fix - Extended` | 减少血迹闪烁，覆盖更多血迹类型。 |
+| `Color & Lighting` | 增强色彩，压低泛光和刺眼高光，保留场景对比度。 |
+| `Audio FIX and improve` | 改善音效及游戏内过场的声音启动，将声音筛选上限提高到 47 项。 |
+| `Skip Intro Logo` | 跳过启动时的 Tango 标志。 |
+| `Screen Grain Off` | 去除后处理的屏幕颗粒与镜头污渍，包括场景刻意添加的同类效果。 |
+
+实际帧率随场景负载变化。两区 XML 均通过本地检查，部分场景和 DLC 仍待实机验证。 [更新说明][GitHub Release]
+
+本项目为非官方社区补丁。感谢 NeoEnabler 的贡献者，以及参与反馈和测试的玩家。 [NeoEnabler] · [Issue #46] · [许可证](LICENSE) · [致谢](NOTICE)
+
+[CUSA00203.xml]: https://github.com/zhouwenhao20011128-design/The-Evil-Within-ps5-Patch-That-Changed-Everything/releases/download/version-2.2/CUSA00203.xml
+[CUSA01190.xml (Hong Kong)]: https://github.com/zhouwenhao20011128-design/The-Evil-Within-ps5-Patch-That-Changed-Everything/releases/download/version-2.2/CUSA01190.xml
+[CUSA01190.xml 港版]: https://github.com/zhouwenhao20011128-design/The-Evil-Within-ps5-Patch-That-Changed-Everything/releases/download/version-2.2/CUSA01190.xml
+[GitHub Release]: https://github.com/zhouwenhao20011128-design/The-Evil-Within-ps5-Patch-That-Changed-Everything/releases/tag/version-2.2
+[NeoEnabler]: https://github.com/gasb07/NeoEnabler
+[Issue #46]: https://github.com/gasb07/NeoEnabler/issues/46
