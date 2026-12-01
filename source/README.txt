@@ -1,4 +1,11 @@
-Version-2.5 source excerpts / 2.5 补丁源码节选
+Patch source excerpts / 补丁源码节选
+
+version-3.0-final/ contains the FSR 1 runtime excerpts, the haystack matcher
+and loader hooks, and the local footstep and flame hooks. The FSR 1 vendor
+headers and their license are in version-3.0-final/fsr1/vendor/. These are
+source excerpts. The regional XMLs contain the linked patch addresses.
+
+Version-2.5 excerpts
 
 tew_lantern_lighting_r01.S and tew_fixture_lighting.S/.c tune the oil lamp,
 candle emission, and selected bulb and corridor glow. The generated header

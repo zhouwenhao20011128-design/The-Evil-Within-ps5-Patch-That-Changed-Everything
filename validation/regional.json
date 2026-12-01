@@ -1,17 +1,19 @@
 {
-  "version": "version-2.5",
+  "version": "version-3.0-final",
   "checks": [
     {
       "title": "CUSA00203",
-      "xml_sha256": "3f5726d80eb0c79d95f06afb480b5c6cd6f8cc778b2c90b868856d302fbbe2e1",
-      "options": 14,
-      "parser": "PASS CUSA00203: 14 options; initial 9 active; version gates, IDs, toggles, display/memory requirements"
+      "xml_sha256": "0a904fdcbc13214a63bb2d3105b4af90b57fefdbcd3851e25c6fe187222fed65",
+      "options": 16,
+      "parser": "PASS CUSA00203: 16 stable IDs and bilingual notes, resolution/FPS requirements intact",
+      "notes_only": true
     },
     {
       "title": "CUSA01190",
-      "xml_sha256": "51cc66ebf83bcf58c42f53f0f500b059f5f6eff2833362b375e6e6e66afb5bd6",
-      "options": 14,
-      "parser": "PASS CUSA01190: 14 options; initial 9 active; version gates, IDs, toggles, display/memory requirements"
+      "xml_sha256": "e22461598dd03def23755af9ab066433dc643793a722e1c08fe9bd014004e61f",
+      "options": 16,
+      "parser": "PASS CUSA01190: 16 stable IDs and bilingual notes, resolution/FPS requirements intact",
+      "notes_only": true
     }
   ]
 }

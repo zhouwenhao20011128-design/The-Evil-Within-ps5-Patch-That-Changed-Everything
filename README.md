@@ -4,11 +4,11 @@
 
 ## English
 
-A community patch collection for the PS4 edition of *The Evil Within* on PS5 Pro with NeoEnabler. It includes higher resolutions with HUD fixes, 40/60/120 FPS options, picture and audio fixes, and an optional intro-logo skip.
+A community patch collection for the PS4 edition of *The Evil Within* on PS5 Pro with NeoEnabler. It includes resolution and HUD options, 40/60/120 FPS options, and picture, audio and startup fixes.
 
 ### Compatibility and downloads
 
-**Game update 1.06** · **version-2.5** · **14 options**
+**Game update 1.06** · **version-3.0-final** · **16 options**
 
 Download the XML that matches your game ID. The release page also has ZIP packages and checksums. [CUSA00203.xml] · [CUSA01190.xml (Hong Kong)] · [GitHub Release]
 
@@ -18,29 +18,40 @@ Reference setup used for development and testing was PS5 Pro firmware 13.20 with
 
 1. Confirm the game ID and update version, then fully close the game.
 2. In NeoEnabler's File Manager, copy the matching XML to `/data/user/patches/xml_orbis/`. Keep its filename and replace the existing XML for that ID.
-3. Refresh the game list and enable the options you want. Choose **at most one resolution and one frame-rate option**.
+3. Refresh the game list and enable the options you want. Choose **at most one resolution and one frame-rate option**. Reselect a resolution if you were using a removed Full Height profile. Turn off in-game letterboxing for fullscreen play.
 4. Launch the game. Fully close and relaunch it after changing the XML or any option.
 
-### Patch options
+### Resolution options
+
+The main scene size is the internal render size. Game output is the frame size after composition. The four UI Fix profiles use the game's compositor and include HUD and weapon-wheel fixes.
+
+| NeoEnabler option | Main scene | Game output | Required mode |
+| --- | ---: | ---: | --- |
+| `1440p + UI Fix` | 2560×1024 | 2560×1440 | Pro |
+| `1620p + UI Fix` | 2880×1152 | 2880×1620 | Pro · experimental |
+| `1800p + UI Fix` | 3200×1280 | 3200×1800 | Pro |
+| `4K + UI Fix` | 3840×1536 | 3840×2160 | Pro + 8 GiB |
+| `FSR 1 Ultra Quality - 2954x1662 to 4K (Test)` | 2954×1662 | 3840×2160 | Pro + 8 GiB · experimental |
+
+FSR Ultra Quality is the only FSR preset in this release. It adds EASU upscaling and RCAS sharpening and includes 4K HUD mapping. Keep in-game letterboxing off for this option. [AMD FSR 1]
+
+### Frame rate and other options
 
 | NeoEnabler option | What it does |
 | --- | --- |
-| `1440p + UI Fix` | 2560×1440 with HUD and weapon-wheel fixes. Requires Pro mode. |
-| `1620p + UI Fix` | 2880×1620 with UI fixes. Requires Pro mode. Experimental. |
-| `1800p + UI Fix` | 3200×1800 with UI fixes. Requires Pro mode. |
-| `4K + UI Fix` | 3840×2160 with UI fixes. Requires Pro and 8 GiB modes. |
 | `40 FPS (60/120 FPS Off)` | Targets 40 FPS. Requires 120 Hz output. |
-| `60 FPS Unlock` | Raises the frame-rate ceiling to 60 FPS. |
-| `120 FPS Unlock` | Raises the frame-rate ceiling to 120 FPS. Requires 120 Hz output. |
+| `60 FPS Unlock` | Allows up to 60 FPS. Actual frame rate varies by scene. |
+| `120 FPS Unlock` | Allows up to 120 FPS. Requires 120 Hz output. |
 | `Motion Blur Off` | Disables camera and object motion blur. |
 | `Distance Blur Off - Late Composite` | Removes distant depth-of-field blur during final composition. |
-| `SMAA + Native FXAA` | Smooths edges with both passes and uses FXAA alone in the Chapter 5 puzzle area. |
-| `Blood Flicker Fix - Extended` | Reduces blood flicker, including on additional bloodstain types. |
-| `Color & Lighting` | Enriches color and softens highlights, bloom, lit fog, light shafts and selected lamp glows. |
-| `Audio FIX and improve` | Improves sound effects and in-engine cutscene audio startup. Allows up to 47 selected sounds and corrects the surface type of the half-soak blood material. |
+| `SMAA + Native FXAA` | Smooths edges with both passes. Uses FXAA alone in the Chapter 5 puzzle area. May soften the image. |
+| `Blood Flicker Fix - Extended` | Reduces flicker on supported bloodstains and streaks. |
+| `Color & Lighting` | Enriches color and softens highlights and glow. Tones down the oil lamp wick, selected flames and the riverside bulb. |
+| `Audio FIX and improve` | Improves sound startup and footsteps on selected Chapter 3 stains. Sets the active sound selection limit to 36. |
 | `Skip Intro Logo` | Skips the Tango logo at startup. |
+| `Haystack Fire Performance (Test)` | Reduces ignition smoke by 60% and sparks by 50% from stock. Sets ground fire to 150 particles and disables the haystack firelight's cast shadows on matching assets. |
 
-Frame rates vary by scene. Both regional XMLs passed offline checks. Some scenes and DLC still need console verification. [Release notes][GitHub Release]
+Both regional XMLs passed offline checks. FSR performance and the latest haystack changes await console testing. Haystack tuning in CUSA01190 applies when the asset matches the verified CUSA00203 fingerprint. [Release notes][GitHub Release]
 
 Unofficial community patches. Thanks to the NeoEnabler contributors and the players who reported and tested issues. [NeoEnabler] · [Issue #46] · [License](LICENSE) · [Credits](NOTICE)
 
@@ -50,7 +61,7 @@ Unofficial community patches. Thanks to the NeoEnabler contributors and the play
 
 ### 兼容版本与下载
 
-**游戏更新 1.06** · **version-2.5** · **14 个选项**
+**游戏更新 1.06** · **version-3.0-final** · **16 个选项**
 
 按游戏编号下载对应的 XML。发布页也提供 ZIP 安装包和校验清单。 [CUSA00203.xml] · [CUSA01190.xml 港版] · [GitHub 发布页][GitHub Release]
 
@@ -60,35 +71,47 @@ Unofficial community patches. Thanks to the NeoEnabler contributors and the play
 
 1. 确认游戏编号与更新版本，然后完全退出游戏。
 2. 在 NeoEnabler 的 File Manager 中，将对应 XML 复制到 `/data/user/patches/xml_orbis/`。保留文件名，覆盖同编号的旧 XML。
-3. 刷新游戏列表，按需勾选。**分辨率和帧率各最多选一项**。
+3. 刷新游戏列表，按需勾选。**分辨率和帧率各最多选一项**。如果之前使用已移除的 Full Height 档，请重新选择分辨率。全屏游玩时关闭游戏内黑边。
 4. 启动游戏。更换 XML 或调整选项后，都要完全退出并重新启动游戏。
 
-### 补丁选项
+### 分辨率选项
+
+主场景尺寸是游戏内部渲染尺寸，游戏输出是合成后的画面尺寸。四个 UI Fix 档使用游戏原有合成，包含 HUD 和武器轮盘修复。
+
+| NeoEnabler 选项 | 主场景 | 游戏输出 | 所需模式 |
+| --- | ---: | ---: | --- |
+| `1440p + UI Fix` | 2560×1024 | 2560×1440 | Pro |
+| `1620p + UI Fix` | 2880×1152 | 2880×1620 | Pro · 实验档 |
+| `1800p + UI Fix` | 3200×1280 | 3200×1800 | Pro |
+| `4K + UI Fix` | 3840×1536 | 3840×2160 | Pro + 8 GiB |
+| `FSR 1 Ultra Quality - 2954x1662 to 4K (Test)` | 2954×1662 | 3840×2160 | Pro + 8 GiB · 实验档 |
+
+本版 FSR 只提供超高质量档，使用 EASU 放大、RCAS 锐化和 4K HUD 映射。启用此档时关闭游戏内黑边。 [AMD FSR 1]
+
+### 帧率与其他选项
 
 | NeoEnabler 选项 | 功能 |
 | --- | --- |
-| `1440p + UI Fix` | 2560×1440，含 HUD 和武器轮盘修复。需 Pro 模式。 |
-| `1620p + UI Fix` | 2880×1620，含 UI 修复。需 Pro 模式，仍为实验档位。 |
-| `1800p + UI Fix` | 3200×1800，含 UI 修复。需 Pro 模式。 |
-| `4K + UI Fix` | 3840×2160，含 UI 修复。需 Pro 和 8 GiB 模式。 |
 | `40 FPS (60/120 FPS Off)` | 以 40 帧为目标。需实际 120 Hz 输出。 |
-| `60 FPS Unlock` | 将帧率上限提高到 60 帧。 |
-| `120 FPS Unlock` | 将帧率上限提高到 120 帧。需实际 120 Hz 输出。 |
+| `60 FPS Unlock` | 最高允许 60 帧，实际帧率随场景变化。 |
+| `120 FPS Unlock` | 最高允许 120 帧，需实际 120 Hz 输出。 |
 | `Motion Blur Off` | 关闭镜头和物体动态模糊。 |
 | `Distance Blur Off - Late Composite` | 在最终合成时去除远景景深模糊。 |
-| `SMAA + Native FXAA` | 同时使用 SMAA 和原生 FXAA 平滑边缘，第五章密室区回退到 FXAA。 |
-| `Blood Flicker Fix - Extended` | 减少血迹闪烁，覆盖更多血迹类型。 |
-| `Color & Lighting` | 增强色彩，柔化高光、泛光、受光雾气、光束和选定灯具的发光。 |
-| `Audio FIX and improve` | 改善音效及游戏内过场的声音启动，将声音筛选上限设为 47，并修正特定半浸血迹的地面类型。 |
+| `SMAA + Native FXAA` | 结合 SMAA 与 FXAA 平滑边缘。第五章密室区使用 FXAA，画面可能更柔和。 |
+| `Blood Flicker Fix - Extended` | 减轻已覆盖的血迹和血丝闪烁。 |
+| `Color & Lighting` | 增强色彩、柔化高光和泛光，减弱油灯灯芯、选定火焰和河边小灯泡的眩光。 |
+| `Audio FIX and improve` | 改善声音起播和第三章部分血迹的脚步声，声音筛选上限为 36 路。 |
 | `Skip Intro Logo` | 跳过启动时的 Tango 标志。 |
+| `Haystack Fire Performance (Test)` | 匹配的草垛点火时，主烟雾较原版减 60%，火星减 50%，贴地火焰设为 150，同时关闭草垛火光投影。 |
 
-实际帧率随场景负载变化。两区 XML 均通过本地检查，部分场景和 DLC 仍待实机验证。 [更新说明][GitHub Release]
+双区 XML 通过离线检查，FSR 性能和草垛最新调整待实机验证。港版草垛资源匹配美版已核对的指纹时才会应用调整。 [更新说明][GitHub Release]
 
 本项目为非官方社区补丁。感谢 NeoEnabler 的贡献者，以及参与反馈和测试的玩家。 [NeoEnabler] · [Issue #46] · [许可证](LICENSE) · [致谢](NOTICE)
 
-[CUSA00203.xml]: https://github.com/zhouwenhao20011128-design/The-Evil-Within-ps5-Patch-That-Changed-Everything/releases/download/version-2.5/CUSA00203.xml
-[CUSA01190.xml (Hong Kong)]: https://github.com/zhouwenhao20011128-design/The-Evil-Within-ps5-Patch-That-Changed-Everything/releases/download/version-2.5/CUSA01190.xml
-[CUSA01190.xml 港版]: https://github.com/zhouwenhao20011128-design/The-Evil-Within-ps5-Patch-That-Changed-Everything/releases/download/version-2.5/CUSA01190.xml
-[GitHub Release]: https://github.com/zhouwenhao20011128-design/The-Evil-Within-ps5-Patch-That-Changed-Everything/releases/tag/version-2.5
+[CUSA00203.xml]: https://github.com/zhouwenhao20011128-design/The-Evil-Within-ps5-Patch-That-Changed-Everything/releases/download/version-3.0-final/CUSA00203.xml
+[CUSA01190.xml (Hong Kong)]: https://github.com/zhouwenhao20011128-design/The-Evil-Within-ps5-Patch-That-Changed-Everything/releases/download/version-3.0-final/CUSA01190.xml
+[CUSA01190.xml 港版]: https://github.com/zhouwenhao20011128-design/The-Evil-Within-ps5-Patch-That-Changed-Everything/releases/download/version-3.0-final/CUSA01190.xml
+[GitHub Release]: https://github.com/zhouwenhao20011128-design/The-Evil-Within-ps5-Patch-That-Changed-Everything/releases/tag/version-3.0-final
+[AMD FSR 1]: https://gpuopen.com/fidelityfx-superresolution/
 [NeoEnabler]: https://github.com/gasb07/NeoEnabler
 [Issue #46]: https://github.com/gasb07/NeoEnabler/issues/46

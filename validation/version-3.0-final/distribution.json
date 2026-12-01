@@ -1,0 +1,56 @@
+{
+  "status": "passed",
+  "version": "version-3.0-final",
+  "game_version": "01.06",
+  "options": 16,
+  "source": "version-2.5-haystack-performance-r06",
+  "rollback_version": "version-2.5",
+  "both_regions_offline_check": [
+    {
+      "title": "CUSA00203",
+      "xml_sha256": "0a904fdcbc13214a63bb2d3105b4af90b57fefdbcd3851e25c6fe187222fed65",
+      "options": 16,
+      "parser": "PASS CUSA00203: 16 stable IDs and bilingual notes, resolution/FPS requirements intact",
+      "notes_only": true
+    },
+    {
+      "title": "CUSA01190",
+      "xml_sha256": "e22461598dd03def23755af9ab066433dc643793a722e1c08fe9bd014004e61f",
+      "options": 16,
+      "parser": "PASS CUSA01190: 16 stable IDs and bilingual notes, resolution/FPS requirements intact",
+      "notes_only": true
+    }
+  ],
+  "release_assets": {
+    "CUSA00203.xml": {
+      "sha256": "0a904fdcbc13214a63bb2d3105b4af90b57fefdbcd3851e25c6fe187222fed65",
+      "bytes": 374470
+    },
+    "CUSA01190.xml": {
+      "sha256": "e22461598dd03def23755af9ab066433dc643793a722e1c08fe9bd014004e61f",
+      "bytes": 374470
+    },
+    "tew-cusa00203-version-3.0-final.zip": {
+      "sha256": "61605c7b25a4b5c147a9aa70469b041a51d5f24a09d34cb006f2e4d101f78483",
+      "bytes": 95653
+    },
+    "tew-cusa01190-version-3.0-final.zip": {
+      "sha256": "2e6dcd3f59c652969c5e6b8cb3c54c198388c1a85d998d0eaf65466f39a625de",
+      "bytes": 95657
+    }
+  },
+  "haystack_replay": {
+    "status": "passed",
+    "target_cases": 16,
+    "repeated_cases": 16,
+    "near_match_cases": 16,
+    "bad_length_cases": 48,
+    "null_cases": 16,
+    "non_target_cases": 96,
+    "color_independence_cases": 16,
+    "gpu_executed": false,
+    "spec_sha256": "a46b518a84e866faa85e91b8a47fa0172fa48f5447695e9e0e6baea29afefd58",
+    "console_test_pending": true
+  },
+  "console_test_pending": true
+}

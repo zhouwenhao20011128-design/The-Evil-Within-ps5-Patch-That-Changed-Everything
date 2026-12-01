@@ -1,0 +1,32 @@
+{
+  "status": "passed",
+  "spec_sha256": "a946f0eb95c7da2fda17deeecbe8c5d9a61684fd55a7fb4c37fbdfada0b7e851",
+  "regions": {
+    "CUSA00203": {
+      "xml_sha256": "0a904fdcbc13214a63bb2d3105b4af90b57fefdbcd3851e25c6fe187222fed65",
+      "options": 16,
+      "parser": "PASS CUSA00203: 16 stable IDs and bilingual notes, resolution/FPS requirements intact",
+      "notes_only": true
+    },
+    "CUSA01190": {
+      "xml_sha256": "e22461598dd03def23755af9ab066433dc643793a722e1c08fe9bd014004e61f",
+      "options": 16,
+      "parser": "PASS CUSA01190: 16 stable IDs and bilingual notes, resolution/FPS requirements intact",
+      "notes_only": true
+    }
+  },
+  "haystack_replay": {
+    "status": "passed",
+    "target_cases": 16,
+    "repeated_cases": 16,
+    "near_match_cases": 16,
+    "bad_length_cases": 48,
+    "null_cases": 16,
+    "non_target_cases": 96,
+    "color_independence_cases": 16,
+    "gpu_executed": false,
+    "spec_sha256": "a46b518a84e866faa85e91b8a47fa0172fa48f5447695e9e0e6baea29afefd58",
+    "console_test_pending": true
+  },
+  "console_test_pending": true
+}
