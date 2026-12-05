@@ -1,5 +1,9 @@
 Patch source excerpts / 补丁源码节选
 
+version-3.2/ contains the haystack 0.7 matcher and loader hooks, plus the
+late FXAA adjustment. Its build uses TEW_FXAA_1800P_ONLY. The regional XMLs
+contain the linked patch addresses.
+
 version-3.0-final/ contains the FSR 1 runtime excerpts, the haystack matcher
 and loader hooks, and the local footstep and flame hooks. The FSR 1 vendor
 headers and their license are in version-3.0-final/fsr1/vendor/. These are

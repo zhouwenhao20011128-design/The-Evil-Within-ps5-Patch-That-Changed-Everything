@@ -8,7 +8,7 @@ A community patch collection for the PS4 edition of *The Evil Within* on PS5 Pro
 
 ### Compatibility and downloads
 
-**Game update 1.06** · **version-3.0-final** · **16 options**
+**Game update 1.06** · **version-3.2** · **17 options**
 
 Download the XML that matches your game ID. The release page also has ZIP packages and checksums. [CUSA00203.xml] · [CUSA01190.xml (Hong Kong)] · [GitHub Release]
 
@@ -20,6 +20,8 @@ Reference setup used for development and testing was PS5 Pro firmware 13.20 with
 2. In NeoEnabler's File Manager, copy the matching XML to `/data/user/patches/xml_orbis/`. Keep its filename and replace the existing XML for that ID.
 3. Refresh the game list and enable the options you want. Choose **at most one resolution and one frame-rate option**. Reselect a resolution if you were using a removed Full Height profile. Turn off in-game letterboxing for fullscreen play.
 4. Launch the game. Fully close and relaunch it after changing the XML or any option.
+
+Each ZIP includes the matching 3.0 Final XML in `rollback/`.
 
 ### Resolution options
 
@@ -44,14 +46,15 @@ FSR Ultra Quality is the only FSR preset in this release. It adds EASU upscaling
 | `120 FPS Unlock` | Allows up to 120 FPS. Requires 120 Hz output. |
 | `Motion Blur Off` | Disables camera and object motion blur. |
 | `Distance Blur Off - Late Composite` | Removes distant depth-of-field blur during final composition. |
-| `SMAA + Native FXAA` | Smooths edges with both passes. Uses FXAA alone in the Chapter 5 puzzle area. May soften the image. |
+| `SMAA + Native FXAA` | Standard anti-aliasing option. Uses both passes, with native FXAA alone in the Chapter 5 puzzle area. |
 | `Blood Flicker Fix - Extended` | Reduces flicker on supported bloodstains and streaks. |
 | `Color & Lighting` | Enriches color and softens highlights and glow. Tones down the oil lamp wick, selected flames and the riverside bulb. |
 | `Audio FIX and improve` | Improves sound startup and footsteps on selected Chapter 3 stains. Sets the active sound selection limit to 36. |
 | `Skip Intro Logo` | Skips the Tango logo at startup. |
-| `Haystack Fire Performance (Test)` | Reduces ignition smoke by 60% and sparks by 50% from stock. Sets ground fire to 150 particles and disables the haystack firelight's cast shadows on matching assets. |
+| `Haystack Fire Performance (Test)` | Revision 0.7 lowers ignition smoke from 12 to 6, sparks from 100 to 40, ground fire from 150 to 75, and secondary flare particles from 200 to 50. Both flares are smaller. Burnout smoke drops from 10 to 4 and sparks from 125 to 50. Retains the firelight shadow optimization. |
+| `1800p - Late FXAA Sampling (Test)` | Off by default. Requires `1800p + UI Fix` and `SMAA + Native FXAA`. Uses center sampling in late FXAA only when SMAA is active. Keeps native FXAA in the Chapter 5 puzzle area. |
 
-Both regional XMLs passed offline checks. FSR performance and the latest haystack changes await console testing. Haystack tuning in CUSA01190 applies when the asset matches the verified CUSA00203 fingerprint. [Release notes][GitHub Release]
+Both regional XMLs passed offline checks. The image and performance effects of the late FXAA and haystack changes await PS5 testing, as does FSR performance. Haystack tuning in CUSA01190 applies when the asset matches the verified CUSA00203 fingerprint. [Release notes][GitHub Release]
 
 Unofficial community patches. Thanks to the NeoEnabler contributors and the players who reported and tested issues. [NeoEnabler] · [Issue #46] · [License](LICENSE) · [Credits](NOTICE)
 
@@ -61,7 +64,7 @@ Unofficial community patches. Thanks to the NeoEnabler contributors and the play
 
 ### 兼容版本与下载
 
-**游戏更新 1.06** · **version-3.0-final** · **16 个选项**
+**游戏更新 1.06** · **version-3.2** · **17 个选项**
 
 按游戏编号下载对应的 XML。发布页也提供 ZIP 安装包和校验清单。 [CUSA00203.xml] · [CUSA01190.xml 港版] · [GitHub 发布页][GitHub Release]
 
@@ -73,6 +76,8 @@ Unofficial community patches. Thanks to the NeoEnabler contributors and the play
 2. 在 NeoEnabler 的 File Manager 中，将对应 XML 复制到 `/data/user/patches/xml_orbis/`。保留文件名，覆盖同编号的旧 XML。
 3. 刷新游戏列表，按需勾选。**分辨率和帧率各最多选一项**。如果之前使用已移除的 Full Height 档，请重新选择分辨率。全屏游玩时关闭游戏内黑边。
 4. 启动游戏。更换 XML 或调整选项后，都要完全退出并重新启动游戏。
+
+每区 ZIP 的 `rollback/` 目录附有对应的 3.0 Final XML。
 
 ### 分辨率选项
 
@@ -97,21 +102,22 @@ Unofficial community patches. Thanks to the NeoEnabler contributors and the play
 | `120 FPS Unlock` | 最高允许 120 帧，需实际 120 Hz 输出。 |
 | `Motion Blur Off` | 关闭镜头和物体动态模糊。 |
 | `Distance Blur Off - Late Composite` | 在最终合成时去除远景景深模糊。 |
-| `SMAA + Native FXAA` | 结合 SMAA 与 FXAA 平滑边缘。第五章密室区使用 FXAA，画面可能更柔和。 |
+| `SMAA + Native FXAA` | 正式抗锯齿选项，结合 SMAA 与原生 FXAA。第五章密室区仅使用原生 FXAA。 |
 | `Blood Flicker Fix - Extended` | 减轻已覆盖的血迹和血丝闪烁。 |
 | `Color & Lighting` | 增强色彩、柔化高光和泛光，减弱油灯灯芯、选定火焰和河边小灯泡的眩光。 |
 | `Audio FIX and improve` | 改善声音起播和第三章部分血迹的脚步声，声音筛选上限为 36 路。 |
 | `Skip Intro Logo` | 跳过启动时的 Tango 标志。 |
-| `Haystack Fire Performance (Test)` | 匹配的草垛点火时，主烟雾较原版减 60%，火星减 50%，贴地火焰设为 150，同时关闭草垛火光投影。 |
+| `Haystack Fire Performance (Test)` | 0.7 将点火烟雾从 12 降到 6、火星从 100 降到 40、贴地火从 150 降到 75、副光晕粒子从 200 降到 50。主副光晕均缩小，燃尽烟雾从 10 降到 4、余火星从 125 降到 50。沿用火光投影优化。 |
+| `1800p - Late FXAA Sampling (Test)` | 默认关闭。需同时启用 `1800p + UI Fix` 和 `SMAA + Native FXAA`。仅在 SMAA 生效时让后段 FXAA 使用中心采样。第五章密室区沿用原生 FXAA。 |
 
-双区 XML 通过离线检查，FSR 性能和草垛最新调整待实机验证。港版草垛资源匹配美版已核对的指纹时才会应用调整。 [更新说明][GitHub Release]
+双区 XML 通过离线检查。后段 FXAA 与草垛调整的画面和帧率表现，以及 FSR 的性能，仍待 PS5 实测。港版草垛资源匹配美版已核对的指纹时才会应用调整。 [更新说明][GitHub Release]
 
 本项目为非官方社区补丁。感谢 NeoEnabler 的贡献者，以及参与反馈和测试的玩家。 [NeoEnabler] · [Issue #46] · [许可证](LICENSE) · [致谢](NOTICE)
 
-[CUSA00203.xml]: https://github.com/zhouwenhao20011128-design/The-Evil-Within-ps5-Patch-That-Changed-Everything/releases/download/version-3.0-final/CUSA00203.xml
-[CUSA01190.xml (Hong Kong)]: https://github.com/zhouwenhao20011128-design/The-Evil-Within-ps5-Patch-That-Changed-Everything/releases/download/version-3.0-final/CUSA01190.xml
-[CUSA01190.xml 港版]: https://github.com/zhouwenhao20011128-design/The-Evil-Within-ps5-Patch-That-Changed-Everything/releases/download/version-3.0-final/CUSA01190.xml
-[GitHub Release]: https://github.com/zhouwenhao20011128-design/The-Evil-Within-ps5-Patch-That-Changed-Everything/releases/tag/version-3.0-final
+[CUSA00203.xml]: https://github.com/zhouwenhao20011128-design/The-Evil-Within-ps5-Patch-That-Changed-Everything/releases/download/version-3.2/CUSA00203.xml
+[CUSA01190.xml (Hong Kong)]: https://github.com/zhouwenhao20011128-design/The-Evil-Within-ps5-Patch-That-Changed-Everything/releases/download/version-3.2/CUSA01190.xml
+[CUSA01190.xml 港版]: https://github.com/zhouwenhao20011128-design/The-Evil-Within-ps5-Patch-That-Changed-Everything/releases/download/version-3.2/CUSA01190.xml
+[GitHub Release]: https://github.com/zhouwenhao20011128-design/The-Evil-Within-ps5-Patch-That-Changed-Everything/releases/tag/version-3.2
 [AMD FSR 1]: https://gpuopen.com/fidelityfx-superresolution/
 [NeoEnabler]: https://github.com/gasb07/NeoEnabler
 [Issue #46]: https://github.com/gasb07/NeoEnabler/issues/46

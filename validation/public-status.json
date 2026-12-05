@@ -1,14 +1,14 @@
 {
-  "collection_version": "version-3.0-final",
+  "collection_version": "version-3.2",
   "game_version": "01.06",
   "title_ids": [
     "CUSA00203",
     "CUSA01190"
   ],
-  "latest_option_count": 16,
+  "latest_option_count": 17,
   "color_lighting_version": "1.13",
   "selected_sound_limit": 36,
-  "haystack_version": "0.6",
+  "haystack_version": "0.7",
   "fsr_presets": [
     "Ultra Quality"
   ],
@@ -18,5 +18,18 @@
     1440
   ],
   "console_test_pending": true,
-  "required_restart": "Fully close and relaunch after editing XML or toggling patches."
+  "required_restart": "Fully close and relaunch after editing XML or toggling patches.",
+  "late_fxaa_experiment": {
+    "name": "1800p - Late FXAA Sampling (Test)",
+    "default_enabled": false,
+    "requires": [
+      "1800p + UI Fix",
+      "SMAA + Native FXAA"
+    ],
+    "scene": [
+      3200,
+      1280
+    ],
+    "console_test_pending": true
+  }
 }

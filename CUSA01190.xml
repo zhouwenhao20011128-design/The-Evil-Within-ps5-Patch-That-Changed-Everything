@@ -4381,7 +4381,7 @@
       <Line Type="bytes" Address="0x958b980" Value="0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000005f7465775f726361733134007465775f726361733134000000000000000000000003f21b025f9f5c2a47dfa001010000cc0000000000000000000000000000000000000053686472070001000212000000000000740000020000000048000000ffffffff81000c0020000000000000000400000002000000020000000100000000000000100000000f000000010000000000040301000c000f000000ff03ebbe0a0000007e0480be7e0afebe1003fcbe000108c8010109c8f2040608000008c8010009c8000f80f0020061000004febe700f8cbf0003005e0207025e0f1c00f800010000000081bf0000040301000c00000000004f72625368647207434c000001020000025f9f5c2a47dfa0ef9c2d86010000000000000000000000010000000101000000000000640000000000000000000000020503000000000000000000340000000000000000000000000000003a000000032400000000000046000000550000000338000000000000520000005c00000073616d705f7465785f76696577636f6c6f726d61700073616d705f73746174655f76696577636f6c6f726d617000667261676d656e742e746578636f6f72643000544558434f4f524400726573756c742e68636f6c6f7200286e6f5f6e616d6529000000a1505f574ab195ba" />
     </PatchList>
   </Metadata>
-  <Metadata Title="The Evil Within" Name="Haystack Fire Performance (Test)" Author="TEW local research" PatchVer="0.6" AppVer="01.06" AppElf="eboot.bin" Note="Matched haystacks use less ignition smoke, fewer sparks and less ground fire. Firelight shadows are disabled. | 减少匹配草垛点火时的烟雾、火星和贴地火焰，关闭草垛动态火光投影。">
+  <Metadata Title="The Evil Within" Name="Haystack Fire Performance (Test)" Author="TEW local research" PatchVer="0.7" AppVer="01.06" AppElf="eboot.bin" Note="Haystack ignition counts: smoke 6, sparks 40, ground fire 75, secondary flare 50. Smaller flares and lighter burnout. | 草垛点火烟雾 6、火星 40、贴地火 75、副光晕 50。缩小光晕，减少熄灭时的烟雾和火星。">
     <PatchList>
       <Line Type="bytes" Address="0x77e643" Value="e80e07410090909090" />
       <Line Type="bytes" Address="0x77ee79" Value="e8389e42009090" />
@@ -4408,25 +4408,151 @@
       <Line Type="bytes" Address="0xbb5626" Value="5e5a59589de953140000" />
       <Line Type="bytes" Address="0xbb6a83" Value="488dbdf8faffffc3" />
       <Line Type="bytes" Address="0xbb6b62" Value="909090554889e5e917030000" />
-      <Line Type="bytes" Address="0xbb6e85" Value="4885ff0f94c0e925010000" />
-      <Line Type="bytes" Address="0xbb6fb5" Value="81feda110000e9a3020000" />
-      <Line Type="bytes" Address="0xbb7263" Value="0f95c108c1e9e8000000" />
-      <Line Type="bytes" Address="0xbb7355" Value="0f85482a0000e93145d300" />
-      <Line Type="bytes" Address="0x18eb891" Value="48b825232284e49cf2cbe9c5c02cff" />
-      <Line Type="bytes" Address="0xbb7965" Value="31c9e9a55cd300" />
-      <Line Type="bytes" Address="0x18ed611" Value="48bab301000000010000e932b32cff" />
-      <Line Type="bytes" Address="0xbb8952" Value="0fb6340f4831f0e944000000" />
-      <Line Type="bytes" Address="0xbb89a2" Value="480fafc248ffc1e935010000" />
-      <Line Type="bytes" Address="0xbb8ae3" Value="4881f9da110000e985080000" />
-      <Line Type="bytes" Address="0xbb9374" Value="0f85d8f5ffffe9824dd300" />
-      <Line Type="bytes" Address="0x18ee101" Value="48b9694006fa928f30f5e9b4b52cff" />
-      <Line Type="bytes" Address="0xbb96c4" Value="4839c8e9e6000000" />
-      <Line Type="bytes" Address="0xbb97b2" Value="0f85eb050000e945130000" />
-      <Line Type="bytes" Address="0xbbab02" Value="66c787f80100003132e9029d0000" />
-      <Line Type="bytes" Address="0xbc4812" Value="66c7877b0700003135e9c2470000" />
-      <Line Type="bytes" Address="0xbc8fe2" Value="66c787310f00003130e9340dffff" />
-      <Line Type="bytes" Address="0xbb9d24" Value="c687d110000030e973000000" />
-      <Line Type="bytes" Address="0xbb9da3" Value="5dc3" />
+      <Line Type="bytes" Address="0xbb6e85" Value="4885ffe928010000" />
+      <Line Type="bytes" Address="0xbb6fb5" Value="0f846ec20100e9a3020000" />
+      <Line Type="bytes" Address="0xbb7263" Value="81feda110000e9e7000000" />
+      <Line Type="bytes" Address="0xbb7355" Value="0f84fd150000e905060000" />
+      <Line Type="bytes" Address="0xbb7965" Value="81fe8b0a0000e9e20f0000" />
+      <Line Type="bytes" Address="0xbb8952" Value="0f85d1a8010089f1e9322fd300" />
+      <Line Type="bytes" Address="0x18eb891" Value="48b825232284e49cf2cbe902d12cff" />
+      <Line Type="bytes" Address="0xbb89a2" Value="31d2e9684cd300" />
+      <Line Type="bytes" Address="0x18ed611" Value="49b8b301000000010000e9c3b42cff" />
+      <Line Type="bytes" Address="0xbb8ae3" Value="440fb60c174c31c8e984080000" />
+      <Line Type="bytes" Address="0xbb9374" Value="490fafc048ffc2e944030000" />
+      <Line Type="bytes" Address="0xbb96c4" Value="4839d1e9e6000000" />
+      <Line Type="bytes" Address="0xbb97b2" Value="0f852bf3ffffe94449d300" />
+      <Line Type="bytes" Address="0x18ee101" Value="48b9bf39c8db8af7b469e914bc2cff" />
+      <Line Type="bytes" Address="0xbb9d24" Value="4839c8e977000000" />
+      <Line Type="bytes" Address="0xbb9da3" Value="0f84ac860100e9234ad300" />
+      <Line Type="bytes" Address="0x18ee7d1" Value="48b9694006fa928f30f5e906c32cff" />
+      <Line Type="bytes" Address="0xbbaae6" Value="4839c8e914000000" />
+      <Line Type="bytes" Address="0xbbab02" Value="0f8521870100e948050000" />
+      <Line Type="bytes" Address="0xbbb055" Value="81feda110000e9a5030000" />
+      <Line Type="bytes" Address="0xbbb405" Value="0f851e7e0100e902940000" />
+      <Line Type="bytes" Address="0xbc4812" Value="66c787f80100003620e9c2470000" />
+      <Line Type="bytes" Address="0xbc8fe2" Value="66c7877b0700003735e9743fffff" />
+      <Line Type="bytes" Address="0xbbcf64" Value="b020e989000000" />
+      <Line Type="bytes" Address="0xbbcff4" Value="88877d070000e943fa0000" />
+      <Line Type="bytes" Address="0xbcca42" Value="66c787580a00003530e93506ffff" />
+      <Line Type="bytes" Address="0xbbd085" Value="88875a0a0000e9a6ffffff" />
+      <Line Type="bytes" Address="0xbbd036" Value="66b93230e9147d0000" />
+      <Line Type="bytes" Address="0xbc4d53" Value="66898fec0a0000e935270000" />
+      <Line Type="bytes" Address="0xbc7494" Value="66898fff0a0000e9f4350000" />
+      <Line Type="bytes" Address="0xbcaa94" Value="66898f120b0000e90667ffff" />
+      <Line Type="bytes" Address="0xbc11a6" Value="b134e9e8020000" />
+      <Line Type="bytes" Address="0xbc1495" Value="888f2d0b0000e9657d0000" />
+      <Line Type="bytes" Address="0xbc9205" Value="888f350b0000e9f5050000" />
+      <Line Type="bytes" Address="0xbc9805" Value="888f3d0b0000e946c1ffff" />
+      <Line Type="bytes" Address="0xbc5956" Value="66b93334e985510000" />
+      <Line Type="bytes" Address="0xbcaae4" Value="66898f4d0b0000e902200000" />
+      <Line Type="bytes" Address="0xbccaf2" Value="66898f560b0000e9d6390000" />
+      <Line Type="bytes" Address="0xbd04d4" Value="66898f5f0b0000e9d66dffff" />
+      <Line Type="bytes" Address="0xbc72b6" Value="66b93630e944940000" />
+      <Line Type="bytes" Address="0xbd0703" Value="66898f7d0d0000e9b6beffff" />
+      <Line Type="bytes" Address="0xbcc5c5" Value="88877f0d0000e9c2410000" />
+      <Line Type="bytes" Address="0xbd0792" Value="66898f910d0000e977c5ffff" />
+      <Line Type="bytes" Address="0xbccd15" Value="8887930d0000e9e43b0000" />
+      <Line Type="bytes" Address="0xbd0904" Value="66898fa50d0000e9d4020000" />
+      <Line Type="bytes" Address="0xbd0be4" Value="8887a70d0000e93782ffff" />
+      <Line Type="bytes" Address="0xbc8e26" Value="66b93132e9947e0000" />
+      <Line Type="bytes" Address="0xbd0cc3" Value="66898fc10d0000e9d5160000" />
+      <Line Type="bytes" Address="0xbd23a4" Value="66898fca0d0000e9e2040000" />
+      <Line Type="bytes" Address="0xbd2892" Value="66898fd30d0000e9b882ffff" />
+      <Line Type="bytes" Address="0xbcab56" Value="66b93234e9139a0000" />
+      <Line Type="bytes" Address="0xbd4572" Value="66898fdc0d0000e905080000" />
+      <Line Type="bytes" Address="0xbd4d83" Value="66898fe60d0000e914010000" />
+      <Line Type="bytes" Address="0xbd4ea3" Value="66898ff00d0000e953560000" />
+      <Line Type="bytes" Address="0xbda502" Value="66c787310f00003430e93569ffff" />
+      <Line Type="bytes" Address="0xbd0e45" Value="8887330f0000e9a6b5ffff" />
+      <Line Type="bytes" Address="0xbcc3f6" Value="b030e969120000" />
+      <Line Type="bytes" Address="0xbcd666" Value="b9d1100000e9b65b0000" />
+      <Line Type="bytes" Address="0xbd2455" Value="81fe8b0a0000e9042b0000" />
+      <Line Type="bytes" Address="0xbd4f64" Value="0f85bfe2ffffe9837e0100" />
+      <Line Type="bytes" Address="0xbecdf2" Value="66c7878f0000003420e902660000" />
+      <Line Type="bytes" Address="0xbf3402" Value="66c787420900003530e9c6cffdff" />
+      <Line Type="bytes" Address="0xbd03d6" Value="b020e969210000" />
+      <Line Type="bytes" Address="0xbd2546" Value="b944090000e9d60c0000" />
+      <Line Type="bytes" Address="0xbd3226" Value="88040f5dc3" />
+    </PatchList>
+  </Metadata>
+  <Metadata Title="The Evil Within" Name="1800p - Late FXAA Sampling (Test)" Note="1800p + UI Fix with SMAA enabled. Test the late FXAA taps at one point. | 搭配 1800p + UI Fix 和 SMAA。测试把后置 FXAA 改为中心采样。" Author="TEW local research" PatchVer="0.1" AppVer="01.06" AppElf="eboot.bin">
+    <PatchList>
+      <Line Type="bytes" Address="0x6f0f3c" Value="e815314e00" />
+      <Line Type="bytes" Address="0x6f0fc9" Value="e8f8456f00" />
+      <Line Type="bytes" Address="0xbd4056" Value="488d6424f8e986110000" />
+      <Line Type="bytes" Address="0xbd51e6" Value="e81533b0ffe946010000" />
+      <Line Type="bytes" Address="0xbd5336" Value="488d642408e946010000" />
+      <Line Type="bytes" Address="0xbd5486" Value="9c505152e967c82000" />
+      <Line Type="bytes" Address="0xde1cf6" Value="498b07e968030000" />
+      <Line Type="bytes" Address="0xde2066" Value="f6401a01e9d63ddfff" />
+      <Line Type="bytes" Address="0xbd5e45" Value="0f851bf72000e916da2000" />
+      <Line Type="bytes" Address="0xde3866" Value="498b4708e94224b300" />
+      <Line Type="bytes" Address="0x1915cb1" Value="81b8b0070000800c0005e9852a2cff" />
+      <Line Type="bytes" Address="0xbd8745" Value="0f851bce2000e946bb2000" />
+      <Line Type="bytes" Address="0xde4296" Value="498b06e9e62edfff" />
+      <Line Type="bytes" Address="0xbd7184" Value="488b8870020300e983deffff" />
+      <Line Type="bytes" Address="0xbd5013" Value="480fbf9140280100e9e6042100" />
+      <Line Type="bytes" Address="0xde5506" Value="48c1e204e97340e1ff" />
+      <Line Type="bytes" Address="0xbf9582" Value="48c744106800000000e9d6bf1e00" />
+      <Line Type="bytes" Address="0xde5566" Value="5a59589dc3" />
+      <Line Type="bytes" Address="0xde55c6" Value="488d6424f8e956000000" />
+      <Line Type="bytes" Address="0xde5626" Value="e8a5198fffe956000000" />
+      <Line Type="bytes" Address="0xde5686" Value="488d642408e956000000" />
+      <Line Type="bytes" Address="0xde56e6" Value="9c50498b07e9861a0000" />
+      <Line Type="bytes" Address="0xde7176" Value="f6401a01e9362bdfff" />
+      <Line Type="bytes" Address="0xbd9cb5" Value="0f853eb42100e9b6d92000" />
+      <Line Type="bytes" Address="0xde7676" Value="498b4708e9a208b300" />
+      <Line Type="bytes" Address="0x1917f21" Value="81b8b0070000800c0005e9457b2cff" />
+      <Line Type="bytes" Address="0xbdfa75" Value="0f857e562100e996812000" />
+      <Line Type="bytes" Address="0xde7c16" Value="51525657e907100000" />
+      <Line Type="bytes" Address="0xde8c26" Value="41504151e9d7160000" />
+      <Line Type="bytes" Address="0xdea306" Value="41524153e955e5deff" />
+      <Line Type="bytes" Address="0xbd8864" Value="4881ec18020000e9f61a2100" />
+      <Line Type="bytes" Address="0xdea366" Value="c5fe7f0424e97575dfff" />
+      <Line Type="bytes" Address="0xbe18e5" Value="c5fe7f4c2420e925090000" />
+      <Line Type="bytes" Address="0xbe2215" Value="c5fe7f542440e9254c0000" />
+      <Line Type="bytes" Address="0xbe6e45" Value="c5fe7f5c2460e982820100" />
+      <Line Type="bytes" Address="0xbff0d2" Value="c5fe7fa42480000000e9f24f0500" />
+      <Line Type="bytes" Address="0xc540d2" Value="c5fe7fac24a0000000e982090000" />
+      <Line Type="bytes" Address="0xc54a62" Value="c5fe7fb424c0000000e982ac0000" />
+      <Line Type="bytes" Address="0xc5f6f2" Value="c5fe7fbc24e0000000e9b2d50000" />
+      <Line Type="bytes" Address="0xc6ccb2" Value="c57e7f842400010000e942000000" />
+      <Line Type="bytes" Address="0xc6cd02" Value="c57e7f8c2420010000e942000000" />
+      <Line Type="bytes" Address="0xc6cd52" Value="c57e7f942440010000e972770000" />
+      <Line Type="bytes" Address="0xc744d2" Value="c57e7f9c2460010000e962190000" />
+      <Line Type="bytes" Address="0xc75e42" Value="c57e7fa42480010000e9227f0000" />
+      <Line Type="bytes" Address="0xc7dd72" Value="c57e7fac24a0010000e9f2110000" />
+      <Line Type="bytes" Address="0xc7ef72" Value="c57e7fb424c0010000e9920a0000" />
+      <Line Type="bytes" Address="0xc7fa12" Value="c57e7fbc24e0010000e9e356f5ff" />
+      <Line Type="bytes" Address="0xbd5103" Value="0fae9c2400020000e9b6522100" />
+      <Line Type="bytes" Address="0xdea3c6" Value="498b3ee958000000" />
+      <Line Type="bytes" Address="0xdea426" Value="498b4708e9f4e1deff" />
+      <Line Type="bytes" Address="0xbd8623" Value="440fbf80b2070000e994390100" />
+      <Line Type="bytes" Address="0xbebfc4" Value="0fbf88b0070000e9544b0000" />
+      <Line Type="bytes" Address="0xbf0b24" Value="0fbf90ae070000e934010000" />
+      <Line Type="bytes" Address="0xbf0c64" Value="0fbfb0ac070000e9f6be1f00" />
+      <Line Type="bytes" Address="0xdecb66" Value="e895b98effe9a304dfff" />
+      <Line Type="bytes" Address="0xbdd013" Value="0fae942400020000e976fd2000" />
+      <Line Type="bytes" Address="0xdecd96" Value="c5fe6f0424e975f2dfff" />
+      <Line Type="bytes" Address="0xbec015" Value="c5fe6f4c2420e9c5a70600" />
+      <Line Type="bytes" Address="0xc567e5" Value="c5fe6f542440e9f5030000" />
+      <Line Type="bytes" Address="0xc56be5" Value="c5fe6f5c2460e902a20200" />
+      <Line Type="bytes" Address="0xc80df2" Value="c5fe6fa42480000000e9e2130000" />
+      <Line Type="bytes" Address="0xc821e2" Value="c5fe6fac24a0000000e952250000" />
+      <Line Type="bytes" Address="0xc84742" Value="c5fe6fb424c0000000e9c21e0000" />
+      <Line Type="bytes" Address="0xc86612" Value="c5fe6fbc24e0000000e9d2190000" />
+      <Line Type="bytes" Address="0xc87ff2" Value="c57e6f842400010000e962020000" />
+      <Line Type="bytes" Address="0xc88262" Value="c57e6f8c2420010000e9c2010000" />
+      <Line Type="bytes" Address="0xc88432" Value="c57e6f942440010000e972630000" />
+      <Line Type="bytes" Address="0xc8e7b2" Value="c57e6f9c2460010000e9a2150000" />
+      <Line Type="bytes" Address="0xc8fd62" Value="c57e6fa42480010000e9c2060000" />
+      <Line Type="bytes" Address="0xc90432" Value="c57e6fac24a0010000e9b2440000" />
+      <Line Type="bytes" Address="0xc948f2" Value="c57e6fb424c0010000e932090000" />
+      <Line Type="bytes" Address="0xc95232" Value="c57e6fbc24e0010000e904bcf5ff" />
+      <Line Type="bytes" Address="0xbf0e44" Value="4881c418020000e996bf1f00" />
+      <Line Type="bytes" Address="0xdecde6" Value="415b415ae9d7320000" />
+      <Line Type="bytes" Address="0xdf00c6" Value="415941585fe926500000" />
+      <Line Type="bytes" Address="0xdf50f6" Value="5e5a59589dc3" />
     </PatchList>
   </Metadata>
 </Patch>

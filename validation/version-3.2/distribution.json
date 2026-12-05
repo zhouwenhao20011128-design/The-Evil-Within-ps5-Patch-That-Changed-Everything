@@ -1,0 +1,107 @@
+{
+  "status": "passed",
+  "version": "version-3.2",
+  "game_version": "01.06",
+  "options": 17,
+  "rollback_version": "version-3.0-final",
+  "both_regions_offline_check": [
+    {
+      "title": "CUSA00203",
+      "xml_sha256": "82377284ec538f721b4d1070e2d21237cf7e6e7b52c5f9ade43ac1a0b4e7837c",
+      "options": 17,
+      "parser": "PASS CUSA00203: 16 stable IDs, one replaced haystack, one optional FXAA adjustment"
+    },
+    {
+      "title": "CUSA01190",
+      "xml_sha256": "ab90f78d3f812490f5ce241e0725fae5daef6949de5a2737f2b80d7efbc78948",
+      "options": 17,
+      "parser": "PASS CUSA01190: 16 stable IDs, one replaced haystack, one optional FXAA adjustment"
+    }
+  ],
+  "release_assets": {
+    "CUSA00203.xml": {
+      "sha256": "82377284ec538f721b4d1070e2d21237cf7e6e7b52c5f9ade43ac1a0b4e7837c",
+      "bytes": 384432
+    },
+    "CUSA01190.xml": {
+      "sha256": "ab90f78d3f812490f5ce241e0725fae5daef6949de5a2737f2b80d7efbc78948",
+      "bytes": 384432
+    },
+    "tew-cusa00203-version-3.2.zip": {
+      "sha256": "85e5c926cff50e176a3bc30fc0001bdedf70a291eb05a2bb0c50c240ffbe6be9",
+      "bytes": 141008
+    },
+    "tew-cusa01190-version-3.2.zip": {
+      "sha256": "eedc634a63e0d214c520aeae0a15475afb84a2168636acba9f03a33a46b5bc8e",
+      "bytes": 141010
+    },
+    "SHA256SUMS.txt": {
+      "sha256": "ecdaa80320fe66b99facd228ab166513ae256436e07bbbd06bd3c912353f9cc1",
+      "bytes": 352
+    }
+  },
+  "haystack_replay": {
+    "status": "passed",
+    "target_cases": 32,
+    "repeated_cases": 32,
+    "near_match_cases": 32,
+    "bad_length_cases": 96,
+    "null_cases": 32,
+    "non_target_cases": 48,
+    "color_independence_cases": 16,
+    "gpu_executed": false,
+    "spec_sha256": "2bacc6500a400396ff10911a82e72f6328de9fedb5ff52f27c3df333ad67bb6e",
+    "console_test_pending": true,
+    "automatic_switching": false
+  },
+  "fxaa_machine_replay": {
+    "CUSA00203": {
+      "status": "passed",
+      "cases": 288,
+      "slides": [
+        0,
+        1073741824
+      ],
+      "relocated_control_flow_integer_and_mxcsr_instructions_executed": true,
+      "native_scope_pop_executed": true,
+      "vector_moves": "32 AVX256 vmovdqu sites explicitly modeled from relocated encodings; unsupported by ARM-host Unicorn",
+      "aspect_setter": "explicit ABI/parameter/generation stub; native AVX arithmetic and scope flush not emulated",
+      "all_gprs_ymm_mxcsr_flags_preserved": true,
+      "stack_alignment_validated": true,
+      "max_wrapper_stack_depth": 632,
+      "zero_step_only_with_smaa": true,
+      "native_fxaa_preserved_when_smaa_off": true,
+      "step_restored_after_draw": true,
+      "limits": [
+        "No GPU execution, image comparison, live constant upload or gameplay validation.",
+        "Native aspect setter arithmetic/cache contract is modeled from disassembly, not executed.",
+        "AVX256 save/restore is instruction-modeled, not natively emulated."
+      ]
+    },
+    "CUSA01190": {
+      "status": "passed",
+      "cases": 288,
+      "slides": [
+        0,
+        1073741824
+      ],
+      "relocated_control_flow_integer_and_mxcsr_instructions_executed": true,
+      "native_scope_pop_executed": true,
+      "vector_moves": "32 AVX256 vmovdqu sites explicitly modeled from relocated encodings; unsupported by ARM-host Unicorn",
+      "aspect_setter": "explicit ABI/parameter/generation stub; native AVX arithmetic and scope flush not emulated",
+      "all_gprs_ymm_mxcsr_flags_preserved": true,
+      "stack_alignment_validated": true,
+      "max_wrapper_stack_depth": 632,
+      "zero_step_only_with_smaa": true,
+      "native_fxaa_preserved_when_smaa_off": true,
+      "step_restored_after_draw": true,
+      "limits": [
+        "No GPU execution, image comparison, live constant upload or gameplay validation.",
+        "Native aspect setter arithmetic/cache contract is modeled from disassembly, not executed.",
+        "AVX256 save/restore is instruction-modeled, not natively emulated."
+      ]
+    }
+  },
+  "new_option_overlap_bytes": 0,
+  "console_test_pending": true
+}
