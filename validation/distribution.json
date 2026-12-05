@@ -1,43 +1,43 @@
 {
   "status": "passed",
-  "version": "version-3.2",
+  "version": "version-3.2.1",
   "game_version": "01.06",
-  "options": 17,
-  "rollback_version": "version-3.0-final",
+  "options": 16,
+  "rollback_version": "version-3.2",
   "both_regions_offline_check": [
     {
       "title": "CUSA00203",
-      "xml_sha256": "82377284ec538f721b4d1070e2d21237cf7e6e7b52c5f9ade43ac1a0b4e7837c",
-      "options": 17,
-      "parser": "PASS CUSA00203: 16 stable IDs, one replaced haystack, one optional FXAA adjustment"
+      "xml_sha256": "55448f633fe756cdbdd96952769b06b931deb3ea289bfa302b13d01dbf9b3500",
+      "options": 16,
+      "parser": "PASS CUSA00203: 16 stable IDs, merged SMAA, four settings migration combinations"
     },
     {
       "title": "CUSA01190",
-      "xml_sha256": "ab90f78d3f812490f5ce241e0725fae5daef6949de5a2737f2b80d7efbc78948",
-      "options": 17,
-      "parser": "PASS CUSA01190: 16 stable IDs, one replaced haystack, one optional FXAA adjustment"
+      "xml_sha256": "ec9f9b1d9439f9071a77ea1ac12df2f16d00119a017aeea91ef38af16614bf2c",
+      "options": 16,
+      "parser": "PASS CUSA01190: 16 stable IDs, merged SMAA, four settings migration combinations"
     }
   ],
   "release_assets": {
     "CUSA00203.xml": {
-      "sha256": "82377284ec538f721b4d1070e2d21237cf7e6e7b52c5f9ade43ac1a0b4e7837c",
-      "bytes": 384432
+      "sha256": "55448f633fe756cdbdd96952769b06b931deb3ea289bfa302b13d01dbf9b3500",
+      "bytes": 384160
     },
     "CUSA01190.xml": {
-      "sha256": "ab90f78d3f812490f5ce241e0725fae5daef6949de5a2737f2b80d7efbc78948",
-      "bytes": 384432
+      "sha256": "ec9f9b1d9439f9071a77ea1ac12df2f16d00119a017aeea91ef38af16614bf2c",
+      "bytes": 384160
     },
-    "tew-cusa00203-version-3.2.zip": {
-      "sha256": "85e5c926cff50e176a3bc30fc0001bdedf70a291eb05a2bb0c50c240ffbe6be9",
-      "bytes": 141008
+    "tew-cusa00203-version-3.2.1.zip": {
+      "sha256": "c48eba9d870d2bd6bc8604a185b62dc6e4a8f2a0af77184388f12c2662cae169",
+      "bytes": 142571
     },
-    "tew-cusa01190-version-3.2.zip": {
-      "sha256": "eedc634a63e0d214c520aeae0a15475afb84a2168636acba9f03a33a46b5bc8e",
-      "bytes": 141010
+    "tew-cusa01190-version-3.2.1.zip": {
+      "sha256": "91cfcf48f75849f30b5d063d5c5f22cd96f4348d76024909d21fdae850078edc",
+      "bytes": 142576
     },
     "SHA256SUMS.txt": {
-      "sha256": "ecdaa80320fe66b99facd228ab166513ae256436e07bbbd06bd3c912353f9cc1",
-      "bytes": 352
+      "sha256": "25f95de5aac8bf63132830f90824aa308d4978879cb7cee65724f36fd8ed614f",
+      "bytes": 356
     }
   },
   "haystack_replay": {
@@ -102,6 +102,8 @@
       ]
     }
   },
-  "new_option_overlap_bytes": 0,
+  "merged_option": "SMAA + Native FXAA",
+  "retired_option": "1800p - Late FXAA Sampling (Test)",
+  "unchanged_runtime_bytes": true,
   "console_test_pending": true
 }

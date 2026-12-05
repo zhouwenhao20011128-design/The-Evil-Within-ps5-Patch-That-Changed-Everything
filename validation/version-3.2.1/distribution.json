@@ -1,0 +1,109 @@
+{
+  "status": "passed",
+  "version": "version-3.2.1",
+  "game_version": "01.06",
+  "options": 16,
+  "rollback_version": "version-3.2",
+  "both_regions_offline_check": [
+    {
+      "title": "CUSA00203",
+      "xml_sha256": "55448f633fe756cdbdd96952769b06b931deb3ea289bfa302b13d01dbf9b3500",
+      "options": 16,
+      "parser": "PASS CUSA00203: 16 stable IDs, merged SMAA, four settings migration combinations"
+    },
+    {
+      "title": "CUSA01190",
+      "xml_sha256": "ec9f9b1d9439f9071a77ea1ac12df2f16d00119a017aeea91ef38af16614bf2c",
+      "options": 16,
+      "parser": "PASS CUSA01190: 16 stable IDs, merged SMAA, four settings migration combinations"
+    }
+  ],
+  "release_assets": {
+    "CUSA00203.xml": {
+      "sha256": "55448f633fe756cdbdd96952769b06b931deb3ea289bfa302b13d01dbf9b3500",
+      "bytes": 384160
+    },
+    "CUSA01190.xml": {
+      "sha256": "ec9f9b1d9439f9071a77ea1ac12df2f16d00119a017aeea91ef38af16614bf2c",
+      "bytes": 384160
+    },
+    "tew-cusa00203-version-3.2.1.zip": {
+      "sha256": "c48eba9d870d2bd6bc8604a185b62dc6e4a8f2a0af77184388f12c2662cae169",
+      "bytes": 142571
+    },
+    "tew-cusa01190-version-3.2.1.zip": {
+      "sha256": "91cfcf48f75849f30b5d063d5c5f22cd96f4348d76024909d21fdae850078edc",
+      "bytes": 142576
+    },
+    "SHA256SUMS.txt": {
+      "sha256": "25f95de5aac8bf63132830f90824aa308d4978879cb7cee65724f36fd8ed614f",
+      "bytes": 356
+    }
+  },
+  "haystack_replay": {
+    "status": "passed",
+    "target_cases": 32,
+    "repeated_cases": 32,
+    "near_match_cases": 32,
+    "bad_length_cases": 96,
+    "null_cases": 32,
+    "non_target_cases": 48,
+    "color_independence_cases": 16,
+    "gpu_executed": false,
+    "spec_sha256": "2bacc6500a400396ff10911a82e72f6328de9fedb5ff52f27c3df333ad67bb6e",
+    "console_test_pending": true,
+    "automatic_switching": false
+  },
+  "fxaa_machine_replay": {
+    "CUSA00203": {
+      "status": "passed",
+      "cases": 288,
+      "slides": [
+        0,
+        1073741824
+      ],
+      "relocated_control_flow_integer_and_mxcsr_instructions_executed": true,
+      "native_scope_pop_executed": true,
+      "vector_moves": "32 AVX256 vmovdqu sites explicitly modeled from relocated encodings; unsupported by ARM-host Unicorn",
+      "aspect_setter": "explicit ABI/parameter/generation stub; native AVX arithmetic and scope flush not emulated",
+      "all_gprs_ymm_mxcsr_flags_preserved": true,
+      "stack_alignment_validated": true,
+      "max_wrapper_stack_depth": 632,
+      "zero_step_only_with_smaa": true,
+      "native_fxaa_preserved_when_smaa_off": true,
+      "step_restored_after_draw": true,
+      "limits": [
+        "No GPU execution, image comparison, live constant upload or gameplay validation.",
+        "Native aspect setter arithmetic/cache contract is modeled from disassembly, not executed.",
+        "AVX256 save/restore is instruction-modeled, not natively emulated."
+      ]
+    },
+    "CUSA01190": {
+      "status": "passed",
+      "cases": 288,
+      "slides": [
+        0,
+        1073741824
+      ],
+      "relocated_control_flow_integer_and_mxcsr_instructions_executed": true,
+      "native_scope_pop_executed": true,
+      "vector_moves": "32 AVX256 vmovdqu sites explicitly modeled from relocated encodings; unsupported by ARM-host Unicorn",
+      "aspect_setter": "explicit ABI/parameter/generation stub; native AVX arithmetic and scope flush not emulated",
+      "all_gprs_ymm_mxcsr_flags_preserved": true,
+      "stack_alignment_validated": true,
+      "max_wrapper_stack_depth": 632,
+      "zero_step_only_with_smaa": true,
+      "native_fxaa_preserved_when_smaa_off": true,
+      "step_restored_after_draw": true,
+      "limits": [
+        "No GPU execution, image comparison, live constant upload or gameplay validation.",
+        "Native aspect setter arithmetic/cache contract is modeled from disassembly, not executed.",
+        "AVX256 save/restore is instruction-modeled, not natively emulated."
+      ]
+    }
+  },
+  "merged_option": "SMAA + Native FXAA",
+  "retired_option": "1800p - Late FXAA Sampling (Test)",
+  "unchanged_runtime_bytes": true,
+  "console_test_pending": true
+}

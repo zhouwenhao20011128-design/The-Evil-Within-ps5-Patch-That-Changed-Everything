@@ -1,17 +1,17 @@
 {
-  "version": "version-3.2",
+  "version": "version-3.2.1",
   "checks": [
     {
       "title": "CUSA00203",
-      "xml_sha256": "82377284ec538f721b4d1070e2d21237cf7e6e7b52c5f9ade43ac1a0b4e7837c",
-      "options": 17,
-      "parser": "PASS CUSA00203: 16 stable IDs, one replaced haystack, one optional FXAA adjustment"
+      "xml_sha256": "55448f633fe756cdbdd96952769b06b931deb3ea289bfa302b13d01dbf9b3500",
+      "options": 16,
+      "parser": "PASS CUSA00203: 16 stable IDs, merged SMAA, four settings migration combinations"
     },
     {
       "title": "CUSA01190",
-      "xml_sha256": "ab90f78d3f812490f5ce241e0725fae5daef6949de5a2737f2b80d7efbc78948",
-      "options": 17,
-      "parser": "PASS CUSA01190: 16 stable IDs, one replaced haystack, one optional FXAA adjustment"
+      "xml_sha256": "ec9f9b1d9439f9071a77ea1ac12df2f16d00119a017aeea91ef38af16614bf2c",
+      "options": 16,
+      "parser": "PASS CUSA01190: 16 stable IDs, merged SMAA, four settings migration combinations"
     }
   ]
 }
