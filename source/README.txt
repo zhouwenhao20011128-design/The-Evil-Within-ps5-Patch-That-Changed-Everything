@@ -1,5 +1,10 @@
 Patch source excerpts / 补丁源码节选
 
+version-3.5/ contains the all-resolution late FXAA adjustment, screen-dirt
+and menu-mask helpers, and title grain adjustment. The native SSAO flag
+write is documented in validation/version-3.5/distribution.json and carried
+by the regional XMLs.
+
 version-3.2/ contains the haystack 0.7 matcher and loader hooks, plus the
 late FXAA adjustment. Its build uses TEW_FXAA_1800P_ONLY. The regional XMLs
 contain the linked patch addresses.

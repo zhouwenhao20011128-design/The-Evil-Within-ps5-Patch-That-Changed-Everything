@@ -1,109 +1,79 @@
 {
   "status": "passed",
-  "version": "version-3.2.1",
+  "version": "version-3.5",
   "game_version": "01.06",
   "options": 16,
-  "rollback_version": "version-3.2",
+  "rollback_version": "version-3.2.1",
   "both_regions_offline_check": [
     {
       "title": "CUSA00203",
-      "xml_sha256": "55448f633fe756cdbdd96952769b06b931deb3ea289bfa302b13d01dbf9b3500",
+      "xml_sha256": "381c644fd9fecfff382e6501ae99b5f7bb49b6ded7b3a9a4795a2207b29f5f34",
       "options": 16,
-      "parser": "PASS CUSA00203: 16 stable IDs, merged SMAA, four settings migration combinations"
+      "parser": "PASS CUSA00203: 16 options, 16 test-build IDs retained and 15 public IDs migrated",
+      "changes_since_public_release": [
+        "Distance Blur & Screen Dirt Off",
+        "Color & Lighting",
+        "SMAA + Native FXAA"
+      ]
     },
     {
       "title": "CUSA01190",
-      "xml_sha256": "ec9f9b1d9439f9071a77ea1ac12df2f16d00119a017aeea91ef38af16614bf2c",
+      "xml_sha256": "1a8a5acb1a93c70f03fdd70f24a8a59c258141a69a71453ecd0ec84bbf7132b2",
       "options": 16,
-      "parser": "PASS CUSA01190: 16 stable IDs, merged SMAA, four settings migration combinations"
+      "parser": "PASS CUSA01190: 16 options, 16 test-build IDs retained and 15 public IDs migrated",
+      "changes_since_public_release": [
+        "Distance Blur & Screen Dirt Off",
+        "Color & Lighting",
+        "SMAA + Native FXAA"
+      ]
     }
   ],
+  "runtime_bytes_match_ssao_off_test_build": true,
   "release_assets": {
     "CUSA00203.xml": {
-      "sha256": "55448f633fe756cdbdd96952769b06b931deb3ea289bfa302b13d01dbf9b3500",
-      "bytes": 384160
+      "sha256": "381c644fd9fecfff382e6501ae99b5f7bb49b6ded7b3a9a4795a2207b29f5f34",
+      "bytes": 440262
     },
     "CUSA01190.xml": {
-      "sha256": "ec9f9b1d9439f9071a77ea1ac12df2f16d00119a017aeea91ef38af16614bf2c",
-      "bytes": 384160
-    },
-    "tew-cusa00203-version-3.2.1.zip": {
-      "sha256": "c48eba9d870d2bd6bc8604a185b62dc6e4a8f2a0af77184388f12c2662cae169",
-      "bytes": 142571
-    },
-    "tew-cusa01190-version-3.2.1.zip": {
-      "sha256": "91cfcf48f75849f30b5d063d5c5f22cd96f4348d76024909d21fdae850078edc",
-      "bytes": 142576
+      "sha256": "1a8a5acb1a93c70f03fdd70f24a8a59c258141a69a71453ecd0ec84bbf7132b2",
+      "bytes": 440262
     },
     "SHA256SUMS.txt": {
-      "sha256": "25f95de5aac8bf63132830f90824aa308d4978879cb7cee65724f36fd8ed614f",
-      "bytes": 356
-    }
-  },
-  "haystack_replay": {
-    "status": "passed",
-    "target_cases": 32,
-    "repeated_cases": 32,
-    "near_match_cases": 32,
-    "bad_length_cases": 96,
-    "null_cases": 32,
-    "non_target_cases": 48,
-    "color_independence_cases": 16,
-    "gpu_executed": false,
-    "spec_sha256": "2bacc6500a400396ff10911a82e72f6328de9fedb5ff52f27c3df333ad67bb6e",
-    "console_test_pending": true,
-    "automatic_switching": false
-  },
-  "fxaa_machine_replay": {
-    "CUSA00203": {
-      "status": "passed",
-      "cases": 288,
-      "slides": [
-        0,
-        1073741824
-      ],
-      "relocated_control_flow_integer_and_mxcsr_instructions_executed": true,
-      "native_scope_pop_executed": true,
-      "vector_moves": "32 AVX256 vmovdqu sites explicitly modeled from relocated encodings; unsupported by ARM-host Unicorn",
-      "aspect_setter": "explicit ABI/parameter/generation stub; native AVX arithmetic and scope flush not emulated",
-      "all_gprs_ymm_mxcsr_flags_preserved": true,
-      "stack_alignment_validated": true,
-      "max_wrapper_stack_depth": 632,
-      "zero_step_only_with_smaa": true,
-      "native_fxaa_preserved_when_smaa_off": true,
-      "step_restored_after_draw": true,
-      "limits": [
-        "No GPU execution, image comparison, live constant upload or gameplay validation.",
-        "Native aspect setter arithmetic/cache contract is modeled from disassembly, not executed.",
-        "AVX256 save/restore is instruction-modeled, not natively emulated."
-      ]
+      "sha256": "194ca70a975b6d893481d3ecaa43126b4f0ba27249a0d1bf47320536ced294fe",
+      "bytes": 352
     },
-    "CUSA01190": {
-      "status": "passed",
-      "cases": 288,
-      "slides": [
-        0,
-        1073741824
-      ],
-      "relocated_control_flow_integer_and_mxcsr_instructions_executed": true,
-      "native_scope_pop_executed": true,
-      "vector_moves": "32 AVX256 vmovdqu sites explicitly modeled from relocated encodings; unsupported by ARM-host Unicorn",
-      "aspect_setter": "explicit ABI/parameter/generation stub; native AVX arithmetic and scope flush not emulated",
-      "all_gprs_ymm_mxcsr_flags_preserved": true,
-      "stack_alignment_validated": true,
-      "max_wrapper_stack_depth": 632,
-      "zero_step_only_with_smaa": true,
-      "native_fxaa_preserved_when_smaa_off": true,
-      "step_restored_after_draw": true,
-      "limits": [
-        "No GPU execution, image comparison, live constant upload or gameplay validation.",
-        "Native aspect setter arithmetic/cache contract is modeled from disassembly, not executed.",
-        "AVX256 save/restore is instruction-modeled, not natively emulated."
-      ]
+    "tew-cusa00203-version-3.5.zip": {
+      "sha256": "e56d66184fbaf3aaf56e7f91ee2ce5b9c5699d4adc918fa363d90c3ee77517f8",
+      "bytes": 151524
+    },
+    "tew-cusa01190-version-3.5.zip": {
+      "sha256": "2309f3c62842f15d571610f6e606bbf23cf8a9a78754809c2bb74eecdea43715",
+      "bytes": 151528
     }
   },
-  "merged_option": "SMAA + Native FXAA",
-  "retired_option": "1800p - Late FXAA Sampling (Test)",
-  "unchanged_runtime_bytes": true,
-  "console_test_pending": true
+  "rollback_xml_sha256": {
+    "CUSA00203": "55448f633fe756cdbdd96952769b06b931deb3ea289bfa302b13d01dbf9b3500",
+    "CUSA01190": "ec9f9b1d9439f9071a77ea1ac12df2f16d00119a017aeea91ef38af16614bf2c"
+  },
+  "ssao_native_flag_checks": 128,
+  "late_fxaa_replays": {
+    "CUSA00203": 320,
+    "CUSA01190": 320
+  },
+  "chapter_5_selector_replays": {
+    "CUSA00203": 80,
+    "CUSA01190": 80
+  },
+  "menu_ink_replays": {
+    "async_upload_replays": 64,
+    "sync_read_replays": 48
+  },
+  "title_grain_replays": 544,
+  "reported_ps5_observation": "Outline speckling disappeared in the tested scene with the SSAO-off build.",
+  "ps5_release_packages_tested": false,
+  "ssao_flag_write": {
+    "address": "0x603822",
+    "original": "0f95c2",
+    "replacement": "b20090"
+  }
 }

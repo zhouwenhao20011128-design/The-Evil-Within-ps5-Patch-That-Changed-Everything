@@ -1,0 +1,79 @@
+{
+  "status": "passed",
+  "version": "version-3.5",
+  "game_version": "01.06",
+  "options": 16,
+  "rollback_version": "version-3.2.1",
+  "both_regions_offline_check": [
+    {
+      "title": "CUSA00203",
+      "xml_sha256": "381c644fd9fecfff382e6501ae99b5f7bb49b6ded7b3a9a4795a2207b29f5f34",
+      "options": 16,
+      "parser": "PASS CUSA00203: 16 options, 16 test-build IDs retained and 15 public IDs migrated",
+      "changes_since_public_release": [
+        "Distance Blur & Screen Dirt Off",
+        "Color & Lighting",
+        "SMAA + Native FXAA"
+      ]
+    },
+    {
+      "title": "CUSA01190",
+      "xml_sha256": "1a8a5acb1a93c70f03fdd70f24a8a59c258141a69a71453ecd0ec84bbf7132b2",
+      "options": 16,
+      "parser": "PASS CUSA01190: 16 options, 16 test-build IDs retained and 15 public IDs migrated",
+      "changes_since_public_release": [
+        "Distance Blur & Screen Dirt Off",
+        "Color & Lighting",
+        "SMAA + Native FXAA"
+      ]
+    }
+  ],
+  "runtime_bytes_match_ssao_off_test_build": true,
+  "release_assets": {
+    "CUSA00203.xml": {
+      "sha256": "381c644fd9fecfff382e6501ae99b5f7bb49b6ded7b3a9a4795a2207b29f5f34",
+      "bytes": 440262
+    },
+    "CUSA01190.xml": {
+      "sha256": "1a8a5acb1a93c70f03fdd70f24a8a59c258141a69a71453ecd0ec84bbf7132b2",
+      "bytes": 440262
+    },
+    "SHA256SUMS.txt": {
+      "sha256": "194ca70a975b6d893481d3ecaa43126b4f0ba27249a0d1bf47320536ced294fe",
+      "bytes": 352
+    },
+    "tew-cusa00203-version-3.5.zip": {
+      "sha256": "e56d66184fbaf3aaf56e7f91ee2ce5b9c5699d4adc918fa363d90c3ee77517f8",
+      "bytes": 151524
+    },
+    "tew-cusa01190-version-3.5.zip": {
+      "sha256": "2309f3c62842f15d571610f6e606bbf23cf8a9a78754809c2bb74eecdea43715",
+      "bytes": 151528
+    }
+  },
+  "rollback_xml_sha256": {
+    "CUSA00203": "55448f633fe756cdbdd96952769b06b931deb3ea289bfa302b13d01dbf9b3500",
+    "CUSA01190": "ec9f9b1d9439f9071a77ea1ac12df2f16d00119a017aeea91ef38af16614bf2c"
+  },
+  "ssao_native_flag_checks": 128,
+  "late_fxaa_replays": {
+    "CUSA00203": 320,
+    "CUSA01190": 320
+  },
+  "chapter_5_selector_replays": {
+    "CUSA00203": 80,
+    "CUSA01190": 80
+  },
+  "menu_ink_replays": {
+    "async_upload_replays": 64,
+    "sync_read_replays": 48
+  },
+  "title_grain_replays": 544,
+  "reported_ps5_observation": "Outline speckling disappeared in the tested scene with the SSAO-off build.",
+  "ps5_release_packages_tested": false,
+  "ssao_flag_write": {
+    "address": "0x603822",
+    "original": "0f95c2",
+    "replacement": "b20090"
+  }
+}

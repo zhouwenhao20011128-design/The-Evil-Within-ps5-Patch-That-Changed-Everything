@@ -1,12 +1,12 @@
 {
-  "collection_version": "version-3.2.1",
+  "collection_version": "version-3.5",
   "game_version": "01.06",
   "title_ids": [
     "CUSA00203",
     "CUSA01190"
   ],
   "latest_option_count": 16,
-  "color_lighting_version": "1.13",
+  "color_lighting_version": "1.14",
   "selected_sound_limit": 36,
   "haystack_version": "0.7",
   "fsr_presets": [
@@ -17,15 +17,20 @@
     1368,
     1440
   ],
-  "console_test_pending": true,
   "required_restart": "Fully close and relaunch after editing XML or toggling patches.",
   "smaa_fxaa": {
     "name": "SMAA + Native FXAA",
-    "late_center_sampling_scene": [
-      3200,
-      1280
+    "late_center_sampling_scope": "all resolution profiles with active SMAA",
+    "chapter_5_puzzle": "native FXAA fallback"
+  },
+  "ssao": {
+    "option": "Distance Blur & Screen Dirt Off",
+    "disabled_when_enabled": true,
+    "scope": [
+      "gameplay",
+      "menu backgrounds"
     ],
-    "requires_active_smaa": true,
-    "console_test_pending": true
-  }
+    "reported_ps5_outline_improvement": true
+  },
+  "ps5_release_packages_tested": false
 }

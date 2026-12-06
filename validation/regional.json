@@ -1,17 +1,27 @@
 {
-  "version": "version-3.2.1",
+  "version": "version-3.5",
   "checks": [
     {
       "title": "CUSA00203",
-      "xml_sha256": "55448f633fe756cdbdd96952769b06b931deb3ea289bfa302b13d01dbf9b3500",
+      "xml_sha256": "381c644fd9fecfff382e6501ae99b5f7bb49b6ded7b3a9a4795a2207b29f5f34",
       "options": 16,
-      "parser": "PASS CUSA00203: 16 stable IDs, merged SMAA, four settings migration combinations"
+      "parser": "PASS CUSA00203: 16 options, 16 test-build IDs retained and 15 public IDs migrated",
+      "changes_since_public_release": [
+        "Distance Blur & Screen Dirt Off",
+        "Color & Lighting",
+        "SMAA + Native FXAA"
+      ]
     },
     {
       "title": "CUSA01190",
-      "xml_sha256": "ec9f9b1d9439f9071a77ea1ac12df2f16d00119a017aeea91ef38af16614bf2c",
+      "xml_sha256": "1a8a5acb1a93c70f03fdd70f24a8a59c258141a69a71453ecd0ec84bbf7132b2",
       "options": 16,
-      "parser": "PASS CUSA01190: 16 stable IDs, merged SMAA, four settings migration combinations"
+      "parser": "PASS CUSA01190: 16 options, 16 test-build IDs retained and 15 public IDs migrated",
+      "changes_since_public_release": [
+        "Distance Blur & Screen Dirt Off",
+        "Color & Lighting",
+        "SMAA + Native FXAA"
+      ]
     }
   ]
 }
